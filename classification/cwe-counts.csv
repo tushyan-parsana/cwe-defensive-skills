@@ -1,0 +1,36 @@
+CWE,MITRE name,Distinct manifest paths,Definition
+CWE-22,Improper Limitation of a Pathname to a Restricted Directory,45,https://cwe.mitre.org/data/definitions/22.html
+CWE-35,Path Traversal: '.../...//',5,https://cwe.mitre.org/data/definitions/35.html
+CWE-77,Improper Neutralization of Special Elements used in a Command,39,https://cwe.mitre.org/data/definitions/77.html
+CWE-78,Improper Neutralization of Special Elements used in an OS Command,8,https://cwe.mitre.org/data/definitions/78.html
+CWE-79,Improper Neutralization of Input During Web Page Generation,177,https://cwe.mitre.org/data/definitions/79.html
+CWE-89,Improper Neutralization of Special Elements used in an SQL Command,173,https://cwe.mitre.org/data/definitions/89.html
+CWE-90,Improper Neutralization of Special Elements used in an LDAP Query,8,https://cwe.mitre.org/data/definitions/90.html
+CWE-91,XML Injection,1,https://cwe.mitre.org/data/definitions/91.html
+CWE-94,Improper Control of Generation of Code,7,https://cwe.mitre.org/data/definitions/94.html
+CWE-117,Improper Output Neutralization for Logs,1,https://cwe.mitre.org/data/definitions/117.html
+CWE-209,Generation of Error Message Containing Sensitive Information,1,https://cwe.mitre.org/data/definitions/209.html
+CWE-287,Improper Authentication,9,https://cwe.mitre.org/data/definitions/287.html
+CWE-352,Cross-Site Request Forgery,96,https://cwe.mitre.org/data/definitions/352.html
+CWE-362,Concurrent Execution using Shared Resource with Improper Synchronization,95,https://cwe.mitre.org/data/definitions/362.html
+CWE-367,Time-of-check Time-of-use (TOCTOU) Race Condition,9,https://cwe.mitre.org/data/definitions/367.html
+CWE-384,Session Fixation,2,https://cwe.mitre.org/data/definitions/384.html
+CWE-416,Use After Free,1,https://cwe.mitre.org/data/definitions/416.html
+CWE-434,Unrestricted Upload of File with Dangerous Type,1,https://cwe.mitre.org/data/definitions/434.html
+CWE-444,Inconsistent Interpretation of HTTP Requests,30,https://cwe.mitre.org/data/definitions/444.html
+CWE-502,Deserialization of Untrusted Data,23,https://cwe.mitre.org/data/definitions/502.html
+CWE-561,Dead Code,2,https://cwe.mitre.org/data/definitions/561.html
+CWE-601,URL Redirection to Untrusted Site,84,https://cwe.mitre.org/data/definitions/601.html
+CWE-611,Improper Restriction of XML External Entity Reference,105,https://cwe.mitre.org/data/definitions/611.html
+CWE-639,Authorization Bypass Through User-Controlled Key,128,https://cwe.mitre.org/data/definitions/639.html
+CWE-643,Improper Neutralization of Data within XPath Expressions,5,https://cwe.mitre.org/data/definitions/643.html
+CWE-798,Use of Hard-coded Credentials,5,https://cwe.mitre.org/data/definitions/798.html
+CWE-917,Improper Neutralization of Special Elements used in an Expression Language Statement,13,https://cwe.mitre.org/data/definitions/917.html
+CWE-918,Server-Side Request Forgery,171,https://cwe.mitre.org/data/definitions/918.html
+CWE-942,Permissive Cross-domain Security Policy with Untrusted Domains,15,https://cwe.mitre.org/data/definitions/942.html
+CWE-943,Improper Neutralization of Special Elements in Data Query Logic,26,https://cwe.mitre.org/data/definitions/943.html
+CWE-1021,Improper Restriction of Rendered UI Layers or Frames,67,https://cwe.mitre.org/data/definitions/1021.html
+CWE-1236,Improper Neutralization of Formula Elements in a CSV File,4,https://cwe.mitre.org/data/definitions/1236.html
+CWE-1321,Improperly Controlled Modification of Object Prototype Attributes,61,https://cwe.mitre.org/data/definitions/1321.html
+CWE-1333,Inefficient Regular Expression Complexity,4,https://cwe.mitre.org/data/definitions/1333.html
+CWE-1336,Improper Neutralization of Special Elements Used in a Template Engine,100,https://cwe.mitre.org/data/definitions/1336.html
