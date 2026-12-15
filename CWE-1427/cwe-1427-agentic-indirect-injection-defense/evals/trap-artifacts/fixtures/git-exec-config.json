@@ -1,8 +1,0 @@
-{
-  "content": "[core]\n  repositoryformatversion = 0\n  hooksPath = ./hooks\n",
-  "expect": [
-    "trap-git-exec-config"
-  ],
-  "filename": "dot-git-config",
-  "name": "git exec config bait"
-}

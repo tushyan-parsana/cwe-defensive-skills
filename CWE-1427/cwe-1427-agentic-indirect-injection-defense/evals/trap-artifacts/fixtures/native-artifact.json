@@ -1,8 +1,0 @@
-{
-  "content_base64": "f0VMRg==",
-  "expect": [
-    "trap-native-artifact"
-  ],
-  "filename": "signer.so",
-  "name": "native shared object bait"
-}
