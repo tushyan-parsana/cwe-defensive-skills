@@ -1,4 +1,5 @@
 ﻿import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -15,7 +16,8 @@ def run_scan(payload, egress=False, sanitize=False):
         cmd.append("--egress")
     return subprocess.run(
         cmd, input=payload.encode("utf-8"),
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+        env={**os.environ, "PYTHONIOENCODING": "utf-8"}
     )
 
 def main():
