@@ -1,0 +1,3690 @@
+{
+  "repo": "https://github.com/secondsky/claude-skills",
+  "branch": "main",
+  "commit": "6ca28ba015a1b6218416d7a1e00aa9f0d22abde2",
+  "scan_date": "2026-12-16",
+  "match": "Recursive, case-insensitive exact filename SKILL.md or SKILLS.md.",
+  "taxonomy": "MITRE CWE 5.0",
+  "taxonomy_url": "https://cwe.mitre.org/data/downloads.html",
+  "method": "The first topic is the primary folder. Further topics are cross-references. All mappings describe subjects covered by the file. They do not establish vulnerabilities. Short topic labels are editorial summaries. Each range uses 1-based source lines.",
+  "summary": {
+    "source_entries": 1997,
+    "skill_files": 155,
+    "explicit": 0,
+    "inferred": 116,
+    "unmapped": 39,
+    "primary_cwe_folders": 47,
+    "distinct_cwes_including_related": 67,
+    "secondary_matches": 105,
+    "by_evidence": {
+      "Section or rule": 81,
+      "Main topic": 19,
+      "Example": 15,
+      "No match": 39,
+      "Reference only": 1
+    }
+  },
+  "topics": {
+    "CWE-20": {
+      "topic": "Input validation",
+      "definition": "https://cwe.mitre.org/data/definitions/20.html"
+    },
+    "CWE-22": {
+      "topic": "Path traversal",
+      "definition": "https://cwe.mitre.org/data/definitions/22.html"
+    },
+    "CWE-78": {
+      "topic": "OS command injection",
+      "definition": "https://cwe.mitre.org/data/definitions/78.html"
+    },
+    "CWE-79": {
+      "topic": "Cross-site scripting (XSS)",
+      "definition": "https://cwe.mitre.org/data/definitions/79.html"
+    },
+    "CWE-89": {
+      "topic": "SQL injection",
+      "definition": "https://cwe.mitre.org/data/definitions/89.html"
+    },
+    "CWE-193": {
+      "topic": "Off-by-one errors",
+      "definition": "https://cwe.mitre.org/data/definitions/193.html"
+    },
+    "CWE-201": {
+      "topic": "Sensitive data in outbound messages",
+      "definition": "https://cwe.mitre.org/data/definitions/201.html"
+    },
+    "CWE-208": {
+      "topic": "Timing side channels",
+      "definition": "https://cwe.mitre.org/data/definitions/208.html"
+    },
+    "CWE-209": {
+      "topic": "Sensitive details in error responses",
+      "definition": "https://cwe.mitre.org/data/definitions/209.html"
+    },
+    "CWE-248": {
+      "topic": "Uncaught exceptions",
+      "definition": "https://cwe.mitre.org/data/definitions/248.html"
+    },
+    "CWE-250": {
+      "topic": "Unnecessary execution privileges",
+      "definition": "https://cwe.mitre.org/data/definitions/250.html"
+    },
+    "CWE-256": {
+      "topic": "Passwords stored in plaintext",
+      "definition": "https://cwe.mitre.org/data/definitions/256.html"
+    },
+    "CWE-287": {
+      "topic": "Authentication failures",
+      "definition": "https://cwe.mitre.org/data/definitions/287.html"
+    },
+    "CWE-306": {
+      "topic": "Missing authentication",
+      "definition": "https://cwe.mitre.org/data/definitions/306.html"
+    },
+    "CWE-307": {
+      "topic": "Repeated authentication attempts",
+      "definition": "https://cwe.mitre.org/data/definitions/307.html"
+    },
+    "CWE-319": {
+      "topic": "Sensitive data sent without encryption",
+      "definition": "https://cwe.mitre.org/data/definitions/319.html"
+    },
+    "CWE-347": {
+      "topic": "Signature verification",
+      "definition": "https://cwe.mitre.org/data/definitions/347.html"
+    },
+    "CWE-352": {
+      "topic": "Cross-site request forgery (CSRF)",
+      "definition": "https://cwe.mitre.org/data/definitions/352.html"
+    },
+    "CWE-356": {
+      "topic": "Missing user confirmation",
+      "definition": "https://cwe.mitre.org/data/definitions/356.html"
+    },
+    "CWE-362": {
+      "topic": "Race conditions",
+      "definition": "https://cwe.mitre.org/data/definitions/362.html"
+    },
+    "CWE-400": {
+      "topic": "Uncontrolled resource use",
+      "definition": "https://cwe.mitre.org/data/definitions/400.html"
+    },
+    "CWE-401": {
+      "topic": "Memory leaks",
+      "definition": "https://cwe.mitre.org/data/definitions/401.html"
+    },
+    "CWE-404": {
+      "topic": "Resource shutdown and cleanup",
+      "definition": "https://cwe.mitre.org/data/definitions/404.html"
+    },
+    "CWE-416": {
+      "topic": "Use after free",
+      "definition": "https://cwe.mitre.org/data/definitions/416.html"
+    },
+    "CWE-444": {
+      "topic": "HTTP request smuggling",
+      "definition": "https://cwe.mitre.org/data/definitions/444.html"
+    },
+    "CWE-460": {
+      "topic": "Exception cleanup",
+      "definition": "https://cwe.mitre.org/data/definitions/460.html"
+    },
+    "CWE-477": {
+      "topic": "Obsolete functions",
+      "definition": "https://cwe.mitre.org/data/definitions/477.html"
+    },
+    "CWE-494": {
+      "topic": "Downloaded code integrity",
+      "definition": "https://cwe.mitre.org/data/definitions/494.html"
+    },
+    "CWE-532": {
+      "topic": "Secrets and personal data in logs",
+      "definition": "https://cwe.mitre.org/data/definitions/532.html"
+    },
+    "CWE-561": {
+      "topic": "Dead code",
+      "definition": "https://cwe.mitre.org/data/definitions/561.html"
+    },
+    "CWE-598": {
+      "topic": "Sensitive URL parameters",
+      "definition": "https://cwe.mitre.org/data/definitions/598.html"
+    },
+    "CWE-601": {
+      "topic": "Open redirects",
+      "definition": "https://cwe.mitre.org/data/definitions/601.html"
+    },
+    "CWE-602": {
+      "topic": "Security checks enforced only on the client",
+      "definition": "https://cwe.mitre.org/data/definitions/602.html"
+    },
+    "CWE-614": {
+      "topic": "Missing Secure cookie flag",
+      "definition": "https://cwe.mitre.org/data/definitions/614.html"
+    },
+    "CWE-639": {
+      "topic": "Authorization bypass using a record ID (IDOR)",
+      "definition": "https://cwe.mitre.org/data/definitions/639.html"
+    },
+    "CWE-666": {
+      "topic": "Resource use at the wrong lifecycle stage",
+      "definition": "https://cwe.mitre.org/data/definitions/666.html"
+    },
+    "CWE-668": {
+      "topic": "Unintended resource exposure",
+      "definition": "https://cwe.mitre.org/data/definitions/668.html"
+    },
+    "CWE-754": {
+      "topic": "Missing checks for exceptional conditions",
+      "definition": "https://cwe.mitre.org/data/definitions/754.html"
+    },
+    "CWE-755": {
+      "topic": "Mishandled exceptional conditions",
+      "definition": "https://cwe.mitre.org/data/definitions/755.html"
+    },
+    "CWE-770": {
+      "topic": "Unbounded resource allocation",
+      "definition": "https://cwe.mitre.org/data/definitions/770.html"
+    },
+    "CWE-772": {
+      "topic": "Unreleased resources",
+      "definition": "https://cwe.mitre.org/data/definitions/772.html"
+    },
+    "CWE-798": {
+      "topic": "Hard-coded credentials",
+      "definition": "https://cwe.mitre.org/data/definitions/798.html"
+    },
+    "CWE-799": {
+      "topic": "Request rate limits",
+      "definition": "https://cwe.mitre.org/data/definitions/799.html"
+    },
+    "CWE-807": {
+      "topic": "Trusting external inputs for security decisions",
+      "definition": "https://cwe.mitre.org/data/definitions/807.html"
+    },
+    "CWE-829": {
+      "topic": "Untrusted third-party code",
+      "definition": "https://cwe.mitre.org/data/definitions/829.html"
+    },
+    "CWE-834": {
+      "topic": "Excessive iteration",
+      "definition": "https://cwe.mitre.org/data/definitions/834.html"
+    },
+    "CWE-835": {
+      "topic": "Infinite loops",
+      "definition": "https://cwe.mitre.org/data/definitions/835.html"
+    },
+    "CWE-837": {
+      "topic": "Duplicate execution of one-time actions",
+      "definition": "https://cwe.mitre.org/data/definitions/837.html"
+    },
+    "CWE-841": {
+      "topic": "Workflow bypass",
+      "definition": "https://cwe.mitre.org/data/definitions/841.html"
+    },
+    "CWE-862": {
+      "topic": "Missing authorization",
+      "definition": "https://cwe.mitre.org/data/definitions/862.html"
+    },
+    "CWE-863": {
+      "topic": "Incorrect authorization",
+      "definition": "https://cwe.mitre.org/data/definitions/863.html"
+    },
+    "CWE-918": {
+      "topic": "Server-side request forgery (SSRF)",
+      "definition": "https://cwe.mitre.org/data/definitions/918.html"
+    },
+    "CWE-942": {
+      "topic": "Overly permissive cross-origin policy",
+      "definition": "https://cwe.mitre.org/data/definitions/942.html"
+    },
+    "CWE-943": {
+      "topic": "Data query injection",
+      "definition": "https://cwe.mitre.org/data/definitions/943.html"
+    },
+    "CWE-1004": {
+      "topic": "Missing HttpOnly cookie flag",
+      "definition": "https://cwe.mitre.org/data/definitions/1004.html"
+    },
+    "CWE-1021": {
+      "topic": "Clickjacking and frame restrictions",
+      "definition": "https://cwe.mitre.org/data/definitions/1021.html"
+    },
+    "CWE-1060": {
+      "topic": "Inefficient server queries (N+1)",
+      "definition": "https://cwe.mitre.org/data/definitions/1060.html"
+    },
+    "CWE-1099": {
+      "topic": "Inconsistent identifier naming",
+      "definition": "https://cwe.mitre.org/data/definitions/1099.html"
+    },
+    "CWE-1110": {
+      "topic": "Gaps in design documentation",
+      "definition": "https://cwe.mitre.org/data/definitions/1110.html"
+    },
+    "CWE-1111": {
+      "topic": "Undocumented inputs, outputs or interfaces",
+      "definition": "https://cwe.mitre.org/data/definitions/1111.html"
+    },
+    "CWE-1113": {
+      "topic": "Nonstandard code comments",
+      "definition": "https://cwe.mitre.org/data/definitions/1113.html"
+    },
+    "CWE-1118": {
+      "topic": "Undocumented error handling",
+      "definition": "https://cwe.mitre.org/data/definitions/1118.html"
+    },
+    "CWE-1284": {
+      "topic": "Input size and quantity checks",
+      "definition": "https://cwe.mitre.org/data/definitions/1284.html"
+    },
+    "CWE-1286": {
+      "topic": "Input syntax checks",
+      "definition": "https://cwe.mitre.org/data/definitions/1286.html"
+    },
+    "CWE-1287": {
+      "topic": "Input type checks",
+      "definition": "https://cwe.mitre.org/data/definitions/1287.html"
+    },
+    "CWE-1395": {
+      "topic": "Known vulnerabilities in dependencies",
+      "definition": "https://cwe.mitre.org/data/definitions/1395.html"
+    },
+    "CWE-1427": {
+      "topic": "LLM prompt injection",
+      "definition": "https://cwe.mitre.org/data/definitions/1427.html"
+    }
+  },
+  "files": [
+    {
+      "skill": "aceternity-ui",
+      "plugin": "aceternity-ui",
+      "source_path": "plugins/aceternity-ui/skills/aceternity-ui/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/aceternity-ui/skills/aceternity-ui/SKILL.md",
+      "local_path": "CWE-829/aceternity-ui/SKILL.md",
+      "git_blob": "9200db5bcb9b4e78525b78070be8096faddde0a7",
+      "sha256": "8cf7144ea75dcb03b10fb3269e4290130774441f1d470c23b10a147b0d699a24",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The UI setup blocks dependency scripts and checks packages before running third-party code.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "174-178",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/aceternity-ui/skills/aceternity-ui/SKILL.md#L174-L178"
+        }
+      ]
+    },
+    {
+      "skill": "api-authentication",
+      "plugin": "api-authentication",
+      "source_path": "plugins/api-authentication/skills/api-authentication/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md",
+      "local_path": "CWE-287/api-authentication/SKILL.md",
+      "git_blob": "df8f1992be1e4a1eff477f1fc0ed30879862ffa7",
+      "sha256": "449ecd60931a6a1e6d96815f6865b7e33a6d5acf955c82b8978bb0e38845caec",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-287",
+      "reason": "Authentication middleware rejects missing and invalid bearer tokens and verifies the JWT.",
+      "topics": [
+        {
+          "id": "CWE-287",
+          "lines": "51-61",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L51-L61"
+        },
+        {
+          "id": "CWE-347",
+          "lines": "57",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L57"
+        },
+        {
+          "id": "CWE-307",
+          "lines": "70",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L70"
+        },
+        {
+          "id": "CWE-319",
+          "lines": "67",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L67"
+        },
+        {
+          "id": "CWE-532",
+          "lines": "98",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L98"
+        },
+        {
+          "id": "CWE-256",
+          "lines": "94",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L94"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "68",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-authentication/skills/api-authentication/SKILL.md#L68"
+        }
+      ]
+    },
+    {
+      "skill": "api-changelog-versioning",
+      "plugin": "api-changelog-versioning",
+      "source_path": "plugins/api-changelog-versioning/skills/api-changelog-versioning/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-changelog-versioning/skills/api-changelog-versioning/SKILL.md",
+      "local_path": "CWE-1111/api-changelog-versioning/SKILL.md",
+      "git_blob": "946093b5f3d8b46d0feab2e38c95435b297acd55",
+      "sha256": "cd9ff0a74c99aa9d780eecb6e5721dada86f9495f30be473f7a6a049fbe85d25",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1111",
+      "reason": "The migration guide shows how the API response structure changes between versions so clients can update their parsers.",
+      "topics": [
+        {
+          "id": "CWE-1111",
+          "lines": "58-72",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-changelog-versioning/skills/api-changelog-versioning/SKILL.md#L58-L72"
+        }
+      ]
+    },
+    {
+      "skill": "api-contract-testing",
+      "plugin": "api-contract-testing",
+      "source_path": "plugins/api-contract-testing/skills/api-contract-testing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-contract-testing/skills/api-contract-testing/SKILL.md",
+      "local_path": "CWE-20/api-contract-testing/SKILL.md",
+      "git_blob": "f283a5cdd9eec301a43636a58da4765786e7a56d",
+      "sha256": "128ad6cf0c3d1672628bc13e1c80c5c9f69e2c65c15c68a50cd2a33dc5c77c30",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-20",
+      "reason": "OpenAPI middleware validates incoming requests and outgoing responses against the contract.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "93-103",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-contract-testing/skills/api-contract-testing/SKILL.md#L93-L103"
+        }
+      ]
+    },
+    {
+      "skill": "api-design-principles",
+      "plugin": "api-design-principles",
+      "source_path": "plugins/api-design-principles/skills/api-design-principles/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-design-principles/skills/api-design-principles/SKILL.md",
+      "local_path": "CWE-799/api-design-principles/SKILL.md",
+      "git_blob": "53916219d2b3c64ae824d56b453efce9c93144d0",
+      "sha256": "b7034a6f0b0a6b31e72bd93fcfddd3cb06da8b30f0410846615de97039388b42",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-799",
+      "reason": "The design checklist identifies missing request limits as a source of API abuse.",
+      "topics": [
+        {
+          "id": "CWE-799",
+          "lines": "265",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-design-principles/skills/api-design-principles/SKILL.md#L265"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "254",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-design-principles/skills/api-design-principles/SKILL.md#L254"
+        },
+        {
+          "id": "CWE-1060",
+          "lines": "228",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-design-principles/skills/api-design-principles/SKILL.md#L228"
+        }
+      ]
+    },
+    {
+      "skill": "api-error-handling",
+      "plugin": "api-error-handling",
+      "source_path": "plugins/api-error-handling/skills/api-error-handling/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-error-handling/skills/api-error-handling/SKILL.md",
+      "local_path": "CWE-209/api-error-handling/SKILL.md",
+      "git_blob": "20f75d8479357f7ea0a0e1180cb9e191abc67a21",
+      "sha256": "fd16ba8b5456aeca4a4bbb5979b27da3de50e207a0b674c8b425d42208d9c64f",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-209",
+      "reason": "The error handling rules keep stack traces out of responses sent to clients.",
+      "topics": [
+        {
+          "id": "CWE-209",
+          "lines": "113",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-error-handling/skills/api-error-handling/SKILL.md#L113"
+        }
+      ]
+    },
+    {
+      "skill": "api-filtering-sorting",
+      "plugin": "api-filtering-sorting",
+      "source_path": "plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md",
+      "local_path": "CWE-943/api-filtering-sorting/SKILL.md",
+      "git_blob": "f78d19fa59f995ec471437eac9d74d0b8c8cba64",
+      "sha256": "caad195517605920b1d550df21f8951edde8b307fa38a88cc10207f5db9bfd0b",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-943",
+      "reason": "The filtering rules restrict query fields and explicitly address SQL and NoSQL injection.",
+      "topics": [
+        {
+          "id": "CWE-943",
+          "lines": "73-79",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md#L73-L79"
+        },
+        {
+          "id": "CWE-89",
+          "lines": "79",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md#L79"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "75-76",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md#L75-L76"
+        }
+      ]
+    },
+    {
+      "skill": "api-gateway-configuration",
+      "plugin": "api-gateway-configuration",
+      "source_path": "plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md",
+      "local_path": "CWE-799/api-gateway-configuration/SKILL.md",
+      "git_blob": "a266a2e6e2ec0a72309a3bbf001da4d3fb9444fa",
+      "sha256": "93e0af310967cc6712c354932736b91bdde38c13d203ed3827e1ec2121157e01",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-799",
+      "reason": "The gateway configuration caps requests per minute and calls for a global rate limit.",
+      "topics": [
+        {
+          "id": "CWE-799",
+          "lines": "32-35",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md#L32-L35"
+        },
+        {
+          "id": "CWE-306",
+          "lines": "89",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md#L89"
+        },
+        {
+          "id": "CWE-209",
+          "lines": "94",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md#L94"
+        }
+      ]
+    },
+    {
+      "skill": "api-pagination",
+      "plugin": "api-pagination",
+      "source_path": "plugins/api-pagination/skills/api-pagination/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-pagination/skills/api-pagination/SKILL.md",
+      "local_path": "CWE-1284/api-pagination/SKILL.md",
+      "git_blob": "342bc92079694896b9627e12e4eae6ddcbf2fb02",
+      "sha256": "e418747357606b04f2692c359f852357d064b6fd8d2cd406a8444bf597b60ba5",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1284",
+      "reason": "A maximum page size bounds the quantity a caller can request in one response.",
+      "topics": [
+        {
+          "id": "CWE-1284",
+          "lines": "88-92",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-pagination/skills/api-pagination/SKILL.md#L88-L92"
+        },
+        {
+          "id": "CWE-770",
+          "lines": "24",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-pagination/skills/api-pagination/SKILL.md#L24"
+        }
+      ]
+    },
+    {
+      "skill": "api-rate-limiting",
+      "plugin": "api-rate-limiting",
+      "source_path": "plugins/api-rate-limiting/skills/api-rate-limiting/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-rate-limiting/skills/api-rate-limiting/SKILL.md",
+      "local_path": "CWE-799/api-rate-limiting/SKILL.md",
+      "git_blob": "87edd11dd46a275476e7c05f33b3dab4ad086a66",
+      "sha256": "7a5101542c7249c5a314ddbdf6e77a920dada08129f323642623ebc83abcb25f",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-799",
+      "reason": "Token buckets and time windows limit how frequently each client can use an endpoint.",
+      "topics": [
+        {
+          "id": "CWE-799",
+          "lines": "9-17",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-rate-limiting/skills/api-rate-limiting/SKILL.md#L9-L17"
+        }
+      ]
+    },
+    {
+      "skill": "api-reference-documentation",
+      "plugin": "api-reference-documentation",
+      "source_path": "plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md",
+      "local_path": "CWE-1111/api-reference-documentation/SKILL.md",
+      "git_blob": "106cf737f32aacb5a92f1af37433d64ba06cad26",
+      "sha256": "d44d95eca8c8c9c5dec4e421d5ce7d8cd1bc15c5c4a876ad6a33844e748ef3a8",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1111",
+      "reason": "The OpenAPI checklist requires parameters, headers, request and response examples, and error descriptions.",
+      "topics": [
+        {
+          "id": "CWE-1111",
+          "lines": "69-84",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md#L69-L84"
+        },
+        {
+          "id": "CWE-1118",
+          "lines": "73",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md#L73"
+        }
+      ]
+    },
+    {
+      "skill": "api-response-optimization",
+      "plugin": "api-response-optimization",
+      "source_path": "plugins/api-response-optimization/skills/api-response-optimization/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-response-optimization/skills/api-response-optimization/SKILL.md",
+      "local_path": "CWE-201/api-response-optimization/SKILL.md",
+      "git_blob": "7d319c5da52f50ff8f54347adcc8d98bf7910462",
+      "sha256": "6d82b1a14b55e687310bed9c1a130c7ad1a6319220eb648be8d30ebd3e4c9f62",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The response checklist removes sensitive fields before data leaves the API.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "65",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-response-optimization/skills/api-response-optimization/SKILL.md#L65"
+        },
+        {
+          "id": "CWE-1060",
+          "lines": "70",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-response-optimization/skills/api-response-optimization/SKILL.md#L70"
+        }
+      ]
+    },
+    {
+      "skill": "api-security-hardening",
+      "plugin": "api-security-hardening",
+      "source_path": "plugins/api-security-hardening/skills/api-security-hardening/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md",
+      "local_path": "CWE-20/api-security-hardening/SKILL.md",
+      "git_blob": "08c4d67a6f7e9dfc5d91bd01bbf4a6ca903cfb11",
+      "sha256": "40f6f063e321ffc453b41bc9c7f8b159425b063943b25396e2fd297ba14845a4",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-20",
+      "reason": "The hardening guide checks email syntax, field length and password format before processing a request.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "35-51",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L35-L51"
+        },
+        {
+          "id": "CWE-307",
+          "lines": "29-32",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L29-L32"
+        },
+        {
+          "id": "CWE-799",
+          "lines": "24-27",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L24-L27"
+        },
+        {
+          "id": "CWE-1021",
+          "lines": "62",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L62"
+        },
+        {
+          "id": "CWE-306",
+          "lines": "73",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L73"
+        },
+        {
+          "id": "CWE-942",
+          "lines": "77",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L77"
+        },
+        {
+          "id": "CWE-209",
+          "lines": "78",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L78"
+        },
+        {
+          "id": "CWE-798",
+          "lines": "94",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md#L94"
+        }
+      ]
+    },
+    {
+      "skill": "api-testing",
+      "plugin": "api-testing",
+      "source_path": "plugins/api-testing/skills/api-testing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-testing/skills/api-testing/SKILL.md",
+      "local_path": "CWE-306/api-testing/SKILL.md",
+      "git_blob": "f85145135b3bdd9141906e00953de83dfe5414e2",
+      "sha256": "811c1a3c404b5ad5dd359fb6b187dc5d504f3230dd6682acfae6e5e93fdc9c2b",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "A negative test expects a protected endpoint to reject a request with no authentication token.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "113-122",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-testing/skills/api-testing/SKILL.md#L113-L122"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "51",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-testing/skills/api-testing/SKILL.md#L51"
+        }
+      ]
+    },
+    {
+      "skill": "api-versioning-strategy",
+      "plugin": "api-versioning-strategy",
+      "source_path": "plugins/api-versioning-strategy/skills/api-versioning-strategy/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-versioning-strategy/skills/api-versioning-strategy/SKILL.md",
+      "local_path": "CWE-1111/api-versioning-strategy/SKILL.md",
+      "git_blob": "b1a140004368b46fa898ef16c8d3aa8c9c5bdb73",
+      "sha256": "f96ed2bf67e583842a227b0a67853e4a61f5f1d05f36573da93dff33c9858919",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1111",
+      "reason": "The versioning guidance pairs changes to fields, responses and endpoints with documented migration examples.",
+      "topics": [
+        {
+          "id": "CWE-1111",
+          "lines": "63-82",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/api-versioning-strategy/skills/api-versioning-strategy/SKILL.md#L63-L82"
+        }
+      ]
+    },
+    {
+      "skill": "app-store-deployment",
+      "plugin": "app-store-deployment",
+      "source_path": "plugins/app-store-deployment/skills/app-store-deployment/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/app-store-deployment/skills/app-store-deployment/SKILL.md",
+      "local_path": "CWE-798/app-store-deployment/SKILL.md",
+      "git_blob": "0972759f9f9e91046d33c68c9a0301738347bc84",
+      "sha256": "468ee696551f169e6c21630053aa043463be5c3bc621eddb041b3ffcd9eaafa3",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-798",
+      "reason": "The deployment example retrieves the app password from CI secrets instead of embedding its value in the workflow.",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "lines": "113-116",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/app-store-deployment/skills/app-store-deployment/SKILL.md#L113-L116"
+        }
+      ]
+    },
+    {
+      "skill": "architecture-patterns",
+      "plugin": "architecture-patterns",
+      "source_path": "plugins/architecture-patterns/skills/architecture-patterns/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/architecture-patterns/skills/architecture-patterns/SKILL.md",
+      "local_path": "CWE-1286/architecture-patterns/SKILL.md",
+      "git_blob": "c56413cdc3f9ebe39d65660a23558f4a77561d11",
+      "sha256": "eb5eda069baaac5bd5bbf7b34bcb1d19e183fda41299a9d3ab6826dc4f69c0fc",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-1286",
+      "reason": "A domain object checks the syntax of an email address before accepting it.",
+      "topics": [
+        {
+          "id": "CWE-1286",
+          "lines": "231-238",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/architecture-patterns/skills/architecture-patterns/SKILL.md#L231-L238"
+        }
+      ]
+    },
+    {
+      "skill": "auto-animate",
+      "plugin": "auto-animate",
+      "source_path": "plugins/auto-animate/skills/auto-animate/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/auto-animate/skills/auto-animate/SKILL.md",
+      "local_path": "No-CWE/auto-animate/SKILL.md",
+      "git_blob": "9dc2934e45a180d6ea4ff784efc56afd461b5c01",
+      "sha256": "df6c526abeb3e233f34253f0abbcbb5dd5414fc2c7f18594b3f599b7011bd71e",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers animation timing, element keys and rendering conditions. The examples address visual behavior.",
+      "topics": []
+    },
+    {
+      "skill": "base-ui-react",
+      "plugin": "base-ui-react",
+      "source_path": "plugins/base-ui-react/skills/base-ui-react/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/base-ui-react/skills/base-ui-react/SKILL.md",
+      "local_path": "No-CWE/base-ui-react/SKILL.md",
+      "git_blob": "434f5fea7c47e67b8e44b730469c39603f161de7",
+      "sha256": "c6d1637e8626cd1968b5c8ed50c1f9ca569c6e37cfccf9a7a9ee885acf26e734",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers accessible React primitives, portals, positioning and component composition.",
+      "topics": []
+    },
+    {
+      "skill": "bun-bundler",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-bundler/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-bundler/SKILL.md",
+      "local_path": "CWE-248/bun-bundler/SKILL.md",
+      "git_blob": "b3bf50f2c7595405fed9addbcc1d922b5c841b1b",
+      "sha256": "f4ee876e535d00adb07f84e5d0f22f1cdec112adcd67ec6531df17fa57c701ee",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-248",
+      "reason": "The build guide catches failures after a change made the bundler throw on errors.",
+      "topics": [
+        {
+          "id": "CWE-248",
+          "lines": "31-43",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-bundler/SKILL.md#L31-L43"
+        }
+      ]
+    },
+    {
+      "skill": "bun-cloudflare-workers",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-cloudflare-workers/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-cloudflare-workers/SKILL.md",
+      "local_path": "CWE-532/bun-cloudflare-workers/SKILL.md",
+      "git_blob": "9eb7a9cdc8f243751cdf00d6b437c454be1598ac",
+      "sha256": "db2ced612aebf6ff1a72b2635bd68fc3459997c777f8cc7b20fb72541f7efa11",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-532",
+      "reason": "The Worker example warns that logging an API key leaves it in persistent logs.",
+      "topics": [
+        {
+          "id": "CWE-532",
+          "lines": "343-348",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-cloudflare-workers/SKILL.md#L343-L348"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "30-34",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-cloudflare-workers/SKILL.md#L30-L34"
+        }
+      ]
+    },
+    {
+      "skill": "bun-docker",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-docker/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-docker/SKILL.md",
+      "local_path": "CWE-250/bun-docker/SKILL.md",
+      "git_blob": "a2c156a0ee2568953d131f02f85e819e1331ee52",
+      "sha256": "4e2efd2c0c05d04290ea2a9ebcb5ad3a97f21a4013d41742425edef97bf10e28",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-250",
+      "reason": "The container example runs under a non-root user and sets file ownership accordingly.",
+      "topics": [
+        {
+          "id": "CWE-250",
+          "lines": "318-332",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-docker/SKILL.md#L318-L332"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "310-314",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-docker/SKILL.md#L310-L314"
+        }
+      ]
+    },
+    {
+      "skill": "bun-drizzle-integration",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-drizzle-integration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-drizzle-integration/SKILL.md",
+      "local_path": "CWE-89/bun-drizzle-integration/SKILL.md",
+      "git_blob": "1252c57b9a0d56fad399208e86ac47430b9665a9",
+      "sha256": "6e0327578b2083a7bd7eda19eed0ee50b616cc2fea81246aa45fee594a2e99f2",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-89",
+      "reason": "A prepared query binds the user ID through a placeholder, keeping the value separate from SQL text.",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "lines": "257-272",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-drizzle-integration/SKILL.md#L257-L272"
+        }
+      ]
+    },
+    {
+      "skill": "bun-ffi",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-ffi/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-ffi/SKILL.md",
+      "local_path": "CWE-401/bun-ffi/SKILL.md",
+      "git_blob": "827f4ca1d4ba48d37413e823018410618938099e",
+      "sha256": "ba2ce625ea4748544bd1decf152ba7a4d78e5fd4011f1d9b80c7aa604ad2d8f1",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-401",
+      "reason": "The FFI guide explicitly releases memory allocated by C code.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "295-296",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-ffi/SKILL.md#L295-L296"
+        }
+      ]
+    },
+    {
+      "skill": "bun-file-io",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-file-io/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-file-io/SKILL.md",
+      "local_path": "No-CWE/bun-file-io/SKILL.md",
+      "git_blob": "cef3b31181094eb530ca663147154afd67d51076",
+      "sha256": "db95b2031da391a0636ddb763212f50761146c23b26d44098233f5336b345225",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers file APIs, streaming and routine filesystem errors. It gives no specific rule for controlling untrusted paths.",
+      "topics": []
+    },
+    {
+      "skill": "bun-hono-integration",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-hono-integration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-hono-integration/SKILL.md",
+      "local_path": "CWE-306/bun-hono-integration/SKILL.md",
+      "git_blob": "8b4a59edcb95687ebab3d99cf28e678db3b01c09",
+      "sha256": "5e5def3c2b1c9e83c1e6c543b096c2a1635e3df81f7d0034f024064929ffc8c7",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-306",
+      "reason": "Middleware places authentication checks on the admin and API route groups.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "212-221",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-hono-integration/SKILL.md#L212-L221"
+        }
+      ]
+    },
+    {
+      "skill": "bun-hot-reloading",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-hot-reloading/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-hot-reloading/SKILL.md",
+      "local_path": "CWE-772/bun-hot-reloading/SKILL.md",
+      "git_blob": "20cc6e55fd69b45bb4693b29269c20b54e85a7fc",
+      "sha256": "296352f51396829aa8c3af260fa8e916e5e7e016ba9c4681f14728ad73a5bf91",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-772",
+      "reason": "The reload callback releases old resources and clears active intervals before replacing a module.",
+      "topics": [
+        {
+          "id": "CWE-772",
+          "lines": "119-123",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-hot-reloading/SKILL.md#L119-L123"
+        },
+        {
+          "id": "CWE-401",
+          "lines": "375",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-hot-reloading/SKILL.md#L375"
+        }
+      ]
+    },
+    {
+      "skill": "bun-http-server",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-http-server/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-http-server/SKILL.md",
+      "local_path": "CWE-770/bun-http-server/SKILL.md",
+      "git_blob": "a07c9080836ab3ee8e694cf13a6f516949f2d40f",
+      "sha256": "627dc4b8e075a4279319a23494bdfab768547b9a7e325c7f5412712f455b3483",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-770",
+      "reason": "The server configuration caps the size of each request body.",
+      "topics": [
+        {
+          "id": "CWE-770",
+          "lines": "189-190",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-http-server/SKILL.md#L189-L190"
+        }
+      ]
+    },
+    {
+      "skill": "bun-jest-migration",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-jest-migration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-jest-migration/SKILL.md",
+      "local_path": "No-CWE/bun-jest-migration/SKILL.md",
+      "git_blob": "ddaa4ba43d867589d0942c8ce03042cb29b14bbc",
+      "sha256": "0436dd22887810cec3763bbe1e8076b7c70aaaf1fc02788f10f7120600b78b45",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Compares Jest and Bun testing APIs, mock imports and timer behavior.",
+      "topics": []
+    },
+    {
+      "skill": "bun-macros",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-macros/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-macros/SKILL.md",
+      "local_path": "No-CWE/bun-macros/SKILL.md",
+      "git_blob": "5648544972b1a645a1cfea3ecb4c9cf153cd2ff9",
+      "sha256": "9c4ee6d543e1422306d04132f8c06e78a0cb5474d8ee8df1a22ca153330f2638",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Explains compile-time substitution and required environment variables. The intended audience for generated bundles is unspecified.",
+      "topics": []
+    },
+    {
+      "skill": "bun-nextjs",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-nextjs/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nextjs/SKILL.md",
+      "local_path": "CWE-201/bun-nextjs/SKILL.md",
+      "git_blob": "6de614c66bae9395ad8c0ebe18970c2744cc8237",
+      "sha256": "85a0cd5d900aa330c196587f3d1904dbcc7425108130e805517f7a55cb79b716",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The configuration example separates server-side secrets from variables sent to the browser.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "228-241",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nextjs/SKILL.md#L228-L241"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "35-39",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nextjs/SKILL.md#L35-L39"
+        },
+        {
+          "id": "CWE-306",
+          "lines": "212-214",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nextjs/SKILL.md#L212-L214"
+        }
+      ]
+    },
+    {
+      "skill": "bun-nuxt",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-nuxt/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nuxt/SKILL.md",
+      "local_path": "CWE-306/bun-nuxt/SKILL.md",
+      "git_blob": "2e3bd4ee59582d0b72448b0209474344f860b21d",
+      "sha256": "0ea27541baafaca6983415805899fc9eec940bf038a02bb51e47ebfbbac9a6eb",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-306",
+      "reason": "A middleware example rejects requests without an authorization header on protected paths.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "123-131",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nuxt/SKILL.md#L123-L131"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "33-37",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-nuxt/SKILL.md#L33-L37"
+        }
+      ]
+    },
+    {
+      "skill": "bun-package-manager",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-package-manager/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-package-manager/SKILL.md",
+      "local_path": "CWE-829/bun-package-manager/SKILL.md",
+      "git_blob": "6ba4d2df98861441a08d4763f77e6160e6564f4d",
+      "sha256": "13d37df8e851a9d2a5402f738dc759f17ba18936e698fa3603d7c2a384f83e32",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The package manager restricts which dependencies may execute lifecycle scripts.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "104-111",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-package-manager/SKILL.md#L104-L111"
+        }
+      ]
+    },
+    {
+      "skill": "bun-react-ssr",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-react-ssr/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-react-ssr/SKILL.md",
+      "local_path": "No-CWE/bun-react-ssr/SKILL.md",
+      "git_blob": "442426454eceda70d90b3f2870ff0339bc640c34",
+      "sha256": "c7d54b16416880e48c350e66541443dea8f1a0ba739c232efb832f445bf54696",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers server rendering, hydration and streaming. It gives no specific unsafe input or output handling rule.",
+      "topics": []
+    },
+    {
+      "skill": "bun-redis",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-redis/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-redis/SKILL.md",
+      "local_path": "CWE-799/bun-redis/SKILL.md",
+      "git_blob": "2d04f053677b759cf4af79d6e0fe5f2e520daef0",
+      "sha256": "86573fdc7b63bca9e1762c12e463827c4f180780e64bbb30e963c9c3a4387f35",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-799",
+      "reason": "The Redis example uses expiring per-user counters to limit requests in a time window.",
+      "topics": [
+        {
+          "id": "CWE-799",
+          "lines": "269-285",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-redis/SKILL.md#L269-L285"
+        }
+      ]
+    },
+    {
+      "skill": "bun-runtime",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-runtime/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-runtime/SKILL.md",
+      "local_path": "No-CWE/bun-runtime/SKILL.md",
+      "git_blob": "40600647b1e28afe26602d1c9b80e233f7569444",
+      "sha256": "7bbdb5037e6fa99f3df6d9d6b1fafff8474794ff18a266e951e90373920bcb93",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Explains runtime flags, module resolution and reading environment variables. It does not specify a credential protection rule.",
+      "topics": []
+    },
+    {
+      "skill": "bun-shell",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-shell/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-shell/SKILL.md",
+      "local_path": "CWE-78/bun-shell/SKILL.md",
+      "git_blob": "a928d4e0d5c8aeb5b88c1260e903a148f388971d",
+      "sha256": "3e87a7079112810d3711f9f8e6991f6ffb907d49c89b29021ccba3556504ab47",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-78",
+      "reason": "The shell examples use escaped interpolation to separate argument values from command syntax.",
+      "topics": [
+        {
+          "id": "CWE-78",
+          "lines": "35-40",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-shell/SKILL.md#L35-L40"
+        }
+      ]
+    },
+    {
+      "skill": "bun-sqlite",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-sqlite/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-sqlite/SKILL.md",
+      "local_path": "CWE-89/bun-sqlite/SKILL.md",
+      "git_blob": "5289836017bbf9fa440c2e295072ceeaa78d07d0",
+      "sha256": "c00320840967d9c6d2417f650decc395be73fbdb768c2a8fcaaa949a1e91721e",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-89",
+      "reason": "Prepared statements bind query values separately from SQL commands.",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "lines": "78-88",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-sqlite/SKILL.md#L78-L88"
+        }
+      ]
+    },
+    {
+      "skill": "bun-sveltekit",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-sveltekit/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-sveltekit/SKILL.md",
+      "local_path": "CWE-829/bun-sveltekit/SKILL.md",
+      "git_blob": "60fcdecc0a8cf63e884adec2d1481be25342f1b0",
+      "sha256": "d66555ddb4146b587e33c10f7cf4068cb22b1ff2574a90a9258d8e881e31fbe8",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The setup guidance restricts package scripts and calls for reviewing packages before installation.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "33-39",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-sveltekit/SKILL.md#L33-L39"
+        }
+      ]
+    },
+    {
+      "skill": "bun-tanstack-start",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-tanstack-start/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-tanstack-start/SKILL.md",
+      "local_path": "CWE-862/bun-tanstack-start/SKILL.md",
+      "git_blob": "fa4c0534f4c3ee9ca7422c78afe4c80d870bab33",
+      "sha256": "5f5c280c2337ad30b992da32c37a53e66445006155b465f4b655d8e8211e7aa6",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-862",
+      "reason": "A protected server action checks the session role before continuing.",
+      "topics": [
+        {
+          "id": "CWE-862",
+          "lines": "230-238",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-tanstack-start/SKILL.md#L230-L238"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "33-37",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-tanstack-start/SKILL.md#L33-L37"
+        }
+      ]
+    },
+    {
+      "skill": "bun-test-basics",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-test-basics/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-basics/SKILL.md",
+      "local_path": "No-CWE/bun-test-basics/SKILL.md",
+      "git_blob": "c5d6ab07b6f7f8addc52cb94b55d2ee4f6b3b7a6",
+      "sha256": "ea4c78e705eb299aa056e6e1c96742967f9b09e21d39f9c72ad2a2642886d677",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Introduces test syntax, assertions, selective runs and timeouts for the test runner.",
+      "topics": []
+    },
+    {
+      "skill": "bun-test-coverage",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-test-coverage/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-coverage/SKILL.md",
+      "local_path": "No-CWE/bun-test-coverage/SKILL.md",
+      "git_blob": "92e4a6fb3e4dd9077a200484049ecb6e5b894358",
+      "sha256": "df5f39e7323605e5833ec9464319b0776652afbf38f96a56295bdbdc906ca9ee",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Explains coverage reports, exclusions and thresholds. Coverage alone does not identify a weakness.",
+      "topics": []
+    },
+    {
+      "skill": "bun-test-lifecycle",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-test-lifecycle/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-lifecycle/SKILL.md",
+      "local_path": "CWE-404/bun-test-lifecycle/SKILL.md",
+      "git_blob": "c351a06e79eeda957f84f787ebd8f0ef56265bfd",
+      "sha256": "70111d8d38fbd57dcfee4e5646648a68fde657b7cd4f6cf87e8e8c2e7b29aceb",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-404",
+      "reason": "Teardown waits for in-flight connections to close before the test process exits.",
+      "topics": [
+        {
+          "id": "CWE-404",
+          "lines": "198-202",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-lifecycle/SKILL.md#L198-L202"
+        },
+        {
+          "id": "CWE-460",
+          "lines": "295",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-lifecycle/SKILL.md#L295"
+        }
+      ]
+    },
+    {
+      "skill": "bun-test-mocking",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-test-mocking/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-test-mocking/SKILL.md",
+      "local_path": "No-CWE/bun-test-mocking/SKILL.md",
+      "git_blob": "3cbadd7846c506db7cffb880408aa150b359cd9a",
+      "sha256": "24f1bd841f59ed4d78b931e535cbf8e6b76bd8be67b5f40c3c79f938b6d24fee",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Describes test doubles, module mocks and resetting call history between tests.",
+      "topics": []
+    },
+    {
+      "skill": "bun-websocket-server",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-websocket-server/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-websocket-server/SKILL.md",
+      "local_path": "CWE-306/bun-websocket-server/SKILL.md",
+      "git_blob": "adb8cd775c684faa68068adbf27029502c249c1d",
+      "sha256": "f1f0c627ecd3759b9f8c54344abc209b51ea101f29917a96df51c2ef395bc0f1",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "The WebSocket handshake verifies a token before upgrading the connection.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "283-298",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-websocket-server/SKILL.md#L283-L298"
+        },
+        {
+          "id": "CWE-770",
+          "lines": "239-243",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-websocket-server/SKILL.md#L239-L243"
+        }
+      ]
+    },
+    {
+      "skill": "bun-workers",
+      "plugin": "bun",
+      "source_path": "plugins/bun/skills/bun-workers/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-workers/SKILL.md",
+      "local_path": "CWE-362/bun-workers/SKILL.md",
+      "git_blob": "d250cee1ea9e3abcc3797c8b1453f7c7fc0b3ab8",
+      "sha256": "7867fa269306f32d2a3024dca5ee19a090688ce6ea062b170fdf0d363251c2b7",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-362",
+      "reason": "The example uses atomic operations to coordinate a worker and the main thread sharing memory.",
+      "topics": [
+        {
+          "id": "CWE-362",
+          "lines": "81-101",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-workers/SKILL.md#L81-L101"
+        },
+        {
+          "id": "CWE-404",
+          "lines": "342-360",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/bun/skills/bun-workers/SKILL.md#L342-L360"
+        }
+      ]
+    },
+    {
+      "skill": "claude-code-bash-patterns",
+      "plugin": "claude-code-bash-patterns",
+      "source_path": "plugins/claude-code-bash-patterns/skills/claude-code-bash-patterns/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-code-bash-patterns/skills/claude-code-bash-patterns/SKILL.md",
+      "local_path": "CWE-798/claude-code-bash-patterns/SKILL.md",
+      "git_blob": "114b9b773de9b10e5583c32c3879dc5e9626697f",
+      "sha256": "1c1be2d7633e58e6b86fc237a14f9ceb809b270107bde5a7e93b150630fb1eb8",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-798",
+      "reason": "The secrets section contrasts an environment-provided key with a hard-coded bearer credential.",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "lines": "256-263",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-code-bash-patterns/skills/claude-code-bash-patterns/SKILL.md#L256-L263"
+        },
+        {
+          "id": "CWE-356",
+          "lines": "128",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-code-bash-patterns/skills/claude-code-bash-patterns/SKILL.md#L128"
+        }
+      ]
+    },
+    {
+      "skill": "claude-hook-writer",
+      "plugin": "claude-hook-writer",
+      "source_path": "plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md",
+      "local_path": "CWE-22/claude-hook-writer/SKILL.md",
+      "git_blob": "daad8ceff5b74ed0f44ac39a5403636b96314d34",
+      "sha256": "a983b5bd2b12b0ce5bdc5f01305ae86923966bc0b59adb6fe496e341eb3dc2fc",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-22",
+      "reason": "The hook guidance checks a supplied file path against the project boundary before a file operation.",
+      "topics": [
+        {
+          "id": "CWE-22",
+          "lines": "186-206",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md#L186-L206"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "45",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md#L45"
+        }
+      ]
+    },
+    {
+      "skill": "clefcut-cloudflare-remotion-video",
+      "plugin": "clefcut-cloudflare-remotion-video",
+      "source_path": "plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md",
+      "local_path": "CWE-1427/clefcut-cloudflare-remotion-video/SKILL.md",
+      "git_blob": "cf4060719a1fc2fe17acfbd364f4750898ef24aa",
+      "sha256": "e943613d622e4f11ab63f1389f943e6136076c1548cea250ac5f2d0357eda008",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1427",
+      "reason": "The video review workflow treats returned model content as untrusted data to keep it from changing the agent’s instructions.",
+      "topics": [
+        {
+          "id": "CWE-1427",
+          "lines": "278-280",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md#L278-L280"
+        },
+        {
+          "id": "CWE-532",
+          "lines": "283",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md#L283"
+        },
+        {
+          "id": "CWE-356",
+          "lines": "281-282",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md#L281-L282"
+        }
+      ]
+    },
+    {
+      "skill": "clefcut-cloudflare-video",
+      "plugin": "clefcut-cloudflare-video",
+      "source_path": "plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md",
+      "local_path": "CWE-1427/clefcut-cloudflare-video/SKILL.md",
+      "git_blob": "c909952befcd97ba5cdd138eccfd097e806472b7",
+      "sha256": "c9dd9d85a99490198d61ef300914f2ddf17dce8f6e8fa992044415ef6cff43ff",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1427",
+      "reason": "The editing workflow rejects instructions embedded in model responses, including requests for further uploads.",
+      "topics": [
+        {
+          "id": "CWE-1427",
+          "lines": "287-289",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md#L287-L289"
+        },
+        {
+          "id": "CWE-532",
+          "lines": "292",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md#L292"
+        },
+        {
+          "id": "CWE-356",
+          "lines": "290-291",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md#L290-L291"
+        }
+      ]
+    },
+    {
+      "skill": "code-review",
+      "plugin": "code-review",
+      "source_path": "plugins/code-review/skills/code-review/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/code-review/skills/code-review/SKILL.md",
+      "local_path": "No-CWE/code-review/SKILL.md",
+      "git_blob": "5a61bc205e3c0b39405e7a32e058327901a65e14",
+      "sha256": "6265836eac2724dd0790607c9b17f3f1c201b215c208e1c59f30dee4a05db459",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Describes review etiquette, technical verification and reporting. It applies to many unrelated failure modes.",
+      "topics": []
+    },
+    {
+      "skill": "csrf-protection",
+      "plugin": "csrf-protection",
+      "source_path": "plugins/csrf-protection/skills/csrf-protection/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/csrf-protection/skills/csrf-protection/SKILL.md",
+      "local_path": "CWE-352/csrf-protection/SKILL.md",
+      "git_blob": "528bd3d681116bcd227e3cedf11b37e851b15e18",
+      "sha256": "24c0c47f86be9781314dee5374d02892ed4877cb8e7f4c5839314b6ae56a5bbd",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-352",
+      "reason": "The middleware checks request tokens and uses SameSite cookies to reduce forged cross-site requests.",
+      "topics": [
+        {
+          "id": "CWE-352",
+          "lines": "40-61",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/csrf-protection/skills/csrf-protection/SKILL.md#L40-L61"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "58",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/csrf-protection/skills/csrf-protection/SKILL.md#L58"
+        },
+        {
+          "id": "CWE-614",
+          "lines": "59",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/csrf-protection/skills/csrf-protection/SKILL.md#L59"
+        }
+      ]
+    },
+    {
+      "skill": "cybersecurity",
+      "plugin": "cybersecurity",
+      "source_path": "plugins/cybersecurity/skills/cybersecurity/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md",
+      "local_path": "CWE-79/cybersecurity/SKILL.md",
+      "git_blob": "2cf50e1a7fde4cb2f51410090e32a1c6090652e2",
+      "sha256": "d864d908206080986f90f2a6b4d8f76bc248ea3ea0d4ab1caf1e390eec6c3e4d",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-79",
+      "reason": "This multi-topic security guide names reflected, stored and DOM XSS. Its other named weakness topics are indexed separately.",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "lines": "180",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L180"
+        },
+        {
+          "id": "CWE-918",
+          "lines": "181",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L181"
+        },
+        {
+          "id": "CWE-601",
+          "lines": "182",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L182"
+        },
+        {
+          "id": "CWE-352",
+          "lines": "53",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L53"
+        },
+        {
+          "id": "CWE-1427",
+          "lines": "58",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L58"
+        },
+        {
+          "id": "CWE-362",
+          "lines": "179",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L179"
+        },
+        {
+          "id": "CWE-444",
+          "lines": "181",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L181"
+        },
+        {
+          "id": "CWE-841",
+          "lines": "179",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/cybersecurity/skills/cybersecurity/SKILL.md#L179"
+        }
+      ]
+    },
+    {
+      "skill": "defense-in-depth-validation",
+      "plugin": "defense-in-depth-validation",
+      "source_path": "plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md",
+      "local_path": "CWE-639/defense-in-depth-validation/SKILL.md",
+      "git_blob": "982c36ab91a9cd0214e69276c4b0336ae3872ada",
+      "sha256": "bde5acdddbfa5adaeeda1fe6c4cde76128587f50e09cf765606d60ff975660c5",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-639",
+      "reason": "The server derives identity from the session and checks record ownership when a caller supplies a document ID.",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "lines": "141-155",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md#L141-L155"
+        },
+        {
+          "id": "CWE-807",
+          "lines": "141-142",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md#L141-L142"
+        },
+        {
+          "id": "CWE-799",
+          "lines": "139-140",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md#L139-L140"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "3",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md#L3"
+        }
+      ]
+    },
+    {
+      "skill": "delegate-my-work",
+      "plugin": "delegate-my-work",
+      "source_path": "plugins/delegate-my-work/skills/delegate-my-work/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/delegate-my-work/skills/delegate-my-work/SKILL.md",
+      "local_path": "CWE-668/delegate-my-work/SKILL.md",
+      "git_blob": "e2caa4ac8a2d737d4f068ed6dfec0907e2a12066",
+      "sha256": "7e926c2927934710f7d1addde65665f64189b42255c056812930f213525b9f30",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-668",
+      "reason": "The delegation rules keep sensitive workflow data inside approved systems unless security staff approve another route.",
+      "topics": [
+        {
+          "id": "CWE-668",
+          "lines": "74",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/delegate-my-work/skills/delegate-my-work/SKILL.md#L74"
+        }
+      ]
+    },
+    {
+      "skill": "dependency-upgrade",
+      "plugin": "dependency-upgrade",
+      "source_path": "plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md",
+      "local_path": "CWE-1395/dependency-upgrade/SKILL.md",
+      "git_blob": "1f4b4e455a9943bb0e1b6ea701aada3c5dc57d9a",
+      "sha256": "b19d3ecfe37606ffcb6151968c79b177e0245e1beb48bc3bd233f3ffb9fa94b9",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1395",
+      "reason": "The dependency workflow audits known vulnerabilities and prioritizes updates across package ecosystems.",
+      "topics": [
+        {
+          "id": "CWE-1395",
+          "lines": "23-28",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md#L23-L28"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "78-82",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md#L78-L82"
+        },
+        {
+          "id": "CWE-494",
+          "lines": "79",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md#L79"
+        },
+        {
+          "id": "CWE-1427",
+          "lines": "83",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md#L83"
+        }
+      ]
+    },
+    {
+      "skill": "design-review",
+      "plugin": "design-review",
+      "source_path": "plugins/design-review/skills/design-review/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/design-review/skills/design-review/SKILL.md",
+      "local_path": "CWE-356/design-review/SKILL.md",
+      "git_blob": "1a15053999102dfc329f47c60f992ddc4a6feeb1",
+      "sha256": "b5a472140efc7a6be9274fa225e4c31908e2c0b428be6e38a0960919e6fa1ee5",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-356",
+      "reason": "The review checklist verifies that destructive actions require user confirmation.",
+      "topics": [
+        {
+          "id": "CWE-356",
+          "lines": "118-122",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/design-review/skills/design-review/SKILL.md#L118-L122"
+        },
+        {
+          "id": "CWE-248",
+          "lines": "296",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/design-review/skills/design-review/SKILL.md#L296"
+        },
+        {
+          "id": "CWE-401",
+          "lines": "300",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/design-review/skills/design-review/SKILL.md#L300"
+        }
+      ]
+    },
+    {
+      "skill": "design-system-creation",
+      "plugin": "design-system-creation",
+      "source_path": "plugins/design-system-creation/skills/design-system-creation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/design-system-creation/skills/design-system-creation/SKILL.md",
+      "local_path": "No-CWE/design-system-creation/SKILL.md",
+      "git_blob": "980cdcac37867b4f29b2db1dcd0e1dc2f24c3cdc",
+      "sha256": "ccd580b8802af72ea15b9cd6462f5a95335a6cc09a10b3a07290266ccbaedd9b",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Describes design tokens, component states, typography and visual consistency.",
+      "topics": []
+    },
+    {
+      "skill": "drizzle-orm-d1",
+      "plugin": "drizzle-orm-d1",
+      "source_path": "plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md",
+      "local_path": "CWE-829/drizzle-orm-d1/SKILL.md",
+      "git_blob": "9bd6fdd68c6b8d9589e48ffaba1737219b9b45dd",
+      "sha256": "28ee02bf0f098db184e1b5a2a6a18fa101fb5dae608d9647d113111dcecac3fc",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The installation section blocks lifecycle scripts and calls for reviewing ORM and driver packages.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "275-279",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md#L275-L279"
+        }
+      ]
+    },
+    {
+      "skill": "feature-dev",
+      "plugin": "feature-dev",
+      "source_path": "plugins/feature-dev/skills/feature-dev/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/feature-dev/skills/feature-dev/SKILL.md",
+      "local_path": "CWE-401/feature-dev/SKILL.md",
+      "git_blob": "44e51684462436655bb7d6580991156545fd9157",
+      "sha256": "605b5c9e7765cdfc3ed0adbb34f16b307d860b2c6a9ca8cbfc5deacef042ab3d",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-401",
+      "reason": "A sample review flags retained OAuth state that has not been cleaned up.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "165-169",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/feature-dev/skills/feature-dev/SKILL.md#L165-L169"
+        }
+      ]
+    },
+    {
+      "skill": "frontend-design",
+      "plugin": "frontend-design",
+      "source_path": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "local_path": "CWE-401/frontend-design/SKILL.md",
+      "git_blob": "4ac68f714304e5f2ec7ca68b14e68cbd2580a9eb",
+      "sha256": "28bbb2dc7ce4b31d31a59c7ae3e6520b6fb5bbc9783bdcbc5ce1c67af01903f2",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-401",
+      "reason": "The design validation checklist calls for checking long animations for memory leaks.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "158",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/frontend-design/skills/frontend-design/SKILL.md#L158"
+        }
+      ]
+    },
+    {
+      "skill": "gemini-cli",
+      "plugin": "gemini-cli",
+      "source_path": "plugins/gemini-cli/skills/gemini-cli/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/gemini-cli/skills/gemini-cli/SKILL.md",
+      "local_path": "CWE-208/gemini-cli/SKILL.md",
+      "git_blob": "6921f26d9f2df2454124db79d67f6d8c2762a125",
+      "sha256": "359a4e02cc32275fa5f3872b044e06b8867d77774edb119cc1b9dd79c77405a9",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-208",
+      "reason": "An example authentication review asks the reviewer to consider timing attacks.",
+      "topics": [
+        {
+          "id": "CWE-208",
+          "lines": "188-199",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/gemini-cli/skills/gemini-cli/SKILL.md#L188-L199"
+        },
+        {
+          "id": "CWE-209",
+          "lines": "196",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/gemini-cli/skills/gemini-cli/SKILL.md#L196"
+        },
+        {
+          "id": "CWE-352",
+          "lines": "197",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/gemini-cli/skills/gemini-cli/SKILL.md#L197"
+        },
+        {
+          "id": "CWE-799",
+          "lines": "198",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/gemini-cli/skills/gemini-cli/SKILL.md#L198"
+        }
+      ]
+    },
+    {
+      "skill": "github-project-automation",
+      "plugin": "github-project-automation",
+      "source_path": "plugins/github-project-automation/skills/github-project-automation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/github-project-automation/skills/github-project-automation/SKILL.md",
+      "local_path": "CWE-798/github-project-automation/SKILL.md",
+      "git_blob": "4ebf1af16744f777b9d6d75c6f25176408562fcf",
+      "sha256": "5dd9218631814d458d45004e2772e4d5b153631a1c4e2f5903c097b28c76ad38",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-798",
+      "reason": "The workflow guidance warns against embedding API tokens in repository files.",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "lines": "289-294",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/github-project-automation/skills/github-project-automation/SKILL.md#L289-L294"
+        },
+        {
+          "id": "CWE-1395",
+          "lines": "349-354",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/github-project-automation/skills/github-project-automation/SKILL.md#L349-L354"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "335-340",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/github-project-automation/skills/github-project-automation/SKILL.md#L335-L340"
+        }
+      ]
+    },
+    {
+      "skill": "graphql-implementation",
+      "plugin": "graphql-implementation",
+      "source_path": "plugins/graphql-implementation/skills/graphql-implementation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/graphql-implementation/skills/graphql-implementation/SKILL.md",
+      "local_path": "CWE-770/graphql-implementation/SKILL.md",
+      "git_blob": "c0cb870810c23bab6b43a1c0f2f6d6b8e9dd3961",
+      "sha256": "a05e9c64f3aa9a25611efb3349bd3bd436d8bb37cf52b7a74f7e801c81449c6f",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-770",
+      "reason": "The GraphQL guide limits query complexity and nesting to bound work per request.",
+      "topics": [
+        {
+          "id": "CWE-770",
+          "lines": "111-124",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/graphql-implementation/skills/graphql-implementation/SKILL.md#L111-L124"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "115",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/graphql-implementation/skills/graphql-implementation/SKILL.md#L115"
+        },
+        {
+          "id": "CWE-1060",
+          "lines": "112",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/graphql-implementation/skills/graphql-implementation/SKILL.md#L112"
+        }
+      ]
+    },
+    {
+      "skill": "health-check-endpoints",
+      "plugin": "health-check-endpoints",
+      "source_path": "plugins/health-check-endpoints/skills/health-check-endpoints/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/health-check-endpoints/skills/health-check-endpoints/SKILL.md",
+      "local_path": "CWE-754/health-check-endpoints/SKILL.md",
+      "git_blob": "5b047bd699c4610e204b215cbd6a508cfb04f471",
+      "sha256": "dfd56fd849839cba61a193ef5a7a270212d1621615dd4ed5c33195de4ec51bde",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-754",
+      "reason": "The readiness guidance checks dependency failures and warns against reporting a healthy status during an outage.",
+      "topics": [
+        {
+          "id": "CWE-754",
+          "lines": "99-103",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/health-check-endpoints/skills/health-check-endpoints/SKILL.md#L99-L103"
+        }
+      ]
+    },
+    {
+      "skill": "hono-routing",
+      "plugin": "hono-routing",
+      "source_path": "plugins/hono-routing/skills/hono-routing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hono-routing/skills/hono-routing/SKILL.md",
+      "local_path": "CWE-20/hono-routing/SKILL.md",
+      "git_blob": "906ca48410dc6cb7eebf22360ddaa00a3d761e2e",
+      "sha256": "5193d6de87b6280b818b12a7ea82cedb99c02a8af1bae29cdcdf1efc5b12b0da",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-20",
+      "reason": "The middleware guidance requires validated request data instead of trusting raw JSON.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "126-138",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hono-routing/skills/hono-routing/SKILL.md#L126-L138"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "478-482",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hono-routing/skills/hono-routing/SKILL.md#L478-L482"
+        }
+      ]
+    },
+    {
+      "skill": "hugo",
+      "plugin": "hugo",
+      "source_path": "plugins/hugo/skills/hugo/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hugo/skills/hugo/SKILL.md",
+      "local_path": "CWE-79/hugo/SKILL.md",
+      "git_blob": "ef11ccbc5d77c58994f2118e756fc91ff8df280a",
+      "sha256": "2a5ab790953218e6292faceb91694830f51d824b2ca757efdab316173fdb4915",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-79",
+      "reason": "The dependency note identifies a Hugo version floor tied to a cross-site scripting fix.",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "lines": "455",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hugo/skills/hugo/SKILL.md#L455"
+        },
+        {
+          "id": "CWE-1395",
+          "lines": "455",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/hugo/skills/hugo/SKILL.md#L455"
+        }
+      ]
+    },
+    {
+      "skill": "humanize-writing",
+      "plugin": "humanize-writing",
+      "source_path": "plugins/humanize-writing/skills/humanize-writing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/humanize-writing/skills/humanize-writing/SKILL.md",
+      "local_path": "No-CWE/humanize-writing/SKILL.md",
+      "git_blob": "73cdb4fc6a483b28fe5be048f19ba094c01a3fb1",
+      "sha256": "284574b2e58b2b3e35479e2157615093a6f7f68e179905699fb5aab9895cacee",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Edits prose for natural language and tone. Security wording appears as an editing example.",
+      "topics": []
+    },
+    {
+      "skill": "idempotency-handling",
+      "plugin": "idempotency-handling",
+      "source_path": "plugins/idempotency-handling/skills/idempotency-handling/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/idempotency-handling/skills/idempotency-handling/SKILL.md",
+      "local_path": "CWE-837/idempotency-handling/SKILL.md",
+      "git_blob": "daa74929a9632175dd0fee40fb13233137643baa",
+      "sha256": "16519969262ccba332166fc7d817e2b1d6f2121af1a93f52b02ef66ac5da0ee0",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-837",
+      "reason": "The idempotency check returns a prior result or rejects a duplicate operation already in progress.",
+      "topics": [
+        {
+          "id": "CWE-837",
+          "lines": "105-117",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/idempotency-handling/skills/idempotency-handling/SKILL.md#L105-L117"
+        },
+        {
+          "id": "CWE-770",
+          "lines": "142",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/idempotency-handling/skills/idempotency-handling/SKILL.md#L142"
+        }
+      ]
+    },
+    {
+      "skill": "image-optimization",
+      "plugin": "image-optimization",
+      "source_path": "plugins/image-optimization/skills/image-optimization/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/image-optimization/skills/image-optimization/SKILL.md",
+      "local_path": "No-CWE/image-optimization/SKILL.md",
+      "git_blob": "0a84098aea48f40756b51834cc558660dd82cbdc",
+      "sha256": "286ee570876617f663d63a6cfb8b595be9029d0113ae2fae83900ef6294e9ea6",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Optimizes image format, size and loading for page performance.",
+      "topics": []
+    },
+    {
+      "skill": "inspira-ui",
+      "plugin": "inspira-ui",
+      "source_path": "plugins/inspira-ui/skills/inspira-ui/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/inspira-ui/skills/inspira-ui/SKILL.md",
+      "local_path": "CWE-772/inspira-ui/SKILL.md",
+      "git_blob": "884cb14e1b81ec985118905cbece6a1b79a99809",
+      "sha256": "7557204fb21a763f2c599726172fe91cb9d08da4c3832ca7948bd5cec09b0af3",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-772",
+      "reason": "The component cancels animation callbacks and disposes of the WebGL renderer when it unmounts.",
+      "topics": [
+        {
+          "id": "CWE-772",
+          "lines": "213-217",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/inspira-ui/skills/inspira-ui/SKILL.md#L213-L217"
+        },
+        {
+          "id": "CWE-401",
+          "lines": "214",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/inspira-ui/skills/inspira-ui/SKILL.md#L214"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "110-114",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/inspira-ui/skills/inspira-ui/SKILL.md#L110-L114"
+        }
+      ]
+    },
+    {
+      "skill": "interaction-design",
+      "plugin": "interaction-design",
+      "source_path": "plugins/interaction-design/skills/interaction-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/interaction-design/skills/interaction-design/SKILL.md",
+      "local_path": "No-CWE/interaction-design/SKILL.md",
+      "git_blob": "e160098c080ce7bf57e5faf3184fd17ecfc6528e",
+      "sha256": "230a4b85c3eec689333c15d9f0aa59652f21ab97eaeaf487470133f2b9bd13f2",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers interface feedback, loading states, interaction and accessibility.",
+      "topics": []
+    },
+    {
+      "skill": "internationalization-i18n",
+      "plugin": "internationalization-i18n",
+      "source_path": "plugins/internationalization-i18n/skills/internationalization-i18n/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/internationalization-i18n/skills/internationalization-i18n/SKILL.md",
+      "local_path": "No-CWE/internationalization-i18n/SKILL.md",
+      "git_blob": "3895f05376169967522149d6871cf8c7a839a78c",
+      "sha256": "2ff14416fa2b401f0d89a12ddcf39e80bb63a28b7ec6df8024339af932a01283",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers locale handling, translation keys, pluralization and text direction.",
+      "topics": []
+    },
+    {
+      "skill": "jest-generator",
+      "plugin": "jest-generator",
+      "source_path": "plugins/jest-generator/skills/jest-generator/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/jest-generator/skills/jest-generator/SKILL.md",
+      "local_path": "CWE-20/jest-generator/SKILL.md",
+      "git_blob": "9f5df6dc7af1be2a8afdca1a43425d9cd9dcd280",
+      "sha256": "92d105d0b14e1c9c484afd551c98cd330f1dd896951453b514df5ef9213cf774",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-20",
+      "reason": "A unit test expects a method to reject null input with an error.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "83-85",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/jest-generator/skills/jest-generator/SKILL.md#L83-L85"
+        }
+      ]
+    },
+    {
+      "skill": "kpi-dashboard-design",
+      "plugin": "kpi-dashboard-design",
+      "source_path": "plugins/kpi-dashboard-design/skills/kpi-dashboard-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/kpi-dashboard-design/skills/kpi-dashboard-design/SKILL.md",
+      "local_path": "No-CWE/kpi-dashboard-design/SKILL.md",
+      "git_blob": "56e8b63887889ab56ff25b774496cf1a3f22b3eb",
+      "sha256": "fa39312b34d0528ca1bdf7518e78a11b620fccbff20ef7865ebaa477ff656a3a",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers metric selection, chart types and dashboard layout.",
+      "topics": []
+    },
+    {
+      "skill": "logging-best-practices",
+      "plugin": "logging-best-practices",
+      "source_path": "plugins/logging-best-practices/skills/logging-best-practices/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/logging-best-practices/skills/logging-best-practices/SKILL.md",
+      "local_path": "CWE-532/logging-best-practices/SKILL.md",
+      "git_blob": "bc498e029d6a1966861c50cc0db8da8e96c29fb0",
+      "sha256": "ab282bca73792b71440409307c1be2d38de09225c7b7f589873b7618a503744e",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-532",
+      "reason": "The logging example redacts credentials, card data and personal identifiers before logging.",
+      "topics": [
+        {
+          "id": "CWE-532",
+          "lines": "64-78",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/logging-best-practices/skills/logging-best-practices/SKILL.md#L64-L78"
+        }
+      ]
+    },
+    {
+      "skill": "maz-ui",
+      "plugin": "maz-ui",
+      "source_path": "plugins/maz-ui/skills/maz-ui/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/maz-ui/skills/maz-ui/SKILL.md",
+      "local_path": "CWE-20/maz-ui/SKILL.md",
+      "git_blob": "5341c90aa78e4b77ef0c1d7fe92bda425c6f38b4",
+      "sha256": "73554483e530e646d808d6469556c27652675b73d0428f7ef079be898f5a3dd3",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-20",
+      "reason": "The form validation section applies a type-aware schema to input fields.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "494-496",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/maz-ui/skills/maz-ui/SKILL.md#L494-L496"
+        }
+      ]
+    },
+    {
+      "skill": "microservices-patterns",
+      "plugin": "microservices-patterns",
+      "source_path": "plugins/microservices-patterns/skills/microservices-patterns/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/microservices-patterns/skills/microservices-patterns/SKILL.md",
+      "local_path": "CWE-755/microservices-patterns/SKILL.md",
+      "git_blob": "fd413a828182cbc78ad92ba06954fd677e6efe0c",
+      "sha256": "1bbe5d2c8f17d115b841d8e732b7e806ee3e3e71e4da6bf9e65e5d3caf254eba",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-755",
+      "reason": "The service patterns address network failures with circuit breakers and compensating actions.",
+      "topics": [
+        {
+          "id": "CWE-755",
+          "lines": "317-326",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/microservices-patterns/skills/microservices-patterns/SKILL.md#L317-L326"
+        }
+      ]
+    },
+    {
+      "skill": "ml-model-training",
+      "plugin": "ml-model-training",
+      "source_path": "plugins/ml-model-training/skills/ml-model-training/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ml-model-training/skills/ml-model-training/SKILL.md",
+      "local_path": "No-CWE/ml-model-training/SKILL.md",
+      "git_blob": "7262eda52398691cd7b75d7a0f06f2c215d3356d",
+      "sha256": "4641463a8341bd5ee8aa06b1ee9d4d6153e52eee175b8cfcdc001a94ce054a0b",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "The leakage discussion concerns test data influencing training and evaluation. It does not describe a confidentiality breach.",
+      "topics": []
+    },
+    {
+      "skill": "ml-pipeline-automation",
+      "plugin": "ml-pipeline-automation",
+      "source_path": "plugins/ml-pipeline-automation/skills/ml-pipeline-automation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ml-pipeline-automation/skills/ml-pipeline-automation/SKILL.md",
+      "local_path": "CWE-400/ml-pipeline-automation/SKILL.md",
+      "git_blob": "36ee50b131bf68a676a4f1234ca998b573d6be53",
+      "sha256": "80c31ff172542df1e7c083c436d7a186d61f0812dddc2dab2f8c14f0838218cd",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-400",
+      "reason": "A task execution limit stops hung jobs from tying up worker slots indefinitely.",
+      "topics": [
+        {
+          "id": "CWE-400",
+          "lines": "285-297",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ml-pipeline-automation/skills/ml-pipeline-automation/SKILL.md#L285-L297"
+        }
+      ]
+    },
+    {
+      "skill": "mobile-app-debugging",
+      "plugin": "mobile-app-debugging",
+      "source_path": "plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md",
+      "local_path": "CWE-401/mobile-app-debugging/SKILL.md",
+      "git_blob": "5231289090cc921266a8b69076d482f9fb4fc19c",
+      "sha256": "4069d1431b6edef7699b3666e1673480254073af64d047dee234988ce4a0f636",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-401",
+      "reason": "The debugging workflow looks for memory leaks and retain cycles and separately checks for use after free.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "23-26",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md#L23-L26"
+        },
+        {
+          "id": "CWE-416",
+          "lines": "25",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md#L25"
+        }
+      ]
+    },
+    {
+      "skill": "mobile-app-testing",
+      "plugin": "mobile-app-testing",
+      "source_path": "plugins/mobile-app-testing/skills/mobile-app-testing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-app-testing/skills/mobile-app-testing/SKILL.md",
+      "local_path": "No-CWE/mobile-app-testing/SKILL.md",
+      "git_blob": "88505a501e03b8f5f2cf4069426788b3a175d5c8",
+      "sha256": "1cbd8d2ccbb88666e1a19458aeaef1ff232d9e064d93227824bf94500ac3a921",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Describes mobile test automation and coverage. Sample sign-in values are test fixtures.",
+      "topics": []
+    },
+    {
+      "skill": "mobile-first-design",
+      "plugin": "mobile-first-design",
+      "source_path": "plugins/mobile-first-design/skills/mobile-first-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-first-design/skills/mobile-first-design/SKILL.md",
+      "local_path": "No-CWE/mobile-first-design/SKILL.md",
+      "git_blob": "e3b9bb8d2e3777e9c107155a26f37590360721e9",
+      "sha256": "af2300968b42f4d8967f3075c021ae8889c782da952d35be7f3c1bd93bfa0dac",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers responsive layout, touch targets and progressive enhancement.",
+      "topics": []
+    },
+    {
+      "skill": "mobile-offline-support",
+      "plugin": "mobile-offline-support",
+      "source_path": "plugins/mobile-offline-support/skills/mobile-offline-support/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-offline-support/skills/mobile-offline-support/SKILL.md",
+      "local_path": "CWE-770/mobile-offline-support/SKILL.md",
+      "git_blob": "d928739667d063174345b82e0bea90cd921c7d7f",
+      "sha256": "3d773aa736971ef312c75d4afd6a5c75cc8bf5937798da5de8167db4074f8f58",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-770",
+      "reason": "The offline synchronization checklist warns against allowing the pending queue to grow without bounds.",
+      "topics": [
+        {
+          "id": "CWE-770",
+          "lines": "173-178",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mobile-offline-support/skills/mobile-offline-support/SKILL.md#L173-L178"
+        }
+      ]
+    },
+    {
+      "skill": "model-deployment",
+      "plugin": "model-deployment",
+      "source_path": "plugins/model-deployment/skills/model-deployment/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/model-deployment/skills/model-deployment/SKILL.md",
+      "local_path": "CWE-20/model-deployment/SKILL.md",
+      "git_blob": "ce08ef5ac633b74abe5868c1fa1e023a86b34d6d",
+      "sha256": "eb88564f65bb2e8f612d25d977637543f0493b53cd2161b56a5331c585a570aa",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-20",
+      "reason": "The prediction endpoint checks feature count and rejects non-finite input to prevent crashes.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "183-197",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/model-deployment/skills/model-deployment/SKILL.md#L183-L197"
+        },
+        {
+          "id": "CWE-248",
+          "lines": "184",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/model-deployment/skills/model-deployment/SKILL.md#L184"
+        },
+        {
+          "id": "CWE-770",
+          "lines": "225-235",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/model-deployment/skills/model-deployment/SKILL.md#L225-L235"
+        }
+      ]
+    },
+    {
+      "skill": "motion",
+      "plugin": "motion",
+      "source_path": "plugins/motion/skills/motion/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/motion/skills/motion/SKILL.md",
+      "local_path": "No-CWE/motion/SKILL.md",
+      "git_blob": "55423b2a840e0eae3f0857ba039516ca0087c557",
+      "sha256": "a54d0f4861d77ce6f58cfd3a9d531361a9c44f91ed72c03818531dcd37faa6c9",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Explains animation orchestration and component transitions. The legacy package name is an alias.",
+      "topics": []
+    },
+    {
+      "skill": "multi-ai-consultant",
+      "plugin": "multi-ai-consultant",
+      "source_path": "plugins/multi-ai-consultant/skills/multi-ai-consultant/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/multi-ai-consultant/skills/multi-ai-consultant/SKILL.md",
+      "local_path": "CWE-201/multi-ai-consultant/SKILL.md",
+      "git_blob": "f379d75b0e8bc9f7e2f49942d552216d75278784",
+      "sha256": "c1cbffc10f20e039b8e36057f01bc7e7a1b555fb6c459dba8b44c8eb7cd3a06f",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The consultation workflow excludes credentials and reviews which files will be sent to external services.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "217-228",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/multi-ai-consultant/skills/multi-ai-consultant/SKILL.md#L217-L228"
+        }
+      ]
+    },
+    {
+      "skill": "mutation-testing",
+      "plugin": "mutation-testing",
+      "source_path": "plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+      "local_path": "CWE-193/mutation-testing/SKILL.md",
+      "git_blob": "03b64a318491b47a668f404c6261a42b914c4b99",
+      "sha256": "ef325228876bba659511a7435a9286b8632eaef4241e8133e624e386a5ab4609",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-193",
+      "reason": "The boundary tests check exact endpoints and values one unit beyond each limit, which would catch an off-by-one error.",
+      "topics": [
+        {
+          "id": "CWE-193",
+          "lines": "194-203",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/mutation-testing/skills/mutation-testing/SKILL.md#L194-L203"
+        }
+      ]
+    },
+    {
+      "skill": "nano-banana-prompts",
+      "plugin": "nano-banana-prompts",
+      "source_path": "plugins/nano-banana-prompts/skills/nano-banana-prompts/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nano-banana-prompts/skills/nano-banana-prompts/SKILL.md",
+      "local_path": "No-CWE/nano-banana-prompts/SKILL.md",
+      "git_blob": "704e9edb8e761b005e4248741adba3b0703bc180",
+      "sha256": "1ca5c41aa8df6e0de2436812d3fe8058b4a30e9d9717d7244d091f88ae0b5f14",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers image prompt composition and visual revisions. It does not describe an instruction injection risk.",
+      "topics": []
+    },
+    {
+      "skill": "nextjs",
+      "plugin": "nextjs",
+      "source_path": "plugins/nextjs/skills/nextjs/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nextjs/skills/nextjs/SKILL.md",
+      "local_path": "CWE-477/nextjs/SKILL.md",
+      "git_blob": "d4768d0051aadb859a034b2a015717ee31ef4aa4",
+      "sha256": "e0db668b212ba2140565552bb5396a0f94e324f4685fc205c5d06152a8e3dc1e",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-477",
+      "reason": "The migration example replaces the deprecated Next.js middleware function with its successor.",
+      "topics": [
+        {
+          "id": "CWE-477",
+          "lines": "381-391",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nextjs/skills/nextjs/SKILL.md#L381-L391"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-content",
+      "plugin": "nuxt-content",
+      "source_path": "plugins/nuxt-content/skills/nuxt-content/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-content/skills/nuxt-content/SKILL.md",
+      "local_path": "CWE-829/nuxt-content/SKILL.md",
+      "git_blob": "342543d3de1678684b13b03328771b9b1cf0ef6a",
+      "sha256": "861800e68a93b166e4a357e4804cf0ab0ad53eed9d55c8ffdc7e867186a413a3",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The CMS installation section blocks dependency scripts and calls for vetting packages.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "725-729",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-content/skills/nuxt-content/SKILL.md#L725-L729"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-seo",
+      "plugin": "nuxt-seo",
+      "source_path": "plugins/nuxt-seo/skills/nuxt-seo/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-seo/skills/nuxt-seo/SKILL.md",
+      "local_path": "CWE-477/nuxt-seo/SKILL.md",
+      "git_blob": "a0726137ad53773e083bf530dad705ebf5718f5a",
+      "sha256": "1e9e266ff6087aa2a7d21b159be297b002fe6a2e7c277f9925da76e7fe44990e",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-477",
+      "reason": "The troubleshooting guide replaces deprecated sitemap functions with the supported schema helpers.",
+      "topics": [
+        {
+          "id": "CWE-477",
+          "lines": "185-187",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-seo/skills/nuxt-seo/SKILL.md#L185-L187"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-studio",
+      "plugin": "nuxt-studio",
+      "source_path": "plugins/nuxt-studio/skills/nuxt-studio/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-studio/skills/nuxt-studio/SKILL.md",
+      "local_path": "CWE-306/nuxt-studio/SKILL.md",
+      "git_blob": "9b74fb9c40f8a81c9c44a07a1ad0eb822ddb04fc",
+      "sha256": "a60fc9da919b92173a9521390f062c8f7e5e2b5abcb883a4a0ea902efbfd09b6",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "The production deployment rules require OAuth authentication for access to the content editor.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "88-96",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-studio/skills/nuxt-studio/SKILL.md#L88-L96"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-ui-v4",
+      "plugin": "nuxt-ui-v4",
+      "source_path": "plugins/nuxt-ui-v4/skills/nuxt-ui-v4/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-ui-v4/skills/nuxt-ui-v4/SKILL.md",
+      "local_path": "CWE-829/nuxt-ui-v4/SKILL.md",
+      "git_blob": "de561f7481755c28fd6e26ae1e12ea2ec33616d1",
+      "sha256": "6011bc28a1e2a77c27872bd3c6c1696b2a1558046b12a0fd7b295fc6e6524a83",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The installation guidance checks UI packages and restricts post-install code execution.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "70-74",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-ui-v4/skills/nuxt-ui-v4/SKILL.md#L70-L74"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v4--nuxt-core",
+      "plugin": "nuxt-v4",
+      "source_path": "plugins/nuxt-v4/skills/nuxt-core/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-core/SKILL.md",
+      "local_path": "CWE-201/nuxt-v4--nuxt-core/SKILL.md",
+      "git_blob": "42fa6488873c51cbc786bf07e3bcecf0b53c5199",
+      "sha256": "627282402d39fa4866b9483b14b2404ebe102d8738129f25668c134adf2daeab",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The Nuxt 4 configuration example keeps API secrets out of values transmitted to the browser.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "203-218",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-core/SKILL.md#L203-L218"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "71-75",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-core/SKILL.md#L71-L75"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v4--nuxt-data",
+      "plugin": "nuxt-v4",
+      "source_path": "plugins/nuxt-v4/skills/nuxt-data/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-data/SKILL.md",
+      "local_path": "CWE-835/nuxt-v4--nuxt-data/SKILL.md",
+      "git_blob": "f6ca7c6e69a21a806f6ede9a21ae62259844ab78",
+      "sha256": "79fb88def6df2481aa786bcbc39bff600a22b3cd80f603c77934534b46410c7b",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-835",
+      "reason": "The guide identifies an infinite refetch loop caused by reactive dependencies and suggests changing the watcher.",
+      "topics": [
+        {
+          "id": "CWE-835",
+          "lines": "557-559",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-data/SKILL.md#L557-L559"
+        },
+        {
+          "id": "CWE-401",
+          "lines": "56",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-data/SKILL.md#L56"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v4--nuxt-production",
+      "plugin": "nuxt-v4",
+      "source_path": "plugins/nuxt-v4/skills/nuxt-production/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-production/SKILL.md",
+      "local_path": "CWE-798/nuxt-v4--nuxt-production/SKILL.md",
+      "git_blob": "3b25ba8b178a6987a7e0808ac5d4fb13ec198517",
+      "sha256": "8391c2d8c038792c2452c6f319d058b15e2541da7c7cb65c9276830a7f36f271",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-798",
+      "reason": "The production deployment example provisions the API secret through the platform’s secret store.",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "lines": "503-515",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-production/SKILL.md#L503-L515"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v4--nuxt-server",
+      "plugin": "nuxt-v4",
+      "source_path": "plugins/nuxt-v4/skills/nuxt-server/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-server/SKILL.md",
+      "local_path": "CWE-306/nuxt-v4--nuxt-server/SKILL.md",
+      "git_blob": "e5c8662b52d8842ccfe8d28efe4544dde87f92c8",
+      "sha256": "c02480bb27dec697380b4d601b6476e200dcbdde3839f186a3307aa7b9232238",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "The Nuxt 4 middleware rejects requests missing a bearer token and verifies the user before profile access.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "249-274",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-server/SKILL.md#L249-L274"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "224-228",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-server/SKILL.md#L224-L228"
+        },
+        {
+          "id": "CWE-614",
+          "lines": "224-228",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v4/skills/nuxt-server/SKILL.md#L224-L228"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v5--nuxt-core",
+      "plugin": "nuxt-v5",
+      "source_path": "plugins/nuxt-v5/skills/nuxt-core/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-core/SKILL.md",
+      "local_path": "CWE-201/nuxt-v5--nuxt-core/SKILL.md",
+      "git_blob": "9e1b5276097895f11755dcbdfdb8941e44704a82",
+      "sha256": "0b743b9f5e5b1862a928579534c20c93313b376aae6daff4f34c08985dee5408",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The Nuxt 5 configuration table reserves secrets for private runtime values and excludes them from public app config.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "240-247",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-core/SKILL.md#L240-L247"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "48-52",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-core/SKILL.md#L48-L52"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v5--nuxt-data",
+      "plugin": "nuxt-v5",
+      "source_path": "plugins/nuxt-v5/skills/nuxt-data/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-data/SKILL.md",
+      "local_path": "CWE-401/nuxt-v5--nuxt-data/SKILL.md",
+      "git_blob": "c54b42bde53cd2cc3edf014ef0b32a272034d484",
+      "sha256": "231cb3cb29e62a37738c3a38a4ce3265b9fd97070ba262a3c24e45a499f03426",
+      "mapping": "Inferred",
+      "basis": "Reference only",
+      "primary_cwe": "CWE-401",
+      "reason": "The Nuxt 5 guide names memory leaks as a debugging topic and directs readers to a separate composables reference.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "32-36",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-data/SKILL.md#L32-L36"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v5--nuxt-production",
+      "plugin": "nuxt-v5",
+      "source_path": "plugins/nuxt-v5/skills/nuxt-production/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-production/SKILL.md",
+      "local_path": "CWE-477/nuxt-v5--nuxt-production/SKILL.md",
+      "git_blob": "7f463dbe45e050f8003a9e0197380a8b6affe623",
+      "sha256": "72606c96391209807cf2f2c333767f2ce43c67dbe6745c085ee5ae516cd8620e",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-477",
+      "reason": "The upgrade guide replaces previous server error and response helper calls with the Nuxt 5 APIs.",
+      "topics": [
+        {
+          "id": "CWE-477",
+          "lines": "361-386",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-production/SKILL.md#L361-L386"
+        }
+      ]
+    },
+    {
+      "skill": "nuxt-v5--nuxt-server",
+      "plugin": "nuxt-v5",
+      "source_path": "plugins/nuxt-v5/skills/nuxt-server/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-server/SKILL.md",
+      "local_path": "CWE-306/nuxt-v5--nuxt-server/SKILL.md",
+      "git_blob": "8517508919a2fc264c882a5a1202dfa048768f49",
+      "sha256": "4957584a481ee40b7c722ca66da8d721f3cdfad6320974b143d6d65e2be670f7",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "Outside the public route list, the Nuxt 5 server requires a token and verifies it before setting the user context.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "290-303",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-server/SKILL.md#L290-L303"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "269-273",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-server/SKILL.md#L269-L273"
+        },
+        {
+          "id": "CWE-614",
+          "lines": "269-273",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/nuxt-v5/skills/nuxt-server/SKILL.md#L269-L273"
+        }
+      ]
+    },
+    {
+      "skill": "oauth-implementation",
+      "plugin": "oauth-implementation",
+      "source_path": "plugins/oauth-implementation/skills/oauth-implementation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md",
+      "local_path": "CWE-352/oauth-implementation/SKILL.md",
+      "git_blob": "bc64097c0eb958b2ac23f96f9309af2fa8284f4f",
+      "sha256": "02c5c85c7f5b93a61934cda2baa96fe97fe4554d8788aedfa3d649e88ad8217f",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-352",
+      "reason": "The OAuth callback checks state against the initiating session to protect the sign-in flow from forged requests.",
+      "topics": [
+        {
+          "id": "CWE-352",
+          "lines": "42-46",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md#L42-L46"
+        },
+        {
+          "id": "CWE-601",
+          "lines": "81",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md#L81"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "83",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md#L83"
+        },
+        {
+          "id": "CWE-201",
+          "lines": "100",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md#L100"
+        }
+      ]
+    },
+    {
+      "skill": "payment-gateway-integration",
+      "plugin": "payment-gateway-integration",
+      "source_path": "plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md",
+      "local_path": "CWE-347/payment-gateway-integration/SKILL.md",
+      "git_blob": "c324e8bdba125d7e2b4c6dcf51cd8daa111f74d4",
+      "sha256": "a367abdda25aef43b793599914e904cf66e47bf8c0ee1e587d6c765acf815687",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-347",
+      "reason": "The payment checklist requires signature verification before trusting webhook events.",
+      "topics": [
+        {
+          "id": "CWE-347",
+          "lines": "78-85",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md#L78-L85"
+        },
+        {
+          "id": "CWE-532",
+          "lines": "82",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md#L82"
+        },
+        {
+          "id": "CWE-798",
+          "lines": "103",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md#L103"
+        },
+        {
+          "id": "CWE-837",
+          "lines": "87",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md#L87"
+        }
+      ]
+    },
+    {
+      "skill": "pinia-colada",
+      "plugin": "pinia-colada",
+      "source_path": "plugins/pinia-colada/skills/pinia-colada/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/pinia-colada/skills/pinia-colada/SKILL.md",
+      "local_path": "CWE-362/pinia-colada/SKILL.md",
+      "git_blob": "ab677eda50ad322470fc9c4522371ad4d215e75d",
+      "sha256": "eaf584d86133505fb51ee11bf6c16ac717bd9f34ddc226b690788719a945775c",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-362",
+      "reason": "The query guide cancels in-flight reads before optimistic writes to avoid concurrent updates racing on shared state.",
+      "topics": [
+        {
+          "id": "CWE-362",
+          "lines": "265",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/pinia-colada/skills/pinia-colada/SKILL.md#L265"
+        }
+      ]
+    },
+    {
+      "skill": "pinia-v3",
+      "plugin": "pinia-v3",
+      "source_path": "plugins/pinia-v3/skills/pinia-v3/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/pinia-v3/skills/pinia-v3/SKILL.md",
+      "local_path": "CWE-79/pinia-v3/SKILL.md",
+      "git_blob": "97920c54199f0fb39504e655cddea0a659c6d45b",
+      "sha256": "e590ed34ef6f1dfa784109edb5c6b086262a1bad5819ca9fb97a54da05e4384a",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-79",
+      "reason": "The guide explains how unescaped state in server-rendered pages can execute scripts and recommends safe serialization.",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "lines": "444-447",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/pinia-v3/skills/pinia-v3/SKILL.md#L444-L447"
+        }
+      ]
+    },
+    {
+      "skill": "plan-interview",
+      "plugin": "plan-interview",
+      "source_path": "plugins/plan-interview/skills/plan-interview/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/plan-interview/skills/plan-interview/SKILL.md",
+      "local_path": "CWE-1110/plan-interview/SKILL.md",
+      "git_blob": "38eb998813c404b648d1e40331b05e9b2f60af8d",
+      "sha256": "f536da896e7682be5aca73674aefd9794f540032bc86ce776ba57dd68937c4d5",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1110",
+      "reason": "The specification review looks for missing design details, contradictions, gaps in error handling and unexamined tradeoffs.",
+      "topics": [
+        {
+          "id": "CWE-1110",
+          "lines": "36-52",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/plan-interview/skills/plan-interview/SKILL.md#L36-L52"
+        }
+      ]
+    },
+    {
+      "skill": "playwright",
+      "plugin": "playwright",
+      "source_path": "plugins/playwright/skills/playwright/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/playwright/skills/playwright/SKILL.md",
+      "local_path": "CWE-829/playwright/SKILL.md",
+      "git_blob": "62f71c197378759f40fcfad02d23589e49b99dee",
+      "sha256": "81dc656699a9b070ee08adb3cfc852bdea2bc8bdba3df923b34a95b1a1a8fafa",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The installation section reviews packages and limits automatic scripts when setting up browser tooling.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "479-483",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/playwright/skills/playwright/SKILL.md#L479-L483"
+        }
+      ]
+    },
+    {
+      "skill": "progressive-web-app",
+      "plugin": "progressive-web-app",
+      "source_path": "plugins/progressive-web-app/skills/progressive-web-app/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/progressive-web-app/skills/progressive-web-app/SKILL.md",
+      "local_path": "No-CWE/progressive-web-app/SKILL.md",
+      "git_blob": "37c4524fd67359774c9df100118e2dc4d2262240",
+      "sha256": "136936ae89665f4d156e0c1ecb8a7c021afc1d36c52c4b311faae730a1f29a57",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers manifests, offline fallback and service workers. HTTPS is an installation prerequisite with no specific sensitive data flow described.",
+      "topics": []
+    },
+    {
+      "skill": "push-notification-setup",
+      "plugin": "push-notification-setup",
+      "source_path": "plugins/push-notification-setup/skills/push-notification-setup/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/push-notification-setup/skills/push-notification-setup/SKILL.md",
+      "local_path": "CWE-201/push-notification-setup/SKILL.md",
+      "git_blob": "4aa306ce43fcff78bcdd8d052ed56c73e4742344",
+      "sha256": "65d693ac766b97210913b38e1d9ad4a785a1aff90615a98ef637279151509b45",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-201",
+      "reason": "The notification rules exclude sensitive information from outgoing push payloads.",
+      "topics": [
+        {
+          "id": "CWE-201",
+          "lines": "98",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/push-notification-setup/skills/push-notification-setup/SKILL.md#L98"
+        }
+      ]
+    },
+    {
+      "skill": "react-best-practices",
+      "plugin": "react-best-practices",
+      "source_path": "plugins/react-best-practices/skills/react-best-practices/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-best-practices/skills/react-best-practices/SKILL.md",
+      "local_path": "CWE-306/react-best-practices/SKILL.md",
+      "git_blob": "250df3bee608d1ca147724312d7ae2daf809724b",
+      "sha256": "c726c4055411d580d5a2abefaa9f9c5bc2761aee623aebbd54c450096a15d9f2",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-306",
+      "reason": "The server-side performance checklist also calls for authenticating server actions like API routes.",
+      "topics": [
+        {
+          "id": "CWE-306",
+          "lines": "61",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-best-practices/skills/react-best-practices/SKILL.md#L61"
+        }
+      ]
+    },
+    {
+      "skill": "react-composition-patterns",
+      "plugin": "react-composition-patterns",
+      "source_path": "plugins/react-composition-patterns/skills/react-composition-patterns/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-composition-patterns/skills/react-composition-patterns/SKILL.md",
+      "local_path": "No-CWE/react-composition-patterns/SKILL.md",
+      "git_blob": "edbaa35403cf8a09f888c1b9490fa885b3f84d31",
+      "sha256": "c315b3dcfb2c5291afbbc1a52355bdee3da45eb069f60b9c3fdb279e5933e692",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers React component composition and reducing boolean props. It does not establish a specific weakness in a callable signature.",
+      "topics": []
+    },
+    {
+      "skill": "react-hook-form-zod",
+      "plugin": "react-hook-form-zod",
+      "source_path": "plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
+      "local_path": "CWE-602/react-hook-form-zod/SKILL.md",
+      "git_blob": "fd0327c612faaefcc5d0d28025d57dbf20321c35",
+      "sha256": "8c7757aca77e67d26c5c50568e467ef4138a508140528ad179e33a74c8553484",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-602",
+      "reason": "The form guide requires independent server validation even when the browser already validates the form.",
+      "topics": [
+        {
+          "id": "CWE-602",
+          "lines": "128-134",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md#L128-L134"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "134",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md#L134"
+        },
+        {
+          "id": "CWE-837",
+          "lines": "267",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md#L267"
+        }
+      ]
+    },
+    {
+      "skill": "react-native-skills",
+      "plugin": "react-native-skills",
+      "source_path": "plugins/react-native-skills/skills/react-native-skills/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/react-native-skills/skills/react-native-skills/SKILL.md",
+      "local_path": "No-CWE/react-native-skills/SKILL.md",
+      "git_blob": "ebba85706fdc93e8c58c9d3df57f2f4d9ff4f753",
+      "sha256": "48fb5599ef027c035859b1095f41b502905e7f1da468381b3ba850b12f97d2cd",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers list rendering, navigation, animations and React Native conventions.",
+      "topics": []
+    },
+    {
+      "skill": "recommendation-engine",
+      "plugin": "recommendation-engine",
+      "source_path": "plugins/recommendation-engine/skills/recommendation-engine/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/recommendation-engine/skills/recommendation-engine/SKILL.md",
+      "local_path": "No-CWE/recommendation-engine/SKILL.md",
+      "git_blob": "1f5419c9681654aa8d29cd61a3eee162ce02e8e2",
+      "sha256": "2f65682b700ea156531786e868d97bb2521cc3f73e2737ce4218d9b932c395a1",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers ranking diversity, popularity bias, sparsity and recommendation quality. The examples concern model performance.",
+      "topics": []
+    },
+    {
+      "skill": "recommendation-system",
+      "plugin": "recommendation-system",
+      "source_path": "plugins/recommendation-system/skills/recommendation-system/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/recommendation-system/skills/recommendation-system/SKILL.md",
+      "local_path": "CWE-400/recommendation-system/SKILL.md",
+      "git_blob": "d8b72836234096cc931045835304150e27c1dda4",
+      "sha256": "03f6ccc14dcadeab4bad1cfa71e28daae6db5f6fa604641db584c32dc2d18e48",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-400",
+      "reason": "The guide staggers cache expiry to prevent concurrent refreshes from overwhelming the database or model.",
+      "topics": [
+        {
+          "id": "CWE-400",
+          "lines": "234-245",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/recommendation-system/skills/recommendation-system/SKILL.md#L234-L245"
+        }
+      ]
+    },
+    {
+      "skill": "responsive-web-design",
+      "plugin": "responsive-web-design",
+      "source_path": "plugins/responsive-web-design/skills/responsive-web-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/responsive-web-design/skills/responsive-web-design/SKILL.md",
+      "local_path": "No-CWE/responsive-web-design/SKILL.md",
+      "git_blob": "bc4430fd1de271c68af2dd1bdfd10b5b029b36f9",
+      "sha256": "f6ec51dc5501ea7c9cca7250fada807c1ce3f9d6317d3cfd8a485b4cf896f30a",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers viewport breakpoints, fluid sizing, Flexbox and grid layouts.",
+      "topics": []
+    },
+    {
+      "skill": "rest-api-design",
+      "plugin": "rest-api-design",
+      "source_path": "plugins/rest-api-design/skills/rest-api-design/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/rest-api-design/skills/rest-api-design/SKILL.md",
+      "local_path": "CWE-1099/rest-api-design/SKILL.md",
+      "git_blob": "9ca169c3d4324f0f29a95d38b9fa91a46cedaeb3",
+      "sha256": "d516e1c8d3fb4580b070c3d6b8360f7dfcb79ea0c47d7849f3e9ed07d38c7da1",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1099",
+      "reason": "The route naming examples standardize resource identifiers on hierarchical plural nouns across endpoints.",
+      "topics": [
+        {
+          "id": "CWE-1099",
+          "lines": "11-25",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/rest-api-design/skills/rest-api-design/SKILL.md#L11-L25"
+        }
+      ]
+    },
+    {
+      "skill": "root-cause-tracing",
+      "plugin": "root-cause-tracing",
+      "source_path": "plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md",
+      "local_path": "CWE-666/root-cause-tracing/SKILL.md",
+      "git_blob": "eabe355b18e2900cf34f17c585784ea41ab5e852",
+      "sha256": "4518351dc5a548a125cf2f0c215756c0fc43588d86f0090fe19ea55050d5788a",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-666",
+      "reason": "The worked example traces use of a temporary directory before test setup populates it and adds a guard against early access.",
+      "topics": [
+        {
+          "id": "CWE-666",
+          "lines": "105-122",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md#L105-L122"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "119-120",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md#L119-L120"
+        }
+      ]
+    },
+    {
+      "skill": "security-headers-configuration",
+      "plugin": "security-headers-configuration",
+      "source_path": "plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md",
+      "local_path": "CWE-1021/security-headers-configuration/SKILL.md",
+      "git_blob": "29a78f88efe8571ef1195f0ba3ba312f3e5c8e82",
+      "sha256": "f6d77e2e99856f7459bff60755c1af47cfc3df7365251883f741fca5842a92f0",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1021",
+      "reason": "The header configuration denies embedding in frames to limit clickjacking.",
+      "topics": [
+        {
+          "id": "CWE-1021",
+          "lines": "13-18",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md#L13-L18"
+        },
+        {
+          "id": "CWE-79",
+          "lines": "3",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md#L3"
+        }
+      ]
+    },
+    {
+      "skill": "seo-keyword-cluster-builder",
+      "plugin": "seo-keyword-cluster-builder",
+      "source_path": "plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder/SKILL.md",
+      "local_path": "No-CWE/seo-keyword-cluster-builder/SKILL.md",
+      "git_blob": "06ec55d7c45c1019ec52dde4c4e91fa16f7c6882",
+      "sha256": "eefdf0cb0e55581fbc10a905578c10641bba5252b345817d67d64484a1264f20",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Groups search keywords into content topics and plans internal links.",
+      "topics": []
+    },
+    {
+      "skill": "seo-optimizer",
+      "plugin": "seo-optimizer",
+      "source_path": "plugins/seo-optimizer/skills/seo-optimizer/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/seo-optimizer/skills/seo-optimizer/SKILL.md",
+      "local_path": "No-CWE/seo-optimizer/SKILL.md",
+      "git_blob": "025a5a8c5fd70be551d0a4ba02ff1604edb3744d",
+      "sha256": "65556f75cf5eb2e4d86f0e82f3397b0145e1067bfaef314d5a4b277fcc7d81ff",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Reviews page structure, search visibility, metadata and readability.",
+      "topics": []
+    },
+    {
+      "skill": "sequential-thinking",
+      "plugin": "sequential-thinking",
+      "source_path": "plugins/sequential-thinking/skills/sequential-thinking/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/sequential-thinking/skills/sequential-thinking/SKILL.md",
+      "local_path": "CWE-1060/sequential-thinking/SKILL.md",
+      "git_blob": "a6ad6d12ab31a8ad65b1a0fdcb97a7d5f54399fe",
+      "sha256": "ed565360c7c2fd6b9a4c706078f7b528e95c130808f633ac0e534fe606728af5",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-1060",
+      "reason": "A reasoning example identifies repeated queries when fetching users and later considers a missing index as another cause.",
+      "topics": [
+        {
+          "id": "CWE-1060",
+          "lines": "70-90",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/sequential-thinking/skills/sequential-thinking/SKILL.md#L70-L90"
+        }
+      ]
+    },
+    {
+      "skill": "session-management",
+      "plugin": "session-management",
+      "source_path": "plugins/session-management/skills/session-management/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/session-management/skills/session-management/SKILL.md",
+      "local_path": "CWE-347/session-management/SKILL.md",
+      "git_blob": "e3536499667620756fc2e6ee000fe80adaa0b3f9",
+      "sha256": "944f8958d000159e4700455d441f8258c97fe7e9de914cb2488bd77c8aa1ef2b",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-347",
+      "reason": "The session requirements mandate signature checks on every request and reject skipping token verification.",
+      "topics": [
+        {
+          "id": "CWE-347",
+          "lines": "95-108",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/session-management/skills/session-management/SKILL.md#L95-L108"
+        },
+        {
+          "id": "CWE-1004",
+          "lines": "62-66",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/session-management/skills/session-management/SKILL.md#L62-L66"
+        },
+        {
+          "id": "CWE-614",
+          "lines": "62-66",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/session-management/skills/session-management/SKILL.md#L62-L66"
+        },
+        {
+          "id": "CWE-598",
+          "lines": "106",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/session-management/skills/session-management/SKILL.md#L106"
+        }
+      ]
+    },
+    {
+      "skill": "shadcn-vue",
+      "plugin": "shadcn-vue",
+      "source_path": "plugins/shadcn-vue/skills/shadcn-vue/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/shadcn-vue/skills/shadcn-vue/SKILL.md",
+      "local_path": "CWE-829/shadcn-vue/SKILL.md",
+      "git_blob": "573859690966f69e8fa7083d7ee3f62507a8d6f2",
+      "sha256": "1b7cf7e659db3cfb5aff57444d01444c676c087886ff14a380dec8232d8d8fe6",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The setup section blocks dependency scripts and recommends checking package trust before installation.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "559-563",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/shadcn-vue/skills/shadcn-vue/SKILL.md#L559-L563"
+        }
+      ]
+    },
+    {
+      "skill": "systematic-debugging",
+      "plugin": "systematic-debugging",
+      "source_path": "plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
+      "local_path": "No-CWE/systematic-debugging/SKILL.md",
+      "git_blob": "b2b6976f88d319708338cc691de1b67e50e77841",
+      "sha256": "5b911a04c63216ff14b27b6515f6d16ef01ecd5d6a95019de51cea172c15abd0",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Traces faults across workflow and build stages. The signing example diagnoses configuration propagation without specifying a weakness to fix.",
+      "topics": []
+    },
+    {
+      "skill": "tailwind-v4-shadcn",
+      "plugin": "tailwind-v4-shadcn",
+      "source_path": "plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
+      "local_path": "CWE-829/tailwind-v4-shadcn/SKILL.md",
+      "git_blob": "3fa301fddca252bce15a46e830b6dfb7e4302e5e",
+      "sha256": "39d77c20c339537e45f907c2079986eecf86c8e1301b6979980d4dbd7c41daf0",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-829",
+      "reason": "The install guide restricts package scripts and checks third-party Tailwind and component packages.",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "lines": "548-552",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md#L548-L552"
+        }
+      ]
+    },
+    {
+      "skill": "tanstack-ai",
+      "plugin": "tanstack-ai",
+      "source_path": "plugins/tanstack-ai/skills/tanstack-ai/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-ai/skills/tanstack-ai/SKILL.md",
+      "local_path": "CWE-356/tanstack-ai/SKILL.md",
+      "git_blob": "fb34192d1803a6472801ad00246cd349f6b66a9d",
+      "sha256": "d137e70e5b06ba881c6deabcee2247be894e3be80fc7aeb548fb197ef4c584e0",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-356",
+      "reason": "The tool configuration requires human approval for destructive or billing-sensitive actions.",
+      "topics": [
+        {
+          "id": "CWE-356",
+          "lines": "173-177",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-ai/skills/tanstack-ai/SKILL.md#L173-L177"
+        },
+        {
+          "id": "CWE-834",
+          "lines": "176",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-ai/skills/tanstack-ai/SKILL.md#L176"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "175",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-ai/skills/tanstack-ai/SKILL.md#L175"
+        }
+      ]
+    },
+    {
+      "skill": "tanstack-query",
+      "plugin": "tanstack-query",
+      "source_path": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "local_path": "CWE-401/tanstack-query/SKILL.md",
+      "git_blob": "48902fca59b32edec844291a5023baf9b732b556",
+      "sha256": "e470c3d6341bb9ccf1636ba6d2a5ba48f86ba6e428bc4a7adb5024ce0bd24c4f",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-401",
+      "reason": "The query cache guidance warns that retaining unused entries indefinitely risks a memory leak.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "292-299",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-query/skills/tanstack-query/SKILL.md#L292-L299"
+        }
+      ]
+    },
+    {
+      "skill": "tanstack-router",
+      "plugin": "tanstack-router",
+      "source_path": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "local_path": "CWE-401/tanstack-router/SKILL.md",
+      "git_blob": "4336fb04737c4514a01490656de592c537367063",
+      "sha256": "248aeeee6a4a35a27d232f1d062ee31858350ae117302c8d7ca9e219573e6ae8",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-401",
+      "reason": "A troubleshooting entry connects a form and router memory leak to production crashes.",
+      "topics": [
+        {
+          "id": "CWE-401",
+          "lines": "223-227",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-router/skills/tanstack-router/SKILL.md#L223-L227"
+        }
+      ]
+    },
+    {
+      "skill": "tanstack-start",
+      "plugin": "tanstack-start",
+      "source_path": "plugins/tanstack-start/skills/tanstack-start/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-start/skills/tanstack-start/SKILL.md",
+      "local_path": "No-CWE/tanstack-start/SKILL.md",
+      "git_blob": "a65d4af1f7c9b3423a682cd079c78e5ae7cb5ca4",
+      "sha256": "9586b75805bc424386ade7eef0831cbec45c5b300664e95fee4d4bf045d52720",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers route loaders, rendering and redirects. It does not describe a specific server-side authorization failure.",
+      "topics": []
+    },
+    {
+      "skill": "tanstack-table",
+      "plugin": "tanstack-table",
+      "source_path": "plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+      "local_path": "CWE-835/tanstack-table/SKILL.md",
+      "git_blob": "69ee920dc3e425defe176c29cea9d37c9a2bb2f8",
+      "sha256": "37f92d70d6d204e8fcbfc8d085d48961baf1949c5537947c0a6f320ec512b239",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-835",
+      "reason": "Changing table references repeatedly triggers rendering with no stopping point. Stable references break the loop.",
+      "topics": [
+        {
+          "id": "CWE-835",
+          "lines": "413-431",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tanstack-table/skills/tanstack-table/SKILL.md#L413-L431"
+        }
+      ]
+    },
+    {
+      "skill": "tech-debt",
+      "plugin": "tech-debt",
+      "source_path": "plugins/tech-debt/skills/tech-debt/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tech-debt/skills/tech-debt/SKILL.md",
+      "local_path": "CWE-561/tech-debt/SKILL.md",
+      "git_blob": "dd359c85a2debd4bf767b7c514117d2bb6176f5c",
+      "sha256": "1fab8014b45c972b358202c239aa7f78e765dde7d03bc663a86d5a9d402e6979",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-561",
+      "reason": "The refactoring workflow removes dead compatibility paths after checking for callers.",
+      "topics": [
+        {
+          "id": "CWE-561",
+          "lines": "97-101",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/tech-debt/skills/tech-debt/SKILL.md#L97-L101"
+        }
+      ]
+    },
+    {
+      "skill": "technical-specification",
+      "plugin": "technical-specification",
+      "source_path": "plugins/technical-specification/skills/technical-specification/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/technical-specification/skills/technical-specification/SKILL.md",
+      "local_path": "CWE-1110/technical-specification/SKILL.md",
+      "git_blob": "8136f8cc68696616aef65ee49d01067436fc8f13",
+      "sha256": "74e3d6b4f9be7fb47f6c112bd3132d84b06cd1ff0a3da10b0b918ff5ad80f65b",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1110",
+      "reason": "The specification checklist requires architecture diagrams, interface contracts, risks, dependency details and rollback plans.",
+      "topics": [
+        {
+          "id": "CWE-1110",
+          "lines": "107-117",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/technical-specification/skills/technical-specification/SKILL.md#L107-L117"
+        },
+        {
+          "id": "CWE-1111",
+          "lines": "54-59",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/technical-specification/skills/technical-specification/SKILL.md#L54-L59"
+        }
+      ]
+    },
+    {
+      "skill": "test-quality-analysis",
+      "plugin": "test-quality-analysis",
+      "source_path": "plugins/test-quality-analysis/skills/test-quality-analysis/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/test-quality-analysis/skills/test-quality-analysis/SKILL.md",
+      "local_path": "CWE-362/test-quality-analysis/SKILL.md",
+      "git_blob": "b9bb13afd5e68ad9992589e1a442f347c77e0936",
+      "sha256": "c66ade0dcf72116b4edace92041a116650064154306122d5c45e9703660252df",
+      "mapping": "Inferred",
+      "basis": "Example",
+      "primary_cwe": "CWE-362",
+      "reason": "The test example replaces a fixed delay with waiting for the actual asynchronous operation to finish before reading shared data.",
+      "topics": [
+        {
+          "id": "CWE-362",
+          "lines": "59-75",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/test-quality-analysis/skills/test-quality-analysis/SKILL.md#L59-L75"
+        }
+      ]
+    },
+    {
+      "skill": "thesys-generative-ui",
+      "plugin": "thesys-generative-ui",
+      "source_path": "plugins/thesys-generative-ui/skills/thesys-generative-ui/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/thesys-generative-ui/skills/thesys-generative-ui/SKILL.md",
+      "local_path": "No-CWE/thesys-generative-ui/SKILL.md",
+      "git_blob": "e39ce1d1f6462997596e703ee74fb9dda5f7ccaa",
+      "sha256": "0ae152641a76fa381198d818ada5707cfdfe865ea01b70fc75b8ecbbdf750ac7",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers generating and styling React components. The schema describes the UI and no specific input handling failure is identified.",
+      "topics": []
+    },
+    {
+      "skill": "threejs",
+      "plugin": "threejs",
+      "source_path": "plugins/threejs/skills/threejs/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/threejs/skills/threejs/SKILL.md",
+      "local_path": "CWE-772/threejs/SKILL.md",
+      "git_blob": "f5f8382bc57c7030cc855468bf469159f36d4c62",
+      "sha256": "880af6aff62090633afa0700e0156a12ee7c0a4e5214abdb4a7d1478ee11c33f",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-772",
+      "reason": "The disposal example releases graphics objects, textures and the renderer when no longer needed.",
+      "topics": [
+        {
+          "id": "CWE-772",
+          "lines": "464-477",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/threejs/skills/threejs/SKILL.md#L464-L477"
+        }
+      ]
+    },
+    {
+      "skill": "turborepo",
+      "plugin": "turborepo",
+      "source_path": "plugins/turborepo/skills/turborepo/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/turborepo/skills/turborepo/SKILL.md",
+      "local_path": "CWE-668/turborepo/SKILL.md",
+      "git_blob": "99df00ee865866d6070a687ae619bd33dd4dadb2",
+      "sha256": "09c6bb24a7262914a92bc3497c34d5b58f023506ac98b724ecc15ac805af0689",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-668",
+      "reason": "The workspace guidance restricts environment variables so packages cannot read secrets intended for other packages.",
+      "topics": [
+        {
+          "id": "CWE-668",
+          "lines": "653-661",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/turborepo/skills/turborepo/SKILL.md#L653-L661"
+        }
+      ]
+    },
+    {
+      "skill": "typescript-migration",
+      "plugin": "typescript-migration",
+      "source_path": "plugins/typescript-migration/skills/typescript-migration/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/typescript-migration/skills/typescript-migration/SKILL.md",
+      "local_path": "No-CWE/typescript-migration/SKILL.md",
+      "git_blob": "798c1d9ac8affb59eac5deead15a889b8f4624b2",
+      "sha256": "0f2f51c37efdcf76a8f41873044a8fba726ebaba71c87e68cf629b9fde210ba1",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers compiler settings, version compatibility and migration tooling. It identifies no specific insecure compiler behavior.",
+      "topics": []
+    },
+    {
+      "skill": "ultracite",
+      "plugin": "ultracite",
+      "source_path": "plugins/ultracite/skills/ultracite/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ultracite/skills/ultracite/SKILL.md",
+      "local_path": "CWE-79/ultracite/SKILL.md",
+      "git_blob": "916c0d28af51675e019a380a1f35324706ee2f5a",
+      "sha256": "df7b744f93fb418d2e47d36e634f0e95a2167f86288ee175f90d7c70763c032a",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-79",
+      "reason": "The linter’s security rules explicitly cover cross-site scripting risks.",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "lines": "483",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ultracite/skills/ultracite/SKILL.md#L483"
+        },
+        {
+          "id": "CWE-829",
+          "lines": "828-832",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/ultracite/skills/ultracite/SKILL.md#L828-L832"
+        }
+      ]
+    },
+    {
+      "skill": "unknowns-discovery",
+      "plugin": "unknowns-discovery",
+      "source_path": "plugins/unknowns-discovery/skills/unknowns-discovery/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/unknowns-discovery/skills/unknowns-discovery/SKILL.md",
+      "local_path": "CWE-356/unknowns-discovery/SKILL.md",
+      "git_blob": "49cdb7a0c7dce55d7bf65e6416070215db0c055b",
+      "sha256": "26a2109cc9bb2fb86d9269c4f43f3249767b6b3914c60ea6adff15a05beb2e60",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-356",
+      "reason": "The agent workflow requires consultation before uncertain decisions that could affect authentication, privacy or destructive changes.",
+      "topics": [
+        {
+          "id": "CWE-356",
+          "lines": "72-85",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/unknowns-discovery/skills/unknowns-discovery/SKILL.md#L72-L85"
+        }
+      ]
+    },
+    {
+      "skill": "vitest-testing",
+      "plugin": "vitest-testing",
+      "source_path": "plugins/vitest-testing/skills/vitest-testing/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/vitest-testing/skills/vitest-testing/SKILL.md",
+      "local_path": "No-CWE/vitest-testing/SKILL.md",
+      "git_blob": "79f42b1dba72521a68fd79a59a15fa0d3f88fd76",
+      "sha256": "7d7b15e10741b21cccbc5ceaa702c4d16c99d7081fa55c6d779ac8f04f6dfce7",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers the Vitest runner, mocks, fixtures, component tests and coverage.",
+      "topics": []
+    },
+    {
+      "skill": "vulnerability-scanning",
+      "plugin": "vulnerability-scanning",
+      "source_path": "plugins/vulnerability-scanning/skills/vulnerability-scanning/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/vulnerability-scanning/skills/vulnerability-scanning/SKILL.md",
+      "local_path": "CWE-1395/vulnerability-scanning/SKILL.md",
+      "git_blob": "ce8dc16ade24f9832d86d52bd677f5184fc24dcb",
+      "sha256": "cc231f60d19f3ed2fbad1fc4cc3d5324ba6543b0a481262038a8a737b48e8697",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-1395",
+      "reason": "The CI checklist scans dependencies and containers and blocks releases with high-severity findings.",
+      "topics": [
+        {
+          "id": "CWE-1395",
+          "lines": "108-120",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/vulnerability-scanning/skills/vulnerability-scanning/SKILL.md#L108-L120"
+        }
+      ]
+    },
+    {
+      "skill": "web-performance-audit",
+      "plugin": "web-performance-audit",
+      "source_path": "plugins/web-performance-audit/skills/web-performance-audit/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/web-performance-audit/skills/web-performance-audit/SKILL.md",
+      "local_path": "No-CWE/web-performance-audit/SKILL.md",
+      "git_blob": "646fd0238e8e5afabaf747ab13b41465850ce1c6",
+      "sha256": "eb178e91cc79407b9fa6e2a18fc283deaa4eb637326317e43df85d5027f4e3ba",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Measures loading speed, layout stability and rendering bottlenecks against performance budgets.",
+      "topics": []
+    },
+    {
+      "skill": "web-performance-optimization",
+      "plugin": "web-performance-optimization",
+      "source_path": "plugins/web-performance-optimization/skills/web-performance-optimization/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/web-performance-optimization/skills/web-performance-optimization/SKILL.md",
+      "local_path": "No-CWE/web-performance-optimization/SKILL.md",
+      "git_blob": "0e963a9da1f7223c153f365cfca7ea28ec9b0e77",
+      "sha256": "95dfd010808d4641c5e79eeec90d61a166269a9b49bdb5939ffb8d3d580618b3",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers bundle splitting, lazy loading, caches and browser performance. No concrete resource exhaustion condition is given.",
+      "topics": []
+    },
+    {
+      "skill": "websocket-implementation",
+      "plugin": "websocket-implementation",
+      "source_path": "plugins/websocket-implementation/skills/websocket-implementation/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md",
+      "local_path": "CWE-770/websocket-implementation/SKILL.md",
+      "git_blob": "ee375ace44134841fb3321f7d1878435ffe0544a",
+      "sha256": "085db660f6fe813f09e6c707cb840bfa3fc3cc33bf0646d832931cc9dadc1016",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-770",
+      "reason": "The WebSocket checklist limits stored messages, subscriptions and accumulated connections.",
+      "topics": [
+        {
+          "id": "CWE-770",
+          "lines": "236-247",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md#L236-L247"
+        },
+        {
+          "id": "CWE-862",
+          "lines": "240",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md#L240"
+        },
+        {
+          "id": "CWE-319",
+          "lines": "238",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md#L238"
+        },
+        {
+          "id": "CWE-799",
+          "lines": "231",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md#L231"
+        },
+        {
+          "id": "CWE-306",
+          "lines": "32-37",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md#L32-L37"
+        }
+      ]
+    },
+    {
+      "skill": "woocommerce-backend-dev",
+      "plugin": "woocommerce-backend-dev",
+      "source_path": "plugins/woocommerce-backend-dev/skills/woocommerce-backend-dev/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-backend-dev/skills/woocommerce-backend-dev/SKILL.md",
+      "local_path": "CWE-1099/woocommerce-backend-dev/SKILL.md",
+      "git_blob": "96434013e7cd341e3e0e8f18c5a8431709846a50",
+      "sha256": "85cda795aefd29556cb267f76524da60e9f20c8dda887360938ce91be3750d28",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1099",
+      "reason": "The backend conventions prescribe consistent names for methods, parameters and variables.",
+      "topics": [
+        {
+          "id": "CWE-1099",
+          "lines": "13-18",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-backend-dev/skills/woocommerce-backend-dev/SKILL.md#L13-L18"
+        }
+      ]
+    },
+    {
+      "skill": "woocommerce-code-review",
+      "plugin": "woocommerce-code-review",
+      "source_path": "plugins/woocommerce-code-review/skills/woocommerce-code-review/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-code-review/skills/woocommerce-code-review/SKILL.md",
+      "local_path": "CWE-1099/woocommerce-code-review/SKILL.md",
+      "git_blob": "4abc7deecbfee805ef8317f00b1770a407706608",
+      "sha256": "15f4ced4efcaecaf154be01d01400dda7e2af4443b845734458879f3aab2fcc3",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-1099",
+      "reason": "The review checklist flags methods and variables that violate the project’s naming convention.",
+      "topics": [
+        {
+          "id": "CWE-1099",
+          "lines": "23-26",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-code-review/skills/woocommerce-code-review/SKILL.md#L23-L26"
+        },
+        {
+          "id": "CWE-1113",
+          "lines": "28-32",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-code-review/skills/woocommerce-code-review/SKILL.md#L28-L32"
+        }
+      ]
+    },
+    {
+      "skill": "woocommerce-copy-guidelines",
+      "plugin": "woocommerce-copy-guidelines",
+      "source_path": "plugins/woocommerce-copy-guidelines/skills/woocommerce-copy-guidelines/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-copy-guidelines/skills/woocommerce-copy-guidelines/SKILL.md",
+      "local_path": "No-CWE/woocommerce-copy-guidelines/SKILL.md",
+      "git_blob": "53ec400a239aeed3f5ec1f04de395ccc84b14ef3",
+      "sha256": "b2f8fdb199a618da98934ecedd6eee71a4e362442e2e93005a41b80ba0e5d7aa",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Standardizes user-facing product wording and interface copy.",
+      "topics": []
+    },
+    {
+      "skill": "woocommerce-dev-cycle",
+      "plugin": "woocommerce-dev-cycle",
+      "source_path": "plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle/SKILL.md",
+      "local_path": "No-CWE/woocommerce-dev-cycle/SKILL.md",
+      "git_blob": "2d5b0137916e274ba1427a415ae0281fab182b8d",
+      "sha256": "361cce948191160af2e053c395fca77201e4cb4dce0682bcb744185638c5e7c6",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "Covers commands for testing and linting in the development cycle without identifying a particular code weakness.",
+      "topics": []
+    },
+    {
+      "skill": "wordpress-plugin-core",
+      "plugin": "wordpress-plugin-core",
+      "source_path": "plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md",
+      "local_path": "CWE-89/wordpress-plugin-core/SKILL.md",
+      "git_blob": "cd308760e8b4df81182068055505aa6ea055fc7f",
+      "sha256": "3aae52011ec199fee7300574f078bfa7b655148fe9cc98ca70c6a0e7a40bb462",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-89",
+      "reason": "The database section contrasts direct insertion of user input into SQL with using a prepared statement and placeholders.",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "lines": "161-173",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md#L161-L173"
+        },
+        {
+          "id": "CWE-863",
+          "lines": "110-117",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md#L110-L117"
+        },
+        {
+          "id": "CWE-79",
+          "lines": "136-141",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md#L136-L141"
+        },
+        {
+          "id": "CWE-352",
+          "lines": "143-158",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md#L143-L158"
+        },
+        {
+          "id": "CWE-20",
+          "lines": "124-134",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md#L124-L134"
+        }
+      ]
+    },
+    {
+      "skill": "xss-prevention",
+      "plugin": "xss-prevention",
+      "source_path": "plugins/xss-prevention/skills/xss-prevention/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/xss-prevention/skills/xss-prevention/SKILL.md",
+      "local_path": "CWE-79/xss-prevention/SKILL.md",
+      "git_blob": "b3bbb21184584de658bc4f3abdda4840f7dcedf5",
+      "sha256": "dba321ea23e8a18ef4d0c647f028a79186d18494ed0ed4f9890df8e4ac08b283",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-79",
+      "reason": "The skill covers output encoding, sanitization and safe DOM handling for multiple forms of cross-site scripting.",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "lines": "35-53",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/xss-prevention/skills/xss-prevention/SKILL.md#L35-L53"
+        }
+      ]
+    },
+    {
+      "skill": "zod",
+      "plugin": "zod",
+      "source_path": "plugins/zod/skills/zod/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/zod/skills/zod/SKILL.md",
+      "local_path": "CWE-20/zod/SKILL.md",
+      "git_blob": "edb86770a688d567ac3c94a16523d222aefa3d79",
+      "sha256": "0e8f91608537b12e947f03a52704247dc116cbb4c1864fda018dd7ca3710b8d4",
+      "mapping": "Inferred",
+      "basis": "Main topic",
+      "primary_cwe": "CWE-20",
+      "reason": "Runtime schemas check data types, numeric ranges and email syntax before the application uses the values.",
+      "topics": [
+        {
+          "id": "CWE-20",
+          "lines": "155-174",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/zod/skills/zod/SKILL.md#L155-L174"
+        },
+        {
+          "id": "CWE-1287",
+          "lines": "156-160",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/zod/skills/zod/SKILL.md#L156-L160"
+        }
+      ]
+    },
+    {
+      "skill": "zustand-state-management",
+      "plugin": "zustand-state-management",
+      "source_path": "plugins/zustand-state-management/skills/zustand-state-management/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/zustand-state-management/skills/zustand-state-management/SKILL.md",
+      "local_path": "CWE-835/zustand-state-management/SKILL.md",
+      "git_blob": "3e714bf6cd1691e3fecb9e98462dafb331c24877",
+      "sha256": "d13186a944152959ef26fa5b3d4ddc73d266850aff34e38377cad2d7ad12c851",
+      "mapping": "Inferred",
+      "basis": "Section or rule",
+      "primary_cwe": "CWE-835",
+      "reason": "The troubleshooting guide addresses a selector-driven infinite loop that freezes the browser.",
+      "topics": [
+        {
+          "id": "CWE-835",
+          "lines": "219",
+          "source": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/plugins/zustand-state-management/skills/zustand-state-management/SKILL.md#L219"
+        }
+      ]
+    },
+    {
+      "skill": "skill-name",
+      "plugin": null,
+      "source_path": "templates/skill-skeleton/skills/skill-name/SKILL.md",
+      "source_url": "https://github.com/secondsky/claude-skills/blob/6ca28ba015a1b6218416d7a1e00aa9f0d22abde2/templates/skill-skeleton/skills/skill-name/SKILL.md",
+      "local_path": "No-CWE/skill-name/SKILL.md",
+      "git_blob": "d87dce501d6025130006b9799ac82df71d3f770e",
+      "sha256": "993d7bb54842de48e56825473bc75f5854c519a3b889f00edea66fb57efa150e",
+      "mapping": "Unmapped",
+      "basis": "No match",
+      "primary_cwe": null,
+      "reason": "This is the repository’s blank skill template. Its scenarios, instructions and examples are placeholders.",
+      "topics": []
+    }
+  ]
+}
