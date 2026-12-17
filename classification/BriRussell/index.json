@@ -1,0 +1,3244 @@
+{
+ "repository": "https://github.com/briiirussell/cybersecurity-skills",
+ "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+ "existing_commit": "53015684a52f2c98a6463075c40332c2868e8fc2",
+ "scope": "All SKILL.md and SKILLS.md files at the pinned source revision, matched case-insensitively",
+ "unassigned": [
+  {
+   "record_id": "7e5be8869e2935827e1cbeb11c830b22d0c9fc35ab4864f491003bfec7f5e71d",
+   "sha256": "a7cf73e1905e9f9e7c7076dcf35a66b7fc89e9402fed3dfe542d6aa5f451cfe5",
+   "already_present": false,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "359307869adf173c7d69c661614d2c45969f79c02f0ae7fbf972789efaab5815",
+   "sha256": "6c2a57c256d7d22a23d2b67f86d671df4d7e664cdab5b59817b5e6d38f8da256",
+   "already_present": true,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "d3489a96ecef1244de245701640b5496f022ec4d9b760469f3250301dc337239",
+   "sha256": "7352fb82ac571f76ac5ab23954178ce5fcc8ccac4c3f150043f1035fcdd7d08d",
+   "already_present": false,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "58883fac73286a18eb69afd7064b969bf58f1b0db66ef97f4fe1ad4d806fdfc2",
+   "sha256": "13388600ade9653f665383a4582aba43cf557b171389729084532ef37420c8bb",
+   "already_present": false,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "815f822e75bf88f386d29e2d8799984f6c36b091ff9de7639d94aca6d1764ba0",
+   "sha256": "4ee4a4aa200090519f4adfe821e53fb986f0c7e105dfcfb3f7833b3f60508f69",
+   "already_present": false,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "2b3647db3413d466a6c636810e0bd18a367f83f38081274616b430092c2c23cc",
+   "sha256": "77e6830c82679e2ffd7bc944b667959834e180cd5b0a3957fd8c8dd2126e053b",
+   "already_present": true,
+   "reason": "No supported CWE assignment"
+  },
+  {
+   "record_id": "436aadf66b33034935ddef5edbfe57067bf8b89ef419e1f421d8de885cc72569",
+   "sha256": "7bdfcf215ecf36919a4a47993dc6267db39de7707a9f601f4bdbc60bd73c8c57",
+   "already_present": false,
+   "reason": "No supported CWE assignment"
+  }
+ ],
+ "taxonomy": "MITRE CWE 5.1",
+ "taxonomy_source": "https://cwe.mitre.org/data/downloads.html",
+ "record_id": "SHA-256 of the exact UTF-8 path from the source repository root",
+ "method": "Explicit CWE numbers take priority. Inferred matches use skill titles, descriptions, headings, specific controls and reviewed mentions. General permission checks and links to other skills alone do not qualify. The first topic is the primary match. Line numbers refer to the upstream snapshot. These labels describe topics and do not establish that a vulnerability exists.",
+ "summary": {
+  "scanned": 42,
+  "classified": 35,
+  "explicit": 7,
+  "inferred": 28,
+  "unmapped": 7,
+  "published": 19,
+  "reused": 0,
+  "identical": 0,
+  "same_body": 0,
+  "classification_only": 16,
+  "primary_cwes": 20,
+  "all_cwes": 103,
+  "assignments": 282,
+  "same_name_new_version": 10,
+  "already_present": 3,
+  "cwes_with_files": 55,
+  "folders_with_files": 13
+ },
+ "topics": {
+  "CWE-14": {
+   "label": "Compiler Removal of Code to Clear Buffers",
+   "definition": "https://cwe.mitre.org/data/definitions/14.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-20": {
+   "label": "Improper Input Validation",
+   "definition": "https://cwe.mitre.org/data/definitions/20.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-22": {
+   "label": "Improper Limitation of a Pathname to a Restricted Directory",
+   "definition": "https://cwe.mitre.org/data/definitions/22.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 3
+  },
+  "CWE-77": {
+   "label": "Improper Neutralization of Special Elements used in a Command",
+   "definition": "https://cwe.mitre.org/data/definitions/77.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-79": {
+   "label": "Improper Neutralization of Input During Web Page Generation",
+   "definition": "https://cwe.mitre.org/data/definitions/79.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 5,
+   "total": 5
+  },
+  "CWE-89": {
+   "label": "Improper Neutralization of Special Elements used in an SQL Command",
+   "definition": "https://cwe.mitre.org/data/definitions/89.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 4
+  },
+  "CWE-94": {
+   "label": "Improper Control of Generation of Code",
+   "definition": "https://cwe.mitre.org/data/definitions/94.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 2
+  },
+  "CWE-119": {
+   "label": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+   "definition": "https://cwe.mitre.org/data/definitions/119.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-121": {
+   "label": "Stack-based Buffer Overflow",
+   "definition": "https://cwe.mitre.org/data/definitions/121.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-122": {
+   "label": "Heap-based Buffer Overflow",
+   "definition": "https://cwe.mitre.org/data/definitions/122.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-125": {
+   "label": "Out-of-bounds Read",
+   "definition": "https://cwe.mitre.org/data/definitions/125.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-129": {
+   "label": "Improper Validation of Array Index",
+   "definition": "https://cwe.mitre.org/data/definitions/129.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-134": {
+   "label": "Use of Externally-Controlled Format String",
+   "definition": "https://cwe.mitre.org/data/definitions/134.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-190": {
+   "label": "Integer Overflow or Wraparound",
+   "definition": "https://cwe.mitre.org/data/definitions/190.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-200": {
+   "label": "Exposure of Sensitive Information to an Unauthorized Actor",
+   "definition": "https://cwe.mitre.org/data/definitions/200.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 4
+  },
+  "CWE-208": {
+   "label": "Observable Timing Discrepancy",
+   "definition": "https://cwe.mitre.org/data/definitions/208.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-209": {
+   "label": "Generation of Error Message Containing Sensitive Information",
+   "definition": "https://cwe.mitre.org/data/definitions/209.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 3
+  },
+  "CWE-212": {
+   "label": "Improper Removal of Sensitive Information Before Storage or Transfer",
+   "definition": "https://cwe.mitre.org/data/definitions/212.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 2
+  },
+  "CWE-226": {
+   "label": "Sensitive Information in Resource Not Removed Before Reuse",
+   "definition": "https://cwe.mitre.org/data/definitions/226.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-244": {
+   "label": "Improper Clearing of Heap Memory Before Release",
+   "definition": "https://cwe.mitre.org/data/definitions/244.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-248": {
+   "label": "Uncaught Exception",
+   "definition": "https://cwe.mitre.org/data/definitions/248.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-250": {
+   "label": "Execution with Unnecessary Privileges",
+   "definition": "https://cwe.mitre.org/data/definitions/250.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-269": {
+   "label": "Improper Privilege Management",
+   "definition": "https://cwe.mitre.org/data/definitions/269.html",
+   "primary": 3,
+   "published_primary": 2,
+   "published_related": 6,
+   "reused": 0,
+   "classification_only": 5,
+   "total": 13
+  },
+  "CWE-284": {
+   "label": "Improper Access Control",
+   "definition": "https://cwe.mitre.org/data/definitions/284.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-285": {
+   "label": "Improper Authorization",
+   "definition": "https://cwe.mitre.org/data/definitions/285.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 4
+  },
+  "CWE-287": {
+   "label": "Improper Authentication",
+   "definition": "https://cwe.mitre.org/data/definitions/287.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 4
+  },
+  "CWE-294": {
+   "label": "Authentication Bypass by Capture-replay",
+   "definition": "https://cwe.mitre.org/data/definitions/294.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 3
+  },
+  "CWE-295": {
+   "label": "Improper Certificate Validation",
+   "definition": "https://cwe.mitre.org/data/definitions/295.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-297": {
+   "label": "Improper Validation of Certificate with Host Mismatch",
+   "definition": "https://cwe.mitre.org/data/definitions/297.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-306": {
+   "label": "Missing Authentication for Critical Functionality",
+   "definition": "https://cwe.mitre.org/data/definitions/306.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-307": {
+   "label": "Improper Restriction of Excessive Authentication Attempts",
+   "definition": "https://cwe.mitre.org/data/definitions/307.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 7
+  },
+  "CWE-308": {
+   "label": "Use of Single-factor Authentication",
+   "definition": "https://cwe.mitre.org/data/definitions/308.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 7,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 8
+  },
+  "CWE-312": {
+   "label": "Cleartext Storage of Sensitive Information",
+   "definition": "https://cwe.mitre.org/data/definitions/312.html",
+   "primary": 3,
+   "published_primary": 3,
+   "published_related": 4,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 8
+  },
+  "CWE-319": {
+   "label": "Cleartext Transmission of Sensitive Information",
+   "definition": "https://cwe.mitre.org/data/definitions/319.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 4,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 5
+  },
+  "CWE-321": {
+   "label": "Use of Hard-coded Cryptographic Key",
+   "definition": "https://cwe.mitre.org/data/definitions/321.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-323": {
+   "label": "Reusing a Nonce, Key Pair in Encryption",
+   "definition": "https://cwe.mitre.org/data/definitions/323.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-326": {
+   "label": "Inadequate Encryption Strength",
+   "definition": "https://cwe.mitre.org/data/definitions/326.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-327": {
+   "label": "Use of a Broken or Risky Cryptographic Algorithm",
+   "definition": "https://cwe.mitre.org/data/definitions/327.html",
+   "primary": 2,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 3
+  },
+  "CWE-328": {
+   "label": "Use of Weak Hash",
+   "definition": "https://cwe.mitre.org/data/definitions/328.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-329": {
+   "label": "Generation of Predictable IV with CBC Mode",
+   "definition": "https://cwe.mitre.org/data/definitions/329.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-330": {
+   "label": "Use of Insufficiently Random Values",
+   "definition": "https://cwe.mitre.org/data/definitions/330.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-338": {
+   "label": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+   "definition": "https://cwe.mitre.org/data/definitions/338.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-346": {
+   "label": "Origin Validation Error",
+   "definition": "https://cwe.mitre.org/data/definitions/346.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-347": {
+   "label": "Improper Verification of Cryptographic Signature",
+   "definition": "https://cwe.mitre.org/data/definitions/347.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 4,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-352": {
+   "label": "Cross-Site Request Forgery",
+   "definition": "https://cwe.mitre.org/data/definitions/352.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 4
+  },
+  "CWE-359": {
+   "label": "Exposure of Private Personal Information to an Unauthorized Actor",
+   "definition": "https://cwe.mitre.org/data/definitions/359.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-362": {
+   "label": "Concurrent Execution using Shared Resource with Improper Synchronization",
+   "definition": "https://cwe.mitre.org/data/definitions/362.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-367": {
+   "label": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+   "definition": "https://cwe.mitre.org/data/definitions/367.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-384": {
+   "label": "Session Fixation",
+   "definition": "https://cwe.mitre.org/data/definitions/384.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-390": {
+   "label": "Detection of Error Condition Without Action",
+   "definition": "https://cwe.mitre.org/data/definitions/390.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-400": {
+   "label": "Uncontrolled Resource Consumption",
+   "definition": "https://cwe.mitre.org/data/definitions/400.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 4
+  },
+  "CWE-415": {
+   "label": "Double Free",
+   "definition": "https://cwe.mitre.org/data/definitions/415.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-416": {
+   "label": "Use After Free",
+   "definition": "https://cwe.mitre.org/data/definitions/416.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-436": {
+   "label": "Interpretation Conflict",
+   "definition": "https://cwe.mitre.org/data/definitions/436.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-457": {
+   "label": "Use of Uninitialized Variable",
+   "definition": "https://cwe.mitre.org/data/definitions/457.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-476": {
+   "label": "NULL Pointer Dereference",
+   "definition": "https://cwe.mitre.org/data/definitions/476.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-494": {
+   "label": "Download of Code Without Integrity Check",
+   "definition": "https://cwe.mitre.org/data/definitions/494.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-502": {
+   "label": "Deserialization of Untrusted Data",
+   "definition": "https://cwe.mitre.org/data/definitions/502.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 3
+  },
+  "CWE-521": {
+   "label": "Weak Password Requirements",
+   "definition": "https://cwe.mitre.org/data/definitions/521.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 3
+  },
+  "CWE-522": {
+   "label": "Insufficiently Protected Credentials",
+   "definition": "https://cwe.mitre.org/data/definitions/522.html",
+   "primary": 2,
+   "published_primary": 0,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 5
+  },
+  "CWE-532": {
+   "label": "Insertion of Sensitive Information into Log File",
+   "definition": "https://cwe.mitre.org/data/definitions/532.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 4
+  },
+  "CWE-540": {
+   "label": "Inclusion of Sensitive Information in Source Code",
+   "definition": "https://cwe.mitre.org/data/definitions/540.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 3
+  },
+  "CWE-552": {
+   "label": "Files or Directories Accessible to External Parties",
+   "definition": "https://cwe.mitre.org/data/definitions/552.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-598": {
+   "label": "Use of HTTP Request With Sensitive Query String",
+   "definition": "https://cwe.mitre.org/data/definitions/598.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-601": {
+   "label": "URL Redirection to Untrusted Site",
+   "definition": "https://cwe.mitre.org/data/definitions/601.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 5,
+   "total": 5
+  },
+  "CWE-611": {
+   "label": "Improper Restriction of XML External Entity Reference",
+   "definition": "https://cwe.mitre.org/data/definitions/611.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-614": {
+   "label": "Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+   "definition": "https://cwe.mitre.org/data/definitions/614.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-617": {
+   "label": "Reachable Assertion",
+   "definition": "https://cwe.mitre.org/data/definitions/617.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-639": {
+   "label": "Authorization Bypass Through User-Controlled Key",
+   "definition": "https://cwe.mitre.org/data/definitions/639.html",
+   "primary": 4,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 7,
+   "total": 8
+  },
+  "CWE-653": {
+   "label": "Improper Isolation or Compartmentalization",
+   "definition": "https://cwe.mitre.org/data/definitions/653.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 3
+  },
+  "CWE-668": {
+   "label": "Exposure of Resource to Wrong Sphere",
+   "definition": "https://cwe.mitre.org/data/definitions/668.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-674": {
+   "label": "Uncontrolled Recursion",
+   "definition": "https://cwe.mitre.org/data/definitions/674.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-732": {
+   "label": "Incorrect Permission Assignment for Critical Resource",
+   "definition": "https://cwe.mitre.org/data/definitions/732.html",
+   "primary": 2,
+   "published_primary": 1,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-770": {
+   "label": "Allocation of Resources Without Limits or Throttling",
+   "definition": "https://cwe.mitre.org/data/definitions/770.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 4,
+   "total": 7
+  },
+  "CWE-778": {
+   "label": "Insufficient Logging",
+   "definition": "https://cwe.mitre.org/data/definitions/778.html",
+   "primary": 2,
+   "published_primary": 2,
+   "published_related": 6,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 11
+  },
+  "CWE-787": {
+   "label": "Out-of-bounds Write",
+   "definition": "https://cwe.mitre.org/data/definitions/787.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-798": {
+   "label": "Use of Hard-coded Credentials",
+   "definition": "https://cwe.mitre.org/data/definitions/798.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 4
+  },
+  "CWE-829": {
+   "label": "Inclusion of Functionality from Untrusted Control Sphere",
+   "definition": "https://cwe.mitre.org/data/definitions/829.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 5
+  },
+  "CWE-841": {
+   "label": "Improper Enforcement of Behavioral Workflow",
+   "definition": "https://cwe.mitre.org/data/definitions/841.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-843": {
+   "label": "Access of Resource Using Incompatible Type",
+   "definition": "https://cwe.mitre.org/data/definitions/843.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-862": {
+   "label": "Missing Authorization",
+   "definition": "https://cwe.mitre.org/data/definitions/862.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-863": {
+   "label": "Incorrect Authorization",
+   "definition": "https://cwe.mitre.org/data/definitions/863.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-908": {
+   "label": "Use of Uninitialized Resource",
+   "definition": "https://cwe.mitre.org/data/definitions/908.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-915": {
+   "label": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+   "definition": "https://cwe.mitre.org/data/definitions/915.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 4
+  },
+  "CWE-916": {
+   "label": "Use of Password Hash With Insufficient Computational Effort",
+   "definition": "https://cwe.mitre.org/data/definitions/916.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-918": {
+   "label": "Server-Side Request Forgery",
+   "definition": "https://cwe.mitre.org/data/definitions/918.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 4,
+   "total": 6
+  },
+  "CWE-922": {
+   "label": "Insecure Storage of Sensitive Information",
+   "definition": "https://cwe.mitre.org/data/definitions/922.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-942": {
+   "label": "Permissive Cross-domain Security Policy with Untrusted Domains",
+   "definition": "https://cwe.mitre.org/data/definitions/942.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-943": {
+   "label": "Improper Neutralization of Special Elements in Data Query Logic",
+   "definition": "https://cwe.mitre.org/data/definitions/943.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1004": {
+   "label": "Sensitive Cookie Without 'HttpOnly' Flag",
+   "definition": "https://cwe.mitre.org/data/definitions/1004.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1021": {
+   "label": "Improper Restriction of Rendered UI Layers or Frames",
+   "definition": "https://cwe.mitre.org/data/definitions/1021.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-1104": {
+   "label": "Use of Unmaintained Third Party Components",
+   "definition": "https://cwe.mitre.org/data/definitions/1104.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-1188": {
+   "label": "Initialization of a Resource with an Insecure Default",
+   "definition": "https://cwe.mitre.org/data/definitions/1188.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-1275": {
+   "label": "Sensitive Cookie with Improper SameSite Attribute",
+   "definition": "https://cwe.mitre.org/data/definitions/1275.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1321": {
+   "label": "Improperly Controlled Modification of Object Prototype Attributes",
+   "definition": "https://cwe.mitre.org/data/definitions/1321.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-1333": {
+   "label": "Inefficient Regular Expression Complexity",
+   "definition": "https://cwe.mitre.org/data/definitions/1333.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-1336": {
+   "label": "Improper Neutralization of Special Elements Used in a Template Engine",
+   "definition": "https://cwe.mitre.org/data/definitions/1336.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-1392": {
+   "label": "Use of Default Credentials",
+   "definition": "https://cwe.mitre.org/data/definitions/1392.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1395": {
+   "label": "Dependency on Vulnerable Third-Party Component",
+   "definition": "https://cwe.mitre.org/data/definitions/1395.html",
+   "primary": 3,
+   "published_primary": 2,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 2,
+   "total": 6
+  },
+  "CWE-1426": {
+   "label": "Improper Validation of Generative AI Output",
+   "definition": "https://cwe.mitre.org/data/definitions/1426.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1427": {
+   "label": "Improper Neutralization of Input Used for LLM Prompting",
+   "definition": "https://cwe.mitre.org/data/definitions/1427.html",
+   "primary": 3,
+   "published_primary": 2,
+   "published_related": 3,
+   "reused": 0,
+   "classification_only": 1,
+   "total": 6
+  },
+  "CWE-1463": {
+   "label": "Insufficient Session Timeout Value",
+   "definition": "https://cwe.mitre.org/data/definitions/1463.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 0,
+   "total": 2
+  },
+  "CWE-1472": {
+   "label": "Generation of Credential with Long Expiration",
+   "definition": "https://cwe.mitre.org/data/definitions/1472.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 2,
+   "reused": 0,
+   "classification_only": 4,
+   "total": 6
+  }
+ },
+ "files": [
+  {
+   "record_id": "b2a8f7e4921ff509e19d954d89c3d6e124f8db1bba717ca14b77975abd6659ee",
+   "sha256": "65bd497b8ce571c7e2134dc189f7aa385f3f28d809ef829ab1de7eb64ba484ad",
+   "already_present": false,
+   "primary_cwe": "CWE-829",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-829/briiirussell--cybersecurity-skills/agent-supply-chain-audit--b1987542/SKILL.md",
+   "source_path": "skills/agent-supply-chain-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "fadd0a3743236c399fcfa36149d802de970dd849",
+   "bytes": 46601,
+   "topics": [
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 9
+    },
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 9
+    },
+    {
+     "id": "CWE-494",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 194
+    },
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 223
+    },
+    {
+     "id": "CWE-94",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 135
+    }
+   ]
+  },
+  {
+   "record_id": "3b9b29bec3a1911b447d16f0f6e5faf4e74374a8941ff4fdbf211220f34236e4",
+   "sha256": "5673570a2e2dddaaba19815a9e4027ac2c993d6b34b71fa03dd576cef7461f29",
+   "already_present": false,
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/briiirussell--cybersecurity-skills/ai-risk-management--b1987542/SKILL.md",
+   "source_path": "skills/ai-risk-management/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "67910a4152a35d825b6e1333f17393665f2e9525",
+   "bytes": 18632,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 89
+    },
+    {
+     "id": "CWE-212",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 107
+    },
+    {
+     "id": "CWE-359",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 125
+    }
+   ]
+  },
+  {
+   "record_id": "1e9079437ddba846aadbdf1a02dd609e571c059cd61cc686d8bff7949e47675b",
+   "sha256": "d0804cd4a1ec8e1e80a6585c99fecf5aff45336c2bf1807609b2dbd331d5c77f",
+   "already_present": false,
+   "primary_cwe": "CWE-639",
+   "mapping": "Explicit",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-639",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 313
+    },
+    {
+     "id": "CWE-915",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 313
+    },
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 88
+    },
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 136
+    },
+    {
+     "id": "CWE-346",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 120
+    },
+    {
+     "id": "CWE-200",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Heading",
+     "line": 110
+    },
+    {
+     "id": "CWE-287",
+     "mapping": "Inferred",
+     "basis": "Heading",
+     "line": 69
+    },
+    {
+     "id": "CWE-22",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 255
+    },
+    {
+     "id": "CWE-77",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 255
+    },
+    {
+     "id": "CWE-942",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 119
+    },
+    {
+     "id": "CWE-601",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 136
+    },
+    {
+     "id": "CWE-209",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 148
+    },
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 154
+    },
+    {
+     "id": "CWE-294",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 161
+    }
+   ]
+  },
+  {
+   "record_id": "8a68c14f84c6f2538d1c935790e68dca76d87758c2d83ef40eb34e85df20067f",
+   "sha256": "8a7970e98f0eead070895a1e3cf83830df8f4765666999c3dd3b056cc2c3b781",
+   "already_present": false,
+   "primary_cwe": "CWE-918",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-918/briiirussell--cybersecurity-skills/breach-patterns--b1987542/SKILL.md",
+   "source_path": "skills/breach-patterns/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "336fecbf95cc748f6f8c60cd7cf1166c03f18112",
+   "bytes": 17607,
+   "topics": [
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 38
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 180
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 90
+    },
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 52
+    },
+    {
+     "id": "CWE-359",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 68
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 102
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 140
+    },
+    {
+     "id": "CWE-287",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 160
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 162
+    }
+   ]
+  },
+  {
+   "record_id": "6e38d11389f8a22d7a45803ed88a33e9bf373f5f1f0f49a5676881b5a1232063",
+   "sha256": "fb473c3bdeb0fbb227c19ff7d8dcdaaac652c761d149cfc099e4db404026a739",
+   "already_present": false,
+   "primary_cwe": "CWE-362",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-362",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 7
+    },
+    {
+     "id": "CWE-367",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-841",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 45
+    },
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 45
+    },
+    {
+     "id": "CWE-190",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 65
+    }
+   ]
+  },
+  {
+   "record_id": "b28ec8a97150eac1d2fd2d4656e0242ab53165e395cd694076368f25c8ac3ccb",
+   "sha256": "9aebd6bb5e77bcc04e832c5fc1b6a607008b0bcf8a389816e15edad0d71236b9",
+   "already_present": false,
+   "primary_cwe": "CWE-732",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 136
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 140
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 137
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 184
+    },
+    {
+     "id": "CWE-1336",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 320
+    }
+   ]
+  },
+  {
+   "record_id": "66e3900a61163e2e9e2b8a71e23d9876172655407ae0d46b807b4b8a27c8b26d",
+   "sha256": "9839ed758e29344d104988e1ed7493f8537fcff091515592ce26eed07744cfd7",
+   "already_present": false,
+   "primary_cwe": "CWE-732",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-732/briiirussell--cybersecurity-skills/cloud-audit--b1987542/SKILL.md",
+   "source_path": "skills/cloud-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "3a03068cc01ef18144d9dcd48719d7c4cec1cef7",
+   "bytes": 28689,
+   "topics": [
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 37
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 108
+    },
+    {
+     "id": "CWE-540",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 116
+    },
+    {
+     "id": "CWE-668",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 94
+    },
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Heading",
+     "line": 114
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 37
+    },
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 53
+    },
+    {
+     "id": "CWE-1188",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 233
+    }
+   ]
+  },
+  {
+   "record_id": "acfb5c8460fe1d8db9c09962a962709d38ad75be24576d9cd98b22354d299f5d",
+   "sha256": "2b1f8cf854833f972ca99c06d8b60b6e7c983585b18932963c1a80abb2d6b0e6",
+   "already_present": false,
+   "primary_cwe": "CWE-250",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-250/briiirussell--cybersecurity-skills/container-audit--b1987542/SKILL.md",
+   "source_path": "skills/container-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "ff18a4017a059756f8273cb28520419f104301ef",
+   "bytes": 20525,
+   "topics": [
+    {
+     "id": "CWE-250",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 52
+    },
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 57
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 59
+    },
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 100
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 106
+    },
+    {
+     "id": "CWE-540",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 126
+    },
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 166
+    },
+    {
+     "id": "CWE-319",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 72
+    },
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Heading",
+     "line": 90
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 77
+    },
+    {
+     "id": "CWE-400",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 94
+    }
+   ]
+  },
+  {
+   "record_id": "2c66f9537367aae83441034ac1e06b904299470c3c31c8bc05754b700973f8e8",
+   "sha256": "b28c7362c59c32ed4cc76d7c76e7848d99231f89c6d63e70e2075178f1159f6f",
+   "already_present": false,
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-269/briiirussell--cybersecurity-skills/control-audit/SKILL.md",
+   "source_path": "skills/control-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "bc80a3f629f66e65fdcbf6069b92edcda2f467b4",
+   "bytes": 25502,
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 76
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 135
+    },
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 138
+    }
+   ]
+  },
+  {
+   "record_id": "a3add8e93358fe034e892fa28fbf1b7e61294cab967e5ff6936903367cc6e49b",
+   "sha256": "d25aa7d4a754dbf17a26a65d2400dfc0fc76a54c2a28b311eab37b5d20dc3ef8",
+   "already_present": false,
+   "primary_cwe": "CWE-338",
+   "mapping": "Explicit",
+   "status": "published",
+   "local_path": "CWE-338/briiirussell--cybersecurity-skills/crypto-audit--b1987542/SKILL.md",
+   "source_path": "skills/crypto-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "4a6fd615b65a8799fb45350e8a91d0e02f7a99ba",
+   "bytes": 18448,
+   "topics": [
+    {
+     "id": "CWE-338",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 130
+    },
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 28
+    },
+    {
+     "id": "CWE-326",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 29
+    },
+    {
+     "id": "CWE-328",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 33
+    },
+    {
+     "id": "CWE-323",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 46
+    },
+    {
+     "id": "CWE-329",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 47
+    },
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 82
+    },
+    {
+     "id": "CWE-297",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 82
+    },
+    {
+     "id": "CWE-916",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-208",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 58
+    },
+    {
+     "id": "CWE-294",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 66
+    },
+    {
+     "id": "CWE-330",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 112
+    }
+   ]
+  },
+  {
+   "record_id": "521f9274cb8a6ef70540519d5de2fce0f5f3e6e8ae80d2621db0e4ddadf33f6e",
+   "sha256": "0bcb7f70e7f6f51821f92667e023c51502d239795fbf894a03bae095e65eecb1",
+   "already_present": false,
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-269/briiirussell--cybersecurity-skills/csf-mapping/SKILL.md",
+   "source_path": "skills/csf-mapping/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "317649a3c1a067e375f04dcef40d16ca3fe8fdb8",
+   "bytes": 12741,
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 138
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 139
+    }
+   ]
+  },
+  {
+   "record_id": "a6716b3e41a2529e250219465281164d2ef645543ba7a95f4dbd0d9ab271dc6e",
+   "sha256": "2540df4bfb30b571f79df4b19efaed32512aa00c0c2e1aa0b75ac2a2e1e9599b",
+   "already_present": false,
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/briiirussell--cybersecurity-skills/dependency-audit--b1987542/SKILL.md",
+   "source_path": "skills/dependency-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "1600d1cdd15b891b2b2d48c13aff98633dc3ff46",
+   "bytes": 32539,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 186
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 222
+    },
+    {
+     "id": "CWE-1104",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 269
+    },
+    {
+     "id": "CWE-502",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 170
+    },
+    {
+     "id": "CWE-915",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 145
+    },
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 168
+    },
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 156
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 175
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 186
+    },
+    {
+     "id": "CWE-287",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 158
+    },
+    {
+     "id": "CWE-1321",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 183
+    },
+    {
+     "id": "CWE-1333",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 184
+    },
+    {
+     "id": "CWE-22",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 185
+    },
+    {
+     "id": "CWE-306",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 202
+    },
+    {
+     "id": "CWE-94",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 213
+    },
+    {
+     "id": "CWE-521",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 215
+    },
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 291
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 308
+    }
+   ]
+  },
+  {
+   "record_id": "45f9c67bfbbe35739d094f9b41ece9d21a6f50cbf4a21221fb451fa1afab200b",
+   "sha256": "41d678fa6d767b6c705de81faaafd514c10c62b3e3dde2812d31bbf3d75b211e",
+   "already_present": false,
+   "primary_cwe": "CWE-639",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 144
+    },
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 144
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 144
+    },
+    {
+     "id": "CWE-601",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 156
+    }
+   ]
+  },
+  {
+   "record_id": "8822e4f3e39fc4daa8bfe7afdd642908d84b62422f98e8e3465f5e9e2fada4de",
+   "sha256": "adc47aa2d099a46a85191f32fa943cb27bea37d894faa9cdfd32efa3b6800aa6",
+   "already_present": false,
+   "primary_cwe": "CWE-436",
+   "mapping": "Explicit",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-436",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 137
+    },
+    {
+     "id": "CWE-787",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 256
+    },
+    {
+     "id": "CWE-125",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-416",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-476",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-129",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 261
+    },
+    {
+     "id": "CWE-190",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-400",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-674",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 380
+    },
+    {
+     "id": "CWE-122",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 227
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 84
+    },
+    {
+     "id": "CWE-1333",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 83
+    },
+    {
+     "id": "CWE-843",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 84
+    },
+    {
+     "id": "CWE-121",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 190
+    },
+    {
+     "id": "CWE-415",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 190
+    },
+    {
+     "id": "CWE-200",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 192
+    }
+   ]
+  },
+  {
+   "record_id": "672954a25e072da31bdc2cf35c09437752b99d0453088d5fe2a0067a12e6ee6a",
+   "sha256": "985fe1d026a7e8f14838d97e901d8b297e3752f42368c19d2b484ae019cd070a",
+   "already_present": false,
+   "primary_cwe": "CWE-312",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-312/briiirussell--cybersecurity-skills/hipaa-audit/SKILL.md",
+   "source_path": "skills/hipaa-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "d90655b6ac3180202ff60d4c602c6f824fe5f5a5",
+   "bytes": 28598,
+   "topics": [
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 110
+    },
+    {
+     "id": "CWE-359",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 166
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 168
+    },
+    {
+     "id": "CWE-1463",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 109
+    },
+    {
+     "id": "CWE-319",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 133
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 126
+    }
+   ]
+  },
+  {
+   "record_id": "993d41cdcfe9128396a4d8730407226eae96cbe77da820ee1fc227b142c7fea2",
+   "sha256": "dc19bcb9d2c0fa61b5eecf328766770f989c51eb708b87558fb762b39664fb58",
+   "already_present": false,
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 56
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 110
+    },
+    {
+     "id": "CWE-1004",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 118
+    },
+    {
+     "id": "CWE-614",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 118
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 109
+    },
+    {
+     "id": "CWE-1188",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 158
+    }
+   ]
+  },
+  {
+   "record_id": "a09fd86ff28f7371408ce329cede9eed99cd578bafeee74e3014d6c8a4c4f278",
+   "sha256": "3b4a3db4b29c01a73a4507205d6a4cf11f5aa2d0754766d192412e14ecfc2143",
+   "already_present": false,
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/briiirussell--cybersecurity-skills/incident-triage/SKILL.md",
+   "source_path": "skills/incident-triage/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "a6b51b90f4f0bb3863092bcbf2d480632a5003ab",
+   "bytes": 15895,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 54
+    }
+   ]
+  },
+  {
+   "record_id": "e74f14d153f4dc455667f066ef99c29ec87c819b9d45bb26655a2b78549117d0",
+   "sha256": "949504466ced29b05bc26aeca2cb1d436a4f3ff5240d2ae73636d53a4ee5bab2",
+   "already_present": false,
+   "primary_cwe": "CWE-307",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-307/briiirussell--cybersecurity-skills/log-watch--b1987542/SKILL.md",
+   "source_path": "skills/log-watch/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "cdc3459feed1ef7b48de6a73351152412f972365",
+   "bytes": 26300,
+   "topics": [
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 60
+    },
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 182
+    },
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 64
+    }
+   ]
+  },
+  {
+   "record_id": "472c27bba03b3f3f26b6057059ee345183ceab03b3a26817a8532cdbdd6b43d6",
+   "sha256": "95c32b6b965d80464265395ae4b72e085a29cc52f7fed7e1e25b13629138b1f2",
+   "already_present": false,
+   "primary_cwe": "CWE-327",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-922",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-321",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 34
+    },
+    {
+     "id": "CWE-338",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 36
+    },
+    {
+     "id": "CWE-323",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 38
+    },
+    {
+     "id": "CWE-319",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 44
+    },
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 45
+    },
+    {
+     "id": "CWE-601",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 48
+    },
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 66
+    },
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 120
+    }
+   ]
+  },
+  {
+   "record_id": "14cd2fe367a8f2f2ea75743fe7289402eecdc7e74cd2eccf65bb38b2ce032f50",
+   "sha256": "5fcad666b60ab0f743e4b81cfd068a7c704173ac064e9d56485054c9755de37a",
+   "already_present": true,
+   "primary_cwe": "CWE-787",
+   "mapping": "Explicit",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-787",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 241
+    },
+    {
+     "id": "CWE-416",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 271
+    },
+    {
+     "id": "CWE-14",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 148
+    },
+    {
+     "id": "CWE-134",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 242
+    },
+    {
+     "id": "CWE-248",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 141
+    },
+    {
+     "id": "CWE-617",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 141
+    },
+    {
+     "id": "CWE-226",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 151
+    },
+    {
+     "id": "CWE-244",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 152
+    },
+    {
+     "id": "CWE-908",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 246
+    },
+    {
+     "id": "CWE-190",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-457",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-415",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-119",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-125",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-843",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 115
+    },
+    {
+     "id": "CWE-367",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 116
+    },
+    {
+     "id": "CWE-22",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 119
+    },
+    {
+     "id": "CWE-476",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 233
+    },
+    {
+     "id": "CWE-122",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 240
+    }
+   ]
+  },
+  {
+   "record_id": "434306ca30cb4406692ec16e07441ca68cb857ff7c22f4a8d265eb62be9d7587",
+   "sha256": "895b1a490d912902292fe37f4fb9b8b9583a5b478354b20b7cf33c7cb0eb66d2",
+   "already_present": false,
+   "primary_cwe": "CWE-522",
+   "mapping": "Explicit",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 301
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 320
+    },
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-284",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-601",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 164
+    },
+    {
+     "id": "CWE-1021",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 197
+    },
+    {
+     "id": "CWE-367",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 283
+    },
+    {
+     "id": "CWE-390",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 328
+    },
+    {
+     "id": "CWE-916",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 220
+    },
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 205
+    },
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 162
+    },
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 170
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 272
+    },
+    {
+     "id": "CWE-521",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 299
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 304
+    },
+    {
+     "id": "CWE-862",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 151
+    },
+    {
+     "id": "CWE-942",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 180
+    },
+    {
+     "id": "CWE-1392",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 183
+    },
+    {
+     "id": "CWE-209",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 184
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 215
+    },
+    {
+     "id": "CWE-328",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 220
+    },
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 223
+    },
+    {
+     "id": "CWE-943",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 250
+    },
+    {
+     "id": "CWE-77",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 251
+    },
+    {
+     "id": "CWE-1336",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 267
+    },
+    {
+     "id": "CWE-502",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 316
+    }
+   ]
+  },
+  {
+   "record_id": "7f339e320c53aef0fccf0d6b9e8bd3f82f1237ee2ff50e295d98c7034dec1a1a",
+   "sha256": "30446a067a4e03645d1a89f982e0c01579ec4bd28beb7f9d71c3d5a19f389eea",
+   "already_present": false,
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/briiirussell--cybersecurity-skills/patch-sweep/SKILL.md",
+   "source_path": "skills/patch-sweep/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "f3a5ebbfb5cbfda0ad4acc17dbbda414e045be05",
+   "bytes": 27457,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 118
+    }
+   ]
+  },
+  {
+   "record_id": "a65ae85541ded0bf26b06c8807762fe029a950133d1e3b927225ac2b13b6f23a",
+   "sha256": "e8ecdacf85379efa1466f67a311c08cc9954fb329372f08a15451fb3141ccc58",
+   "already_present": false,
+   "primary_cwe": "CWE-312",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-312/briiirussell--cybersecurity-skills/pci-audit/SKILL.md",
+   "source_path": "skills/pci-audit/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "9fe53b5ef7646ab3b1e8a0aef4b423174a150c83",
+   "bytes": 26375,
+   "topics": [
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 69
+    },
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 152
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 117
+    },
+    {
+     "id": "CWE-521",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 117
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 119
+    },
+    {
+     "id": "CWE-1463",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 119
+    },
+    {
+     "id": "CWE-319",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 88
+    }
+   ]
+  },
+  {
+   "record_id": "a11d0886069c079648cd9848a802e888a569f620f52bbe37f71fa3210f669b51",
+   "sha256": "71d19f0c23089a2da3a3e7e700b071e65bb2ce7b5bd7833e95543bb5c43efdf3",
+   "already_present": false,
+   "primary_cwe": "CWE-312",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-312/briiirussell--cybersecurity-skills/personal-opsec--b1987542/SKILL.md",
+   "source_path": "skills/personal-opsec/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "f2b1a2cecd81775957fe09048102488d7b6e25ea",
+   "bytes": 30853,
+   "topics": [
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 72
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 114
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 95
+    },
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 114
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 118
+    }
+   ]
+  },
+  {
+   "record_id": "4f19a7604949a9bfc787d1f1401d642a8b3ad55597fe2fc026d7761ac6f1c62f",
+   "sha256": "f5333a26b9e70913408b79f0cb8497021f4ac35df73bb429681e8ea00dfddbdd",
+   "already_present": false,
+   "primary_cwe": "CWE-359",
+   "mapping": "Explicit",
+   "status": "published",
+   "local_path": "CWE-359/briiirussell--cybersecurity-skills/privacy-engineering/SKILL.md",
+   "source_path": "skills/privacy-engineering/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "ae1d7168b3c0cf44e5659986a12f1bdec28e129d",
+   "bytes": 23126,
+   "topics": [
+    {
+     "id": "CWE-359",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 221
+    },
+    {
+     "id": "CWE-532",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 221
+    },
+    {
+     "id": "CWE-212",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 222
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 46
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 165
+    }
+   ]
+  },
+  {
+   "record_id": "b4e5dcd6bae180e97066abb034d1f0a31dbf9e67c4cfc74106b85d3d081b16dd",
+   "sha256": "6602cf30eb9a92ed179fd904dfc27ddb698aaceb73c3573bd0b1af2cbbe3c378",
+   "already_present": false,
+   "primary_cwe": "CWE-1427",
+   "mapping": "Explicit",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 359
+    },
+    {
+     "id": "CWE-79",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 359
+    },
+    {
+     "id": "CWE-862",
+     "mapping": "Explicit",
+     "basis": "Explicit",
+     "line": 359
+    },
+    {
+     "id": "CWE-1426",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 309
+    },
+    {
+     "id": "CWE-200",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-20",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 283
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 317
+    },
+    {
+     "id": "CWE-284",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 356
+    },
+    {
+     "id": "CWE-400",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 215
+    }
+   ]
+  },
+  {
+   "record_id": "ddac54dba6c13457c2c3e5d3e06eb55e3ea4bfa15894f7887f5dfb66519cc970",
+   "sha256": "bfb5f179f2808f1b21c2f54fccd6877e3f83c0b4536c4db26986f807a547ea1c",
+   "already_present": false,
+   "primary_cwe": "CWE-327",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 60
+    }
+   ]
+  },
+  {
+   "record_id": "026416338ace541fa6cab9547e1007ca09ece5f525f546cd766b8fea39acd37f",
+   "sha256": "ae198e45e03f4acc730b26b7319b691661d0959b11b3098c0ae709601c625b3f",
+   "already_present": false,
+   "primary_cwe": "CWE-863",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-863",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 13
+    },
+    {
+     "id": "CWE-862",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 12
+    }
+   ]
+  },
+  {
+   "record_id": "82a94482facbc74a82cf6895eaedf6652c6f8ef5c163b3fc9f7d4105b2d39b5f",
+   "sha256": "577afdf3afae3c720e159a9fc1291d2f1aa9817ff03968db4ee03f921b5db53c",
+   "already_present": false,
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 7
+    },
+    {
+     "id": "CWE-540",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 242
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 264
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 265
+    }
+   ]
+  },
+  {
+   "record_id": "c38a5b3c0dac8952157dd720e00b3e08b2b215002816df75de266c018ec1bee8",
+   "sha256": "29d422db9e7ac325361430a4f694b29506b599d7187f7d8344c243e6dfd026f0",
+   "already_present": false,
+   "primary_cwe": "CWE-778",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-778/briiirussell--cybersecurity-skills/siem-detection/SKILL.md",
+   "source_path": "skills/siem-detection/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "9ae5c122ac410b376422d31df72bd0d10a0721aa",
+   "bytes": 13094,
+   "topics": [
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 56
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 125
+    }
+   ]
+  },
+  {
+   "record_id": "3eafba03374d36c7f91c2e123596f370fc36b45c45b642fe85815bb92982676c",
+   "sha256": "948df8bff0bb0e9c66e0f4b982d5cf7efe6127110e4a21f5f754636586537615",
+   "already_present": false,
+   "primary_cwe": "CWE-778",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-778/briiirussell--cybersecurity-skills/threat-hunting/SKILL.md",
+   "source_path": "skills/threat-hunting/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "b1db105e78af07b34b413502bd46104e2bf4f1fb",
+   "bytes": 20897,
+   "topics": [
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 99
+    },
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 198
+    }
+   ]
+  },
+  {
+   "record_id": "31f14fc3aaeff0d6989ba8e71c49ad7c73db8317ac5008e9e15f6323506ab641",
+   "sha256": "a7aaefcae18bdc0a0c34f36294f63e0dc1ef9438ae3470c1ec93451b6e90311a",
+   "already_present": false,
+   "primary_cwe": "CWE-200",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-200/briiirussell--cybersecurity-skills/threat-modeling--b1987542/SKILL.md",
+   "source_path": "skills/threat-modeling/SKILL.md",
+   "source_project": "briiirussell/cybersecurity-skills",
+   "git_blob": "24c3257558099938dc98ed88fbad6e5c78bc24a7",
+   "bytes": 11188,
+   "topics": [
+    {
+     "id": "CWE-200",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 75
+    },
+    {
+     "id": "CWE-209",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 75
+    },
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 75
+    },
+    {
+     "id": "CWE-400",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 76
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 77
+    },
+    {
+     "id": "CWE-308",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 132
+    },
+    {
+     "id": "CWE-778",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 134
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 135
+    },
+    {
+     "id": "CWE-319",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 135
+    },
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 77
+    },
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 126
+    },
+    {
+     "id": "CWE-294",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 72
+    },
+    {
+     "id": "CWE-915",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 77
+    }
+   ]
+  },
+  {
+   "record_id": "d61eff348729f5b1a3d0d4b71474b1606234bf4e8303b870aedf00f70fede634",
+   "sha256": "2d487fe2828c79eaec5b7376553ee53bd1da99dbf0b8f3c0969d093f5e812350",
+   "already_present": false,
+   "primary_cwe": "CWE-639",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 17
+    }
+   ]
+  },
+  {
+   "record_id": "467f0b04bb4b6c320eb4170f8506bf47559956354956d160f7617415f49bbd16",
+   "sha256": "9324db9360155aca5245fb137cbedca17f51b24ff7adfa8e757595f8a9b3ecc1",
+   "already_present": false,
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 124
+    }
+   ]
+  },
+  {
+   "record_id": "a8bd77b6abb678a1671244b871a4a22bdd421775593cf9c11bb41628ff5e6cac",
+   "sha256": "688b5925a756de4b07b2a9bb7d2ace7d4024ccc6970d3469beac9ef0fd26ed05",
+   "already_present": false,
+   "primary_cwe": "CWE-639",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 3
+    },
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 72
+    },
+    {
+     "id": "CWE-942",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 32
+    },
+    {
+     "id": "CWE-346",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 32
+    },
+    {
+     "id": "CWE-287",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 3
+    },
+    {
+     "id": "CWE-20",
+     "mapping": "Inferred",
+     "basis": "Heading",
+     "line": 89
+    },
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 93
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 95
+    },
+    {
+     "id": "CWE-1021",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 31
+    },
+    {
+     "id": "CWE-1275",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 55
+    },
+    {
+     "id": "CWE-601",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 101
+    },
+    {
+     "id": "CWE-552",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 34
+    },
+    {
+     "id": "CWE-307",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 46
+    },
+    {
+     "id": "CWE-384",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 56
+    },
+    {
+     "id": "CWE-1472",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 57
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 72
+    },
+    {
+     "id": "CWE-915",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 76
+    },
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 78
+    },
+    {
+     "id": "CWE-598",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 84
+    },
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 87
+    },
+    {
+     "id": "CWE-77",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 97
+    },
+    {
+     "id": "CWE-918",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 98
+    },
+    {
+     "id": "CWE-611",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 99
+    },
+    {
+     "id": "CWE-1336",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 100
+    },
+    {
+     "id": "CWE-502",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 102
+    },
+    {
+     "id": "CWE-362",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 116
+    }
+   ]
+  }
+ ]
+}
