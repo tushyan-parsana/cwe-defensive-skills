@@ -1,0 +1,916 @@
+{
+  "repository": "https://github.com/usestrix/strix",
+  "commit": "9ae36aca3a71f78928dac840468d507785d843b3",
+  "existing_commit": "a87abefa2d0b7984e6575ccb575b92f4d24125ac",
+  "scope": "skills/",
+  "taxonomy": "MITRE CWE 5.1",
+  "record_id": "SHA-256 of the UTF-8 repository-relative source path",
+  "summary": {
+    "scanned": 9,
+    "classified": 9,
+    "explicit": 0,
+    "inferred": 9,
+    "unmapped": 0,
+    "published": 0,
+    "reused": 9,
+    "identical": 9,
+    "primary_cwes": 5,
+    "all_cwes": 40,
+    "assignments": 82
+  },
+  "topics": {
+    "CWE-74": {
+      "folder": "CWE-74 Injection",
+      "label": "Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+      "total": 5
+    },
+    "CWE-77": {
+      "folder": "CWE-77 Command Injection",
+      "label": "Improper Neutralization of Special Elements used in a Command",
+      "total": 1
+    },
+    "CWE-79": {
+      "folder": "CWE-79 XSS",
+      "label": "Improper Neutralization of Input During Web Page Generation",
+      "total": 5
+    },
+    "CWE-89": {
+      "folder": "CWE-89 SQL Injection",
+      "label": "Improper Neutralization of Special Elements used in an SQL Command",
+      "total": 2
+    },
+    "CWE-116": {
+      "folder": "CWE-116 Improper Output Encoding",
+      "label": "Improper Encoding or Escaping of Output",
+      "total": 1
+    },
+    "CWE-200": {
+      "folder": "CWE-200 Sensitive Information Exposure",
+      "label": "Exposure of Sensitive Information to an Unauthorized Actor",
+      "total": 2
+    },
+    "CWE-201": {
+      "folder": "CWE-201 Sensitive Data in Sent Messages",
+      "label": "Insertion of Sensitive Information Into Sent Data",
+      "total": 1
+    },
+    "CWE-209": {
+      "folder": "CWE-209 Sensitive Data in Error Messages",
+      "label": "Generation of Error Message Containing Sensitive Information",
+      "total": 1
+    },
+    "CWE-269": {
+      "folder": "CWE-269 Improper Privilege Management",
+      "label": "Improper Privilege Management",
+      "total": 2
+    },
+    "CWE-284": {
+      "folder": "CWE-284 Improper Access Control",
+      "label": "Improper Access Control",
+      "total": 5
+    },
+    "CWE-285": {
+      "folder": "CWE-285 Improper Authorization",
+      "label": "Improper Authorization",
+      "total": 3
+    },
+    "CWE-287": {
+      "folder": "CWE-287 Improper Authentication",
+      "label": "Improper Authentication",
+      "total": 4
+    },
+    "CWE-319": {
+      "folder": "CWE-319 Cleartext Transmission",
+      "label": "Cleartext Transmission of Sensitive Information",
+      "total": 1
+    },
+    "CWE-347": {
+      "folder": "CWE-347 Improper Signature Verification",
+      "label": "Improper Verification of Cryptographic Signature",
+      "total": 1
+    },
+    "CWE-362": {
+      "folder": "CWE-362 Race Condition",
+      "label": "Concurrent Execution using Shared Resource with Improper Synchronization",
+      "total": 1
+    },
+    "CWE-400": {
+      "folder": "CWE-400 Resource Exhaustion",
+      "label": "Uncontrolled Resource Consumption",
+      "total": 1
+    },
+    "CWE-409": {
+      "folder": "CWE-409 Data Amplification",
+      "label": "Improper Handling of Highly Compressed Data (Data Amplification)",
+      "total": 1
+    },
+    "CWE-489": {
+      "folder": "CWE-489 Active Debug Code",
+      "label": "Active Debug Code",
+      "total": 1
+    },
+    "CWE-502": {
+      "folder": "CWE-502 Insecure Deserialization",
+      "label": "Deserialization of Untrusted Data",
+      "total": 2
+    },
+    "CWE-522": {
+      "folder": "CWE-522 Insufficient Credential Protection",
+      "label": "Insufficiently Protected Credentials",
+      "total": 3
+    },
+    "CWE-532": {
+      "folder": "CWE-532 Sensitive Data in Logs",
+      "label": "Insertion of Sensitive Information into Log File",
+      "total": 1
+    },
+    "CWE-540": {
+      "folder": "CWE-540 Sensitive Data in Source Code",
+      "label": "Inclusion of Sensitive Information in Source Code",
+      "total": 3
+    },
+    "CWE-636": {
+      "folder": "CWE-636 Failing Open",
+      "label": "Not Failing Securely",
+      "total": 2
+    },
+    "CWE-639": {
+      "folder": "CWE-639 IDOR",
+      "label": "Authorization Bypass Through User-Controlled Key",
+      "total": 7
+    },
+    "CWE-640": {
+      "folder": "CWE-640 Weak Password Recovery",
+      "label": "Weak Password Recovery Mechanism for Forgotten Password",
+      "total": 1
+    },
+    "CWE-653": {
+      "folder": "CWE-653 Improper Isolation",
+      "label": "Improper Isolation or Compartmentalization",
+      "total": 1
+    },
+    "CWE-755": {
+      "folder": "CWE-755 Improper Exception Handling",
+      "label": "Improper Handling of Exceptional Conditions",
+      "total": 1
+    },
+    "CWE-770": {
+      "folder": "CWE-770 Missing Resource Limits",
+      "label": "Allocation of Resources Without Limits or Throttling",
+      "total": 1
+    },
+    "CWE-778": {
+      "folder": "CWE-778 Insufficient Logging",
+      "label": "Insufficient Logging",
+      "total": 1
+    },
+    "CWE-798": {
+      "folder": "CWE-798 Hardcoded Credentials",
+      "label": "Use of Hard-coded Credentials",
+      "total": 3
+    },
+    "CWE-841": {
+      "folder": "CWE-841 Improper Workflow Enforcement",
+      "label": "Improper Enforcement of Behavioral Workflow",
+      "total": 1
+    },
+    "CWE-915": {
+      "folder": "CWE-915 Mass Assignment",
+      "label": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+      "total": 2
+    },
+    "CWE-918": {
+      "folder": "CWE-918 SSRF",
+      "label": "Server-Side Request Forgery",
+      "total": 7
+    },
+    "CWE-942": {
+      "folder": "CWE-942 Permissive Cross-Domain Policy",
+      "label": "Permissive Cross-domain Security Policy with Untrusted Domains",
+      "total": 1
+    },
+    "CWE-943": {
+      "folder": "CWE-943 Data Query Injection",
+      "label": "Improper Neutralization of Special Elements in Data Query Logic",
+      "total": 1
+    },
+    "CWE-1284": {
+      "folder": "CWE-1284 Improper Quantity Validation",
+      "label": "Improper Validation of Specified Quantity in Input",
+      "total": 1
+    },
+    "CWE-1336": {
+      "folder": "CWE-1336 Template Injection",
+      "label": "Improper Neutralization of Special Elements Used in a Template Engine",
+      "total": 1
+    },
+    "CWE-1392": {
+      "folder": "CWE-1392 Default Credentials",
+      "label": "Use of Default Credentials",
+      "total": 1
+    },
+    "CWE-1395": {
+      "folder": "CWE-1395 Vulnerable Third-Party Component",
+      "label": "Dependency on Vulnerable Third-Party Component",
+      "total": 2
+    },
+    "CWE-1462": {
+      "folder": "CWE-1462 Improper Session Management",
+      "label": "Improper Session Management",
+      "total": 1
+    }
+  },
+  "files": [
+    {
+      "record_id": "03235aa3bc4215975e0dc2070ea2b3fb49d7fb1982c961a76ecbaf618fe24761",
+      "label": "API authorization",
+      "git_blob": "d21a25da6167f79c3caff745abc142b2118c2691",
+      "sha256": "bd04c90d87be2353ebefee33363af0818746345e25c80ed36f63fcdd2b25509c",
+      "existing_folder": "CWE-284 Improper Access Control",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-639",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "role": "Primary",
+          "line": 23,
+          "basis": "Object-level authorization",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-285",
+          "role": "Related",
+          "line": 24,
+          "basis": "Function-level authorization",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-915",
+          "role": "Related",
+          "line": 3,
+          "basis": "Mass assignment",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-200",
+          "role": "Related",
+          "line": 3,
+          "basis": "Excessive data exposure",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-400",
+          "role": "Related",
+          "line": 3,
+          "basis": "Unrestricted resource consumption",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-770",
+          "role": "Related",
+          "line": 40,
+          "basis": "Resource limits",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 3,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-74",
+          "role": "Related",
+          "line": 3,
+          "basis": "Injection",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "5dc83b4f059b56d4b6201f6f5f698375aa19966301f60487368f24e069591b52",
+      "label": "Application isolation",
+      "git_blob": "0c27bd5df4a346abfc1e81efc62f49b066637f52",
+      "sha256": "b3041c800a9a1d34e04164c5f700b6d12bbc237f098d760c09ec076c92d2a654",
+      "existing_folder": "CWE-699 Software Development",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-653",
+      "topics": [
+        {
+          "id": "CWE-653",
+          "role": "Primary",
+          "line": 56,
+          "basis": "Separation between tenants",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-269",
+          "role": "Related",
+          "line": 56,
+          "basis": "Privilege escalation",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "fd9d8fc88f28b868ceddca93d296d9e6a770dff83369dfc66b26b39b6cdf0d01",
+      "label": "CI safeguards",
+      "git_blob": "6c722be85fcecdbff496baa887d459708afa1a85",
+      "sha256": "57801a50398cde76a50452ea6943afd2bf0dddb9ed470dc5aedadcf698b4700d",
+      "existing_folder": "CWE-699 Software Development",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-522",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "role": "Primary",
+          "line": 120,
+          "basis": "Protecting a pipeline token in a secret store",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-636",
+          "role": "Related",
+          "line": 72,
+          "basis": "Avoiding a fail-open pipeline",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "89ca5777d07679db9ceaa35677db51f974adb379be839fa96d4d22343125b424",
+      "label": "Source code review",
+      "git_blob": "b1829e9cba9db38d6d76e9fa274da3caa188ac75",
+      "sha256": "e7c25f1a0aea437d011d96dd306736b644597b07aa5a6dbc5588eefaab248e0a",
+      "existing_folder": "CWE-699 Software Development",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-284",
+      "topics": [
+        {
+          "id": "CWE-284",
+          "role": "Primary",
+          "line": 3,
+          "basis": "Broken access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "role": "Related",
+          "line": 3,
+          "basis": "Object reference checks",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-74",
+          "role": "Related",
+          "line": 3,
+          "basis": "Injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "role": "Related",
+          "line": 3,
+          "basis": "Cross-site scripting",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 3,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-502",
+          "role": "Related",
+          "line": 3,
+          "basis": "Unsafe deserialization",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-540",
+          "role": "Related",
+          "line": 3,
+          "basis": "Secrets in source code",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-798",
+          "role": "Related",
+          "line": 58,
+          "basis": "Committed credentials",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1395",
+          "role": "Related",
+          "line": 58,
+          "basis": "Dependencies with known vulnerabilities",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "0a6c4e59d944e23696addaf0add97b3f146a9e7ec4d84f41c3cde7f252b9001f",
+      "label": "Remediation",
+      "git_blob": "6912cb542b3e5c46e99fa196cd29039de9a8e574",
+      "sha256": "bb1b351fd60c91e4875207f3fe4f35774ff5194261a00aea9f4752e459f24a9f",
+      "existing_folder": "CWE-699 Software Development",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-116",
+      "topics": [
+        {
+          "id": "CWE-116",
+          "role": "Primary",
+          "line": 34,
+          "basis": "Context-aware output encoding",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "role": "Related",
+          "line": 34,
+          "basis": "Cross-site scripting prevention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-89",
+          "role": "Related",
+          "line": 61,
+          "basis": "SQL injection remediation",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-284",
+          "role": "Related",
+          "line": 34,
+          "basis": "Access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-285",
+          "role": "Related",
+          "line": 34,
+          "basis": "Authorization checks",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "role": "Related",
+          "line": 34,
+          "basis": "Object reference checks",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 34,
+          "basis": "Server-side request forgery prevention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-522",
+          "role": "Related",
+          "line": 34,
+          "basis": "Exposed secrets",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-540",
+          "role": "Related",
+          "line": 34,
+          "basis": "Secrets in code and history",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-74",
+          "role": "Related",
+          "line": 34,
+          "basis": "Injection prevention",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "27c0296b297499031679ae299afb4d9d4083ab4bb876a3a306d7227c67b2766a",
+      "label": "Managed service safeguards",
+      "git_blob": "143ce501f63aa652ebdf9f44262a9ce024c25909",
+      "sha256": "3e9240f28c082e70076f909e4c68614aa5d2e99424b8dbfa28e4aaa5eb8affd9",
+      "existing_folder": "CWE-1000 Complete Weakness Hierarchy",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-522",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "role": "Primary",
+          "line": 56,
+          "basis": "Protection of service tokens",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-798",
+          "role": "Related",
+          "line": 56,
+          "basis": "Hardcoded tokens",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-532",
+          "role": "Related",
+          "line": 56,
+          "basis": "Secrets in logs",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-540",
+          "role": "Related",
+          "line": 56,
+          "basis": "Secrets committed to source",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-409",
+          "role": "Related",
+          "line": 240,
+          "basis": "Compressed archive expansion limits",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "role": "Related",
+          "line": 190,
+          "basis": "Object reference controls",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-287",
+          "role": "Related",
+          "line": 190,
+          "basis": "Authentication bypass",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 190,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "40293311e222b388fb69bfb52a9014990eff0e22627891e47fff8e8f4fef1b3c",
+      "label": "OWASP coverage",
+      "git_blob": "328e217f7e0ab0fe43f448de49c1b2fb2897a6a7",
+      "sha256": "02b1cbe60d40c44493309418c7824f1f681d9f32bf0299ca246892c46cb130af",
+      "existing_folder": "CWE-1344 OWASP Top Ten 2021",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-284",
+      "topics": [
+        {
+          "id": "CWE-284",
+          "role": "Primary",
+          "line": 24,
+          "basis": "Broken access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-269",
+          "role": "Related",
+          "line": 24,
+          "basis": "Privilege escalation",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "role": "Related",
+          "line": 24,
+          "basis": "Object-level authorization",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 24,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-489",
+          "role": "Related",
+          "line": 25,
+          "basis": "Exposed debug endpoints",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-209",
+          "role": "Related",
+          "line": 25,
+          "basis": "Verbose errors",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-942",
+          "role": "Related",
+          "line": 25,
+          "basis": "Permissive cross-origin policy",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1392",
+          "role": "Related",
+          "line": 25,
+          "basis": "Default credentials",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1395",
+          "role": "Related",
+          "line": 26,
+          "basis": "Vulnerable dependencies",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-319",
+          "role": "Related",
+          "line": 27,
+          "basis": "Unencrypted data in transit",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-201",
+          "role": "Related",
+          "line": 27,
+          "basis": "Secrets in responses",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-89",
+          "role": "Related",
+          "line": 28,
+          "basis": "SQL injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-943",
+          "role": "Related",
+          "line": 28,
+          "basis": "NoSQL query injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-77",
+          "role": "Related",
+          "line": 28,
+          "basis": "Command injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1336",
+          "role": "Related",
+          "line": 28,
+          "basis": "Template injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "role": "Related",
+          "line": 28,
+          "basis": "Cross-site scripting",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-841",
+          "role": "Related",
+          "line": 29,
+          "basis": "Workflow steps skipped",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1284",
+          "role": "Related",
+          "line": 29,
+          "basis": "Quantity validation",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-362",
+          "role": "Related",
+          "line": 29,
+          "basis": "Race conditions",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-287",
+          "role": "Related",
+          "line": 30,
+          "basis": "Authentication bypass",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1462",
+          "role": "Related",
+          "line": 30,
+          "basis": "Session handling",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-640",
+          "role": "Related",
+          "line": 30,
+          "basis": "Password reset controls",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-502",
+          "role": "Related",
+          "line": 31,
+          "basis": "Insecure deserialization",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-347",
+          "role": "Related",
+          "line": 31,
+          "basis": "Unsigned updates",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-778",
+          "role": "Related",
+          "line": 32,
+          "basis": "Logging coverage limitations",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-755",
+          "role": "Related",
+          "line": 33,
+          "basis": "Exceptional conditions",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-636",
+          "role": "Related",
+          "line": 33,
+          "basis": "Fail-open behavior",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-200",
+          "role": "Related",
+          "line": 35,
+          "basis": "Excessive data exposure",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-915",
+          "role": "Related",
+          "line": 35,
+          "basis": "Mass assignment",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-285",
+          "role": "Related",
+          "line": 35,
+          "basis": "Function-level authorization",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "1f3ef6a13f40f9c826ea6f21b20f299a6c97168909d48255f6c8aa8b42c16bf3",
+      "label": "Access control and credential handling",
+      "git_blob": "818588cfb2744b917aacb58b4b8d7066dfeed80d",
+      "sha256": "d70bc1c9fc5c4557ae072467731eed0ff755a25d3e3aff958dc7d4a1ab615915",
+      "existing_folder": "CWE-1000 Complete Weakness Hierarchy",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-639",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "role": "Primary",
+          "line": 3,
+          "basis": "Object-level access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-284",
+          "role": "Related",
+          "line": 3,
+          "basis": "Access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-74",
+          "role": "Related",
+          "line": 3,
+          "basis": "Injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "role": "Related",
+          "line": 3,
+          "basis": "Cross-site scripting",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 3,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-798",
+          "role": "Related",
+          "line": 53,
+          "basis": "Hardcoded keys",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-287",
+          "role": "Related",
+          "line": 71,
+          "basis": "Authentication bypass",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "1c64b1e2d0dc2406da2bb444f10ad14ae29148b2f8b2bc1b2589840e81338266",
+      "label": "Web application controls",
+      "git_blob": "99331fa8bb83315a3bce4449592bb77504421d30",
+      "sha256": "2e8df0b9233971c496d0c0c7660808fc717c08d4165455a0423229045389608a",
+      "existing_folder": "CWE-1344 OWASP Top Ten 2021",
+      "status": "existing",
+      "match": "identical",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-284",
+      "topics": [
+        {
+          "id": "CWE-284",
+          "role": "Primary",
+          "line": 3,
+          "basis": "Broken access control",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "role": "Related",
+          "line": 3,
+          "basis": "Object references",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-287",
+          "role": "Related",
+          "line": 3,
+          "basis": "Authentication bypass",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-74",
+          "role": "Related",
+          "line": 3,
+          "basis": "Injection",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "role": "Related",
+          "line": 3,
+          "basis": "Cross-site scripting",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "role": "Related",
+          "line": 3,
+          "basis": "Server-side request forgery",
+          "mapping": "Inferred"
+        }
+      ]
+    }
+  ]
+}

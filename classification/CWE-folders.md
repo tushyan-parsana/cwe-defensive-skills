@@ -115,6 +115,7 @@ Browse the collection in numerical order. Each folder has a short label. The sec
 | [CWE-401 Memory Leak](../CWE-401%20Memory%20Leak/) | [Missing Release of Memory after Effective Lifetime](https://cwe.mitre.org/data/definitions/401.html) | Weakness |
 | [CWE-404 Improper Resource Release](../CWE-404%20Improper%20Resource%20Release/) | [Improper Resource Shutdown or Release](https://cwe.mitre.org/data/definitions/404.html) | Weakness |
 | [CWE-405 Resource Amplification](../CWE-405%20Resource%20Amplification/) | [Asymmetric Resource Consumption (Amplification)](https://cwe.mitre.org/data/definitions/405.html) | Weakness |
+| [CWE-409 Data Amplification](../CWE-409%20Data%20Amplification/) | [Improper Handling of Highly Compressed Data (Data Amplification)](https://cwe.mitre.org/data/definitions/409.html) | Weakness |
 | [CWE-415 Double Free](../CWE-415%20Double%20Free/) | [Double Free](https://cwe.mitre.org/data/definitions/415.html) | Weakness |
 | [CWE-416 Use After Free](../CWE-416%20Use%20After%20Free/) | [Use After Free](https://cwe.mitre.org/data/definitions/416.html) | Weakness |
 | [CWE-425 Forced Browsing](../CWE-425%20Forced%20Browsing/) | [Direct Request](https://cwe.mitre.org/data/definitions/425.html) | Weakness |
