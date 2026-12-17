@@ -229,6 +229,7 @@ Browse the collection in numerical order. Each folder has a short label. The sec
 | [CWE-1111 Incomplete IO Documentation](../CWE-1111%20Incomplete%20IO%20Documentation/) | [Incomplete I/O Documentation](https://cwe.mitre.org/data/definitions/1111.html) | Weakness |
 | [CWE-1188 Insecure Defaults](../CWE-1188%20Insecure%20Defaults/) | [Initialization of a Resource with an Insecure Default](https://cwe.mitre.org/data/definitions/1188.html) | Weakness |
 | [CWE-1236 CSV Formula Injection](../CWE-1236%20CSV%20Formula%20Injection/) | [Improper Neutralization of Formula Elements in a CSV File](https://cwe.mitre.org/data/definitions/1236.html) | Weakness |
+| [CWE-1265 Unintended Reentrancy](../CWE-1265%20Unintended%20Reentrancy/) | [Unintended Reentrant Invocation of Non-reentrant Code Via Nested Calls](https://cwe.mitre.org/data/definitions/1265.html) | Weakness |
 | [CWE-1275 Improper SameSite Cookie Attribute](../CWE-1275%20Improper%20SameSite%20Cookie%20Attribute/) | [Sensitive Cookie with Improper SameSite Attribute](https://cwe.mitre.org/data/definitions/1275.html) | Weakness |
 | [CWE-1284 Improper Quantity Validation](../CWE-1284%20Improper%20Quantity%20Validation/) | [Improper Validation of Specified Quantity in Input](https://cwe.mitre.org/data/definitions/1284.html) | Weakness |
 | [CWE-1286 Improper Syntax Validation](../CWE-1286%20Improper%20Syntax%20Validation/) | [Improper Validation of Syntactic Correctness of Input](https://cwe.mitre.org/data/definitions/1286.html) | Weakness |
@@ -237,6 +238,7 @@ Browse the collection in numerical order. Each folder has a short label. The sec
 | [CWE-1329 Non-Updateable Component](../CWE-1329%20Non-Updateable%20Component/) | [Reliance on Component That is Not Updateable](https://cwe.mitre.org/data/definitions/1329.html) | Weakness |
 | [CWE-1333 ReDoS](../CWE-1333%20ReDoS/) | [Inefficient Regular Expression Complexity](https://cwe.mitre.org/data/definitions/1333.html) | Weakness |
 | [CWE-1336 Template Injection](../CWE-1336%20Template%20Injection/) | [Improper Neutralization of Special Elements Used in a Template Engine](https://cwe.mitre.org/data/definitions/1336.html) | Weakness |
+| [CWE-1339 Insufficient Numeric Precision](../CWE-1339%20Insufficient%20Numeric%20Precision/) | [Insufficient Precision or Accuracy of a Real Number](https://cwe.mitre.org/data/definitions/1339.html) | Weakness |
 | [CWE-1344 OWASP Top Ten 2021](../CWE-1344%20OWASP%20Top%20Ten%202021/) | [Weaknesses in OWASP Top Ten (2021)](https://cwe.mitre.org/data/definitions/1344.html) | View |
 | [CWE-1357 Insufficiently Trusted Component](../CWE-1357%20Insufficiently%20Trusted%20Component/) | [Reliance on Insufficiently Trustworthy Component](https://cwe.mitre.org/data/definitions/1357.html) | Weakness |
 | [CWE-1385 Missing WebSocket Origin Validation](../CWE-1385%20Missing%20WebSocket%20Origin%20Validation/) | [Missing Origin Validation in WebSockets](https://cwe.mitre.org/data/definitions/1385.html) | Weakness |
