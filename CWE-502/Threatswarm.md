@@ -1,0 +1,9 @@
+# CWE-502 — Deserialization of Untrusted Data
+
+[All Threatswarm assignments](../classification/Threatswarm/README.md) · [Classification index](../classification/Threatswarm/index.json) · [MITRE definition](https://cwe.mitre.org/data/definitions/502.html)
+
+All matches are inferred. Each row represents one distinct source document.
+
+| Document or record ID | Match | Source line |
+| --- | --- | ---: |
+| [report-templates](../CWE-89/mukul975--Threatswarm/report-templates/SKILL.md#L252) | Related | 252 |

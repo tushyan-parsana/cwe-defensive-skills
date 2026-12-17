@@ -1,0 +1,521 @@
+{
+  "source": "mukul975/Threatswarm",
+  "revision": "4789a8223ef5325f46a198059f56b97ff72ee26e",
+  "counts": {
+    "source_paths": 10,
+    "distinct_skills": 5,
+    "published_skills": 2,
+    "classification_only": 3,
+    "cwe_ids": 51,
+    "assignments": 74,
+    "explicit_ids": 0
+  },
+  "files": [
+    {
+      "id": "386df7fab07a46a4b01370056972842c6082a7938591e1b11c15e1f94d9c432f",
+      "status": "classification only",
+      "primary_cwe": "CWE-732",
+      "mapping": "Inferred",
+      "topics": [
+        {
+          "id": "CWE-732",
+          "weakness": "Incorrect Permission Assignment for Critical Resource",
+          "role": "Primary",
+          "line": 3
+        },
+        {
+          "id": "CWE-269",
+          "weakness": "Improper Privilege Management",
+          "role": "Related",
+          "line": 348
+        },
+        {
+          "id": "CWE-294",
+          "weakness": "Authentication Bypass by Capture-replay",
+          "role": "Related",
+          "line": 171
+        },
+        {
+          "id": "CWE-307",
+          "weakness": "Improper Restriction of Excessive Authentication Attempts",
+          "role": "Related",
+          "line": 375
+        }
+      ],
+      "source_path_sha256": [
+        "eebcefcef5a2fa20474ae336e1fab674dcabf3cdd5d8fdd45f9e64756d7baca7",
+        "016e9277d3e34aa9071b2b791a903a9d567e7e22c33534ddefbeca1c3e7df42e"
+      ]
+    },
+    {
+      "id": "3ffdc07bfeae1d5f75d1a06ee63bf2bbdb0c565d34e733db277d1380a0da8c9c",
+      "status": "classification only",
+      "primary_cwe": "CWE-22",
+      "mapping": "Inferred",
+      "topics": [
+        {
+          "id": "CWE-22",
+          "weakness": "Improper Limitation of a Pathname to a Restricted Directory",
+          "role": "Primary",
+          "line": 54
+        },
+        {
+          "id": "CWE-79",
+          "weakness": "Improper Neutralization of Input During Web Page Generation",
+          "role": "Related",
+          "line": 134
+        },
+        {
+          "id": "CWE-89",
+          "weakness": "Improper Neutralization of Special Elements used in an SQL Command",
+          "role": "Related",
+          "line": 135
+        },
+        {
+          "id": "CWE-98",
+          "weakness": "Improper Control of Filename for Include/Require Statement in PHP Program",
+          "role": "Related",
+          "line": 79
+        },
+        {
+          "id": "CWE-121",
+          "weakness": "Stack-based Buffer Overflow",
+          "role": "Related",
+          "line": 60
+        },
+        {
+          "id": "CWE-269",
+          "weakness": "Improper Privilege Management",
+          "role": "Related",
+          "line": 38
+        },
+        {
+          "id": "CWE-287",
+          "weakness": "Improper Authentication",
+          "role": "Related",
+          "line": 59
+        },
+        {
+          "id": "CWE-352",
+          "weakness": "Cross-Site Request Forgery",
+          "role": "Related",
+          "line": 139
+        },
+        {
+          "id": "CWE-434",
+          "weakness": "Unrestricted Upload of File with Dangerous Type",
+          "role": "Related",
+          "line": 74
+        },
+        {
+          "id": "CWE-787",
+          "weakness": "Out-of-bounds Write",
+          "role": "Related",
+          "line": 77
+        },
+        {
+          "id": "CWE-918",
+          "weakness": "Server-Side Request Forgery",
+          "role": "Related",
+          "line": 136
+        }
+      ],
+      "source_path_sha256": [
+        "2005cacd57bad98dfed86ad6958e6062a7710d70f5808406a47ec58e99362224",
+        "96d18afc42ac4fc754b45fc9f4ce7ae95c6d2b8993c0f3d4796d8f0528411ab9"
+      ]
+    },
+    {
+      "id": "290e791dccd30b8d0d322d459e72326532ad62b17ff257bbb4530d4df25ee8c0",
+      "status": "published",
+      "primary_cwe": "CWE-269",
+      "mapping": "Inferred",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "weakness": "Improper Privilege Management",
+          "role": "Primary",
+          "line": 14
+        },
+        {
+          "id": "CWE-89",
+          "weakness": "Improper Neutralization of Special Elements used in an SQL Command",
+          "role": "Related",
+          "line": 97
+        },
+        {
+          "id": "CWE-294",
+          "weakness": "Authentication Bypass by Capture-replay",
+          "role": "Related",
+          "line": 64
+        },
+        {
+          "id": "CWE-307",
+          "weakness": "Improper Restriction of Excessive Authentication Attempts",
+          "role": "Related",
+          "line": 52
+        }
+      ],
+      "source_paths": [
+        ".claude/skills/mitre-attack/SKILL.md",
+        "threatswarm-plugin/skills/mitre-attack/SKILL.md"
+      ],
+      "local_path": "CWE-269/mukul975--Threatswarm/mitre-attack/SKILL.md"
+    },
+    {
+      "id": "904773eda05051221278d154f4f41f3fb79dff609638d3e8d2b02a2ec9e37220",
+      "status": "published",
+      "primary_cwe": "CWE-89",
+      "mapping": "Inferred",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "weakness": "Improper Neutralization of Special Elements used in an SQL Command",
+          "role": "Primary",
+          "line": 206
+        },
+        {
+          "id": "CWE-20",
+          "weakness": "Improper Input Validation",
+          "role": "Related",
+          "line": 215
+        },
+        {
+          "id": "CWE-22",
+          "weakness": "Improper Limitation of a Pathname to a Restricted Directory",
+          "role": "Related",
+          "line": 247
+        },
+        {
+          "id": "CWE-73",
+          "weakness": "External Control of File Name or Path",
+          "role": "Related",
+          "line": 250
+        },
+        {
+          "id": "CWE-77",
+          "weakness": "Improper Neutralization of Special Elements used in a Command",
+          "role": "Related",
+          "line": 242
+        },
+        {
+          "id": "CWE-78",
+          "weakness": "Improper Neutralization of Special Elements used in an OS Command",
+          "role": "Related",
+          "line": 243
+        },
+        {
+          "id": "CWE-79",
+          "weakness": "Improper Neutralization of Input During Web Page Generation",
+          "role": "Related",
+          "line": 212
+        },
+        {
+          "id": "CWE-116",
+          "weakness": "Improper Encoding or Escaping of Output",
+          "role": "Related",
+          "line": 213
+        },
+        {
+          "id": "CWE-200",
+          "weakness": "Exposure of Sensitive Information to an Unauthorized Actor",
+          "role": "Related",
+          "line": 258
+        },
+        {
+          "id": "CWE-209",
+          "weakness": "Generation of Error Message Containing Sensitive Information",
+          "role": "Related",
+          "line": 260
+        },
+        {
+          "id": "CWE-284",
+          "weakness": "Improper Access Control",
+          "role": "Related",
+          "line": 221
+        },
+        {
+          "id": "CWE-285",
+          "weakness": "Improper Authorization",
+          "role": "Related",
+          "line": 219
+        },
+        {
+          "id": "CWE-287",
+          "weakness": "Improper Authentication",
+          "role": "Related",
+          "line": 230
+        },
+        {
+          "id": "CWE-307",
+          "weakness": "Improper Restriction of Excessive Authentication Attempts",
+          "role": "Related",
+          "line": 277
+        },
+        {
+          "id": "CWE-308",
+          "weakness": "Use of Single-factor Authentication",
+          "role": "Related",
+          "line": 231
+        },
+        {
+          "id": "CWE-311",
+          "weakness": "Missing Encryption of Sensitive Data",
+          "role": "Related",
+          "line": 259
+        },
+        {
+          "id": "CWE-312",
+          "weakness": "Cleartext Storage of Sensitive Information",
+          "role": "Related",
+          "line": 259
+        },
+        {
+          "id": "CWE-319",
+          "weakness": "Cleartext Transmission of Sensitive Information",
+          "role": "Related",
+          "line": 259
+        },
+        {
+          "id": "CWE-326",
+          "weakness": "Inadequate Encryption Strength",
+          "role": "Related",
+          "line": 292
+        },
+        {
+          "id": "CWE-327",
+          "weakness": "Use of a Broken or Risky Cryptographic Algorithm",
+          "role": "Related",
+          "line": 318
+        },
+        {
+          "id": "CWE-330",
+          "weakness": "Use of Insufficiently Random Values",
+          "role": "Related",
+          "line": 232
+        },
+        {
+          "id": "CWE-345",
+          "weakness": "Insufficient Verification of Data Authenticity",
+          "role": "Related",
+          "line": 255
+        },
+        {
+          "id": "CWE-346",
+          "weakness": "Origin Validation Error",
+          "role": "Related",
+          "line": 297
+        },
+        {
+          "id": "CWE-347",
+          "weakness": "Improper Verification of Cryptographic Signature",
+          "role": "Related",
+          "line": 290
+        },
+        {
+          "id": "CWE-352",
+          "weakness": "Cross-Site Request Forgery",
+          "role": "Related",
+          "line": 295
+        },
+        {
+          "id": "CWE-434",
+          "weakness": "Unrestricted Upload of File with Dangerous Type",
+          "role": "Related",
+          "line": 236
+        },
+        {
+          "id": "CWE-502",
+          "weakness": "Deserialization of Untrusted Data",
+          "role": "Related",
+          "line": 252
+        },
+        {
+          "id": "CWE-522",
+          "weakness": "Insufficiently Protected Credentials",
+          "role": "Related",
+          "line": 287
+        },
+        {
+          "id": "CWE-532",
+          "weakness": "Insertion of Sensitive Information into Log File",
+          "role": "Related",
+          "line": 260
+        },
+        {
+          "id": "CWE-548",
+          "weakness": "Exposure of Information Through Directory Listing",
+          "role": "Related",
+          "line": 307
+        },
+        {
+          "id": "CWE-601",
+          "weakness": "URL Redirection to Untrusted Site",
+          "role": "Related",
+          "line": 301
+        },
+        {
+          "id": "CWE-611",
+          "weakness": "Improper Restriction of XML External Entity Reference",
+          "role": "Related",
+          "line": 270
+        },
+        {
+          "id": "CWE-614",
+          "weakness": "Sensitive Cookie in HTTPS Session Without 'Secure' Attribute",
+          "role": "Related",
+          "line": 232
+        },
+        {
+          "id": "CWE-639",
+          "weakness": "Authorization Bypass Through User-Controlled Key",
+          "role": "Related",
+          "line": 218
+        },
+        {
+          "id": "CWE-770",
+          "weakness": "Allocation of Resources Without Limits or Throttling",
+          "role": "Related",
+          "line": 276
+        },
+        {
+          "id": "CWE-798",
+          "weakness": "Use of Hard-coded Credentials",
+          "role": "Related",
+          "line": 282
+        },
+        {
+          "id": "CWE-918",
+          "weakness": "Server-Side Request Forgery",
+          "role": "Related",
+          "line": 224
+        },
+        {
+          "id": "CWE-1004",
+          "weakness": "Sensitive Cookie Without 'HttpOnly' Flag",
+          "role": "Related",
+          "line": 232
+        },
+        {
+          "id": "CWE-1275",
+          "weakness": "Sensitive Cookie with Improper SameSite Attribute",
+          "role": "Related",
+          "line": 297
+        },
+        {
+          "id": "CWE-1392",
+          "weakness": "Use of Default Credentials",
+          "role": "Related",
+          "line": 265
+        },
+        {
+          "id": "CWE-1463",
+          "weakness": "Insufficient Session Timeout Value",
+          "role": "Related",
+          "line": 233
+        },
+        {
+          "id": "CWE-1465",
+          "weakness": "Improper Session Invalidation after User Logout",
+          "role": "Related",
+          "line": 233
+        },
+        {
+          "id": "CWE-1469",
+          "weakness": "Improper Check for Credential Expiration",
+          "role": "Related",
+          "line": 292
+        }
+      ],
+      "source_paths": [
+        ".claude/skills/report-templates/SKILL.md",
+        "threatswarm-plugin/skills/report-templates/SKILL.md"
+      ],
+      "local_path": "CWE-89/mukul975--Threatswarm/report-templates/SKILL.md"
+    },
+    {
+      "id": "18e45d72b065d7cc009aca3bc8afa1106d81fc1914ed0bd19d2b92b33ae11e12",
+      "status": "classification only",
+      "primary_cwe": "CWE-1392",
+      "mapping": "Inferred",
+      "topics": [
+        {
+          "id": "CWE-1392",
+          "weakness": "Use of Default Credentials",
+          "role": "Primary",
+          "line": 65
+        },
+        {
+          "id": "CWE-22",
+          "weakness": "Improper Limitation of a Pathname to a Restricted Directory",
+          "role": "Related",
+          "line": 105
+        },
+        {
+          "id": "CWE-79",
+          "weakness": "Improper Neutralization of Input During Web Page Generation",
+          "role": "Related",
+          "line": 111
+        },
+        {
+          "id": "CWE-89",
+          "weakness": "Improper Neutralization of Special Elements used in an SQL Command",
+          "role": "Related",
+          "line": 117
+        },
+        {
+          "id": "CWE-98",
+          "weakness": "Improper Control of Filename for Include/Require Statement in PHP Program",
+          "role": "Related",
+          "line": 105
+        },
+        {
+          "id": "CWE-287",
+          "weakness": "Improper Authentication",
+          "role": "Related",
+          "line": 120
+        },
+        {
+          "id": "CWE-601",
+          "weakness": "URL Redirection to Untrusted Site",
+          "role": "Related",
+          "line": 132
+        },
+        {
+          "id": "CWE-611",
+          "weakness": "Improper Restriction of XML External Entity Reference",
+          "role": "Related",
+          "line": 129
+        },
+        {
+          "id": "CWE-639",
+          "weakness": "Authorization Bypass Through User-Controlled Key",
+          "role": "Related",
+          "line": 136
+        },
+        {
+          "id": "CWE-918",
+          "weakness": "Server-Side Request Forgery",
+          "role": "Related",
+          "line": 126
+        },
+        {
+          "id": "CWE-1336",
+          "weakness": "Improper Neutralization of Special Elements Used in a Template Engine",
+          "role": "Related",
+          "line": 123
+        },
+        {
+          "id": "CWE-1393",
+          "weakness": "Use of Default Password",
+          "role": "Related",
+          "line": 66
+        }
+      ],
+      "source_path_sha256": [
+        "c5201fcd9284b24e7690b38199cebbcf1d033f11ef9f4058e6aa1cf764699603",
+        "a06464b408c6f2f31ce04741ede4a052bc9b311b898b3343dbc1e7ceaae28b5a"
+      ]
+    }
+  ]
+}
