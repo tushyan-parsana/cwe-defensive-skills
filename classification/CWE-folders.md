@@ -62,6 +62,7 @@ Browse the collection in numerical order. Each folder has a short label. The sec
 | [CWE-256 Plaintext Password Storage](../CWE-256%20Plaintext%20Password%20Storage/) | [Plaintext Storage of a Password](https://cwe.mitre.org/data/definitions/256.html) | Weakness |
 | [CWE-259 Hardcoded Password](../CWE-259%20Hardcoded%20Password/) | [Use of Hard-coded Password](https://cwe.mitre.org/data/definitions/259.html) | Weakness |
 | [CWE-269 Improper Privilege Management](../CWE-269%20Improper%20Privilege%20Management/) | [Improper Privilege Management](https://cwe.mitre.org/data/definitions/269.html) | Weakness |
+| [CWE-272 Least Privilege Violation](../CWE-272%20Least%20Privilege%20Violation/) | [Least Privilege Violation](https://cwe.mitre.org/data/definitions/272.html) | Weakness |
 | [CWE-274 Mishandled Insufficient Privileges](../CWE-274%20Mishandled%20Insufficient%20Privileges/) | [Improper Handling of Insufficient Privileges](https://cwe.mitre.org/data/definitions/274.html) | Weakness |
 | [CWE-276 Incorrect Default Permissions](../CWE-276%20Incorrect%20Default%20Permissions/) | [Incorrect Default Permissions](https://cwe.mitre.org/data/definitions/276.html) | Weakness |
 | [CWE-280 Insufficient Permissions Handling](../CWE-280%20Insufficient%20Permissions%20Handling/) | [Improper Handling of Insufficient Permissions or Privileges](https://cwe.mitre.org/data/definitions/280.html) | Weakness |
@@ -99,6 +100,7 @@ Browse the collection in numerical order. Each folder has a short label. The sec
 | [CWE-350 Trust in Reverse DNS](../CWE-350%20Trust%20in%20Reverse%20DNS/) | [Reliance on Reverse DNS Resolution for a Security-Critical Action](https://cwe.mitre.org/data/definitions/350.html) | Weakness |
 | [CWE-352 CSRF](../CWE-352%20CSRF/) | [Cross-Site Request Forgery](https://cwe.mitre.org/data/definitions/352.html) | Weakness |
 | [CWE-353 Missing Integrity Check](../CWE-353%20Missing%20Integrity%20Check/) | [Missing Support for Integrity Check](https://cwe.mitre.org/data/definitions/353.html) | Weakness |
+| [CWE-354 Improper Validation of Integrity Check Value](../CWE-354%20Improper%20Validation%20of%20Integrity%20Check%20Value/) | [Improper Validation of Integrity Check Value](https://cwe.mitre.org/data/definitions/354.html) | Weakness |
 | [CWE-356 Missing User Interaction](../CWE-356%20Missing%20User%20Interaction/) | [Missing User Interaction for Potentially Unsafe Action](https://cwe.mitre.org/data/definitions/356.html) | Weakness |
 | [CWE-359 Private Information Exposure](../CWE-359%20Private%20Information%20Exposure/) | [Exposure of Private Personal Information to an Unauthorized Actor](https://cwe.mitre.org/data/definitions/359.html) | Weakness |
 | [CWE-362 Race Condition](../CWE-362%20Race%20Condition/) | [Concurrent Execution using Shared Resource with Improper Synchronization](https://cwe.mitre.org/data/definitions/362.html) | Weakness |

@@ -1,6 +1,6 @@
 # Defensive skills by CWE
 
-[Browse all 250 CWE folders by number and name](classification/CWE-folders.md)
+[Browse all 252 CWE folders by number and name](classification/CWE-folders.md)
 
 Each folder groups code review and remediation skills by the weakness they address. The source links identify the exact upstream versions. The classifications describe the subject of each skill. Upstream fixes have not been tested, and some examples labeled secure still contain the vulnerable pattern.
 

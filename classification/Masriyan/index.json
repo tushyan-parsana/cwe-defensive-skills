@@ -1,0 +1,1546 @@
+{
+  "repository": "Masriyan/Claude-Code-CyberSecurity-Skill",
+  "commit": "47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1",
+  "existing_commit": "16b98298760031fb43d2b0686390895be8dc1194",
+  "scope": "All tracked SKILL.md and SKILLS.md files under skills/, matched case-insensitively",
+  "taxonomy": "MITRE CWE 5.1",
+  "record_id": "SHA-256 of the UTF-8 repository-relative path",
+  "summary": {
+    "scanned": 39,
+    "classified": 28,
+    "explicit": 0,
+    "inferred": 28,
+    "unmapped": 11,
+    "published": 22,
+    "versioned": 4,
+    "reused": 0,
+    "classification_only": 6,
+    "primary_cwes": 19,
+    "all_cwes": 64,
+    "assignments": 114
+  },
+  "topics": {
+    "CWE-22": {
+      "folder": "CWE-22 Path Traversal",
+      "label": "Improper Limitation of a Pathname to a Restricted Directory",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-77": {
+      "folder": "CWE-77 Command Injection",
+      "label": "Improper Neutralization of Special Elements used in a Command",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-78": {
+      "folder": "CWE-78 OS Command Injection",
+      "label": "Improper Neutralization of Special Elements used in an OS Command",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-79": {
+      "folder": "CWE-79 XSS",
+      "label": "Improper Neutralization of Input During Web Page Generation",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-89": {
+      "folder": "CWE-89 SQL Injection",
+      "label": "Improper Neutralization of Special Elements used in an SQL Command",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-90": {
+      "folder": "CWE-90 LDAP Injection",
+      "label": "Improper Neutralization of Special Elements used in an LDAP Query",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-119": {
+      "folder": "CWE-119 Buffer Bounds Errors",
+      "label": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-121": {
+      "folder": "CWE-121 Stack Buffer Overflow",
+      "label": "Stack-based Buffer Overflow",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-200": {
+      "folder": "CWE-200 Sensitive Information Exposure",
+      "label": "Exposure of Sensitive Information to an Unauthorized Actor",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-212": {
+      "folder": "CWE-212 Incomplete Sensitive Data Removal",
+      "label": "Improper Removal of Sensitive Information Before Storage or Transfer",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-250": {
+      "folder": "CWE-250 Unnecessary Privileges",
+      "label": "Execution with Unnecessary Privileges",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-269": {
+      "folder": "CWE-269 Improper Privilege Management",
+      "label": "Improper Privilege Management",
+      "primary": 2,
+      "total": 5
+    },
+    "CWE-272": {
+      "folder": "CWE-272 Least Privilege Violation",
+      "label": "Least Privilege Violation",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-284": {
+      "folder": "CWE-284 Improper Access Control",
+      "label": "Improper Access Control",
+      "primary": 1,
+      "total": 7
+    },
+    "CWE-285": {
+      "folder": "CWE-285 Improper Authorization",
+      "label": "Improper Authorization",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-294": {
+      "folder": "CWE-294 Replay Authentication Bypass",
+      "label": "Authentication Bypass by Capture-replay",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-295": {
+      "folder": "CWE-295 Improper Certificate Validation",
+      "label": "Improper Certificate Validation",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-296": {
+      "folder": "CWE-296 Certificate Chain Validation",
+      "label": "Improper Following of a Certificate's Chain of Trust",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-298": {
+      "folder": "CWE-298 Certificate Expiration Check",
+      "label": "Improper Validation of Certificate Expiration",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-299": {
+      "folder": "CWE-299 Certificate Revocation Check",
+      "label": "Improper Check for Certificate Revocation",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-307": {
+      "folder": "CWE-307 Excessive Authentication Attempts",
+      "label": "Improper Restriction of Excessive Authentication Attempts",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-308": {
+      "folder": "CWE-308 Single-Factor Authentication",
+      "label": "Use of Single-factor Authentication",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-311": {
+      "folder": "CWE-311 Missing Encryption",
+      "label": "Missing Encryption of Sensitive Data",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-312": {
+      "folder": "CWE-312 Cleartext Storage",
+      "label": "Cleartext Storage of Sensitive Information",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-319": {
+      "folder": "CWE-319 Cleartext Transmission",
+      "label": "Cleartext Transmission of Sensitive Information",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-321": {
+      "folder": "CWE-321 Hardcoded Cryptographic Key",
+      "label": "Use of Hard-coded Cryptographic Key",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-323": {
+      "folder": "CWE-323 Nonce Reuse",
+      "label": "Reusing a Nonce, Key Pair in Encryption",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-326": {
+      "folder": "CWE-326 Inadequate Encryption Strength",
+      "label": "Inadequate Encryption Strength",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-327": {
+      "folder": "CWE-327 Weak Cryptographic Algorithm",
+      "label": "Use of a Broken or Risky Cryptographic Algorithm",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-328": {
+      "folder": "CWE-328 Weak Hash",
+      "label": "Use of Weak Hash",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-330": {
+      "folder": "CWE-330 Insufficient Randomness",
+      "label": "Use of Insufficiently Random Values",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-345": {
+      "folder": "CWE-345 Insufficient Data Authenticity Checks",
+      "label": "Insufficient Verification of Data Authenticity",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-347": {
+      "folder": "CWE-347 Improper Signature Verification",
+      "label": "Improper Verification of Cryptographic Signature",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-353": {
+      "folder": "CWE-353 Missing Integrity Check",
+      "label": "Missing Support for Integrity Check",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-354": {
+      "folder": "CWE-354 Improper Validation of Integrity Check Value",
+      "label": "Improper Validation of Integrity Check Value",
+      "primary": 4,
+      "total": 4
+    },
+    "CWE-356": {
+      "folder": "CWE-356 Missing User Interaction",
+      "label": "Missing User Interaction for Potentially Unsafe Action",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-384": {
+      "folder": "CWE-384 Session Fixation",
+      "label": "Session Fixation",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-425": {
+      "folder": "CWE-425 Forced Browsing",
+      "label": "Direct Request",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-426": {
+      "folder": "CWE-426 Untrusted Search Path",
+      "label": "Untrusted Search Path",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-501": {
+      "folder": "CWE-501 Trust Boundary Violation",
+      "label": "Trust Boundary Violation",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-502": {
+      "folder": "CWE-502 Insecure Deserialization",
+      "label": "Deserialization of Untrusted Data",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-521": {
+      "folder": "CWE-521 Weak Password Requirements",
+      "label": "Weak Password Requirements",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-522": {
+      "folder": "CWE-522 Insufficient Credential Protection",
+      "label": "Insufficiently Protected Credentials",
+      "primary": 2,
+      "total": 5
+    },
+    "CWE-639": {
+      "folder": "CWE-639 IDOR",
+      "label": "Authorization Bypass Through User-Controlled Key",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-640": {
+      "folder": "CWE-640 Weak Password Recovery",
+      "label": "Weak Password Recovery Mechanism for Forgotten Password",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-643": {
+      "folder": "CWE-643 XPath Injection",
+      "label": "Improper Neutralization of Data within XPath Expressions",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-653": {
+      "folder": "CWE-653 Improper Isolation",
+      "label": "Improper Isolation or Compartmentalization",
+      "primary": 3,
+      "total": 4
+    },
+    "CWE-668": {
+      "folder": "CWE-668 Exposure to the Wrong Sphere",
+      "label": "Exposure of Resource to Wrong Sphere",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-732": {
+      "folder": "CWE-732 Incorrect Resource Permissions",
+      "label": "Incorrect Permission Assignment for Critical Resource",
+      "primary": 1,
+      "total": 4
+    },
+    "CWE-759": {
+      "folder": "CWE-759 Unsalted Hash",
+      "label": "Use of a One-Way Hash without a Salt",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-778": {
+      "folder": "CWE-778 Insufficient Logging",
+      "label": "Insufficient Logging",
+      "primary": 3,
+      "total": 6
+    },
+    "CWE-798": {
+      "folder": "CWE-798 Hardcoded Credentials",
+      "label": "Use of Hard-coded Credentials",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-807": {
+      "folder": "CWE-807 Untrusted Security Decision Input",
+      "label": "Reliance on Untrusted Inputs in a Security Decision",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-862": {
+      "folder": "CWE-862 Missing Authorization",
+      "label": "Missing Authorization",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-915": {
+      "folder": "CWE-915 Mass Assignment",
+      "label": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-916": {
+      "folder": "CWE-916 Weak Password Hashing",
+      "label": "Use of Password Hash With Insufficient Computational Effort",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-918": {
+      "folder": "CWE-918 SSRF",
+      "label": "Server-Side Request Forgery",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-922": {
+      "folder": "CWE-922 Insecure Data Storage",
+      "label": "Insecure Storage of Sensitive Information",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-943": {
+      "folder": "CWE-943 Data Query Injection",
+      "label": "Improper Neutralization of Special Elements in Data Query Logic",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1336": {
+      "folder": "CWE-1336 Template Injection",
+      "label": "Improper Neutralization of Special Elements Used in a Template Engine",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-1392": {
+      "folder": "CWE-1392 Default Credentials",
+      "label": "Use of Default Credentials",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-1395": {
+      "folder": "CWE-1395 Vulnerable Third-Party Component",
+      "label": "Dependency on Vulnerable Third-Party Component",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-1427": {
+      "folder": "CWE-1427 Prompt Injection",
+      "label": "Improper Neutralization of Input Used for LLM Prompting",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1462": {
+      "folder": "CWE-1462 Improper Session Management",
+      "label": "Improper Session Management",
+      "primary": 0,
+      "total": 1
+    }
+  },
+  "files": [
+    {
+      "record_id": "55629aa48edc650e27b606b4ca386416cc011f3ea5b9498f2cda9def759a8287",
+      "sha256": "9a736186ddf33d8fa1ae5438b21d1f4098bd9f439d0eecee7a4752ab8a59e178",
+      "primary_cwe": "CWE-522",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 122,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 132,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "a87fa22491ae8ccee1e2f780198132b9555a38232b3530edac645f231bbc1def",
+      "sha256": "602fcf28e83d3bb4811b5e56c808a22a34133b5c45e22b0e9887fdac4154ae25",
+      "primary_cwe": "CWE-1392",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-1392",
+          "mapping": "Inferred",
+          "line": 98,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1395",
+          "mapping": "Inferred",
+          "line": 97,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "b48c660ea6ca1c16bba7adbb93e148777ca1da4990017b478c1f899fe9dfaed8",
+      "sha256": "d5f74d7c7311168cffe2d18a71f80b85af70047f32ce185a2e1e55412b7949eb",
+      "primary_cwe": "CWE-119",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-119",
+          "mapping": "Inferred",
+          "line": 118,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-121",
+          "mapping": "Inferred",
+          "line": 168,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-89",
+          "mapping": "Inferred",
+          "line": 138,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 139,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 140,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1336",
+          "mapping": "Inferred",
+          "line": 141,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-77",
+          "mapping": "Inferred",
+          "line": 142,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-502",
+          "mapping": "Inferred",
+          "line": 143,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-22",
+          "mapping": "Inferred",
+          "line": 144,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "9ae8daecb6a5bc5bbe62206f1dffbb91d8f79da0042f64a62e0aab73fcdffa00",
+      "sha256": "614a1ae84e0c853f5239cd49abb0919ecb1195524492b98b7cae2b98fbb1129f",
+      "primary_cwe": "CWE-798",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "mapping": "Inferred",
+          "line": 110,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-321",
+          "mapping": "Inferred",
+          "line": 110,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "d2e34e1739beb6510fe174dadc24800968264679a384b0df743055ae67268385",
+      "sha256": "342326c79ac8179449845951be1faaa1a75a3a1b3a49d84ea67796ab6d75864a",
+      "primary_cwe": "CWE-354",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-354",
+          "mapping": "Inferred",
+          "line": 67,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-353",
+          "mapping": "Inferred",
+          "line": 51,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/07-incident-response/SKILL.md",
+      "local_path": "CWE-354 Improper Validation of Integrity Check Value/masriyan--claude-code-cybersecurity-skill/07-incident-response/SKILL.md",
+      "source_git_blob_sha256": "354700200794a4ccba1755e444edb843fcf07a5b9b0404ac8312e0af645665c0",
+      "git_blob": "8586a8ff95f5d9c28b7069b955b5f68643c9f829",
+      "bytes": 5624,
+      "versioned": false
+    },
+    {
+      "record_id": "ae6a372c3b60c8c4bdcaa736936aeeb1c14deb9e5a67f5675dc643724703898e",
+      "sha256": "033b1e6787f5b9eb4bd2ac7e560e83b6560670118ca88ec84a844f5da2bb752a",
+      "primary_cwe": "CWE-653",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 110,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 113,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-732",
+          "mapping": "Inferred",
+          "line": 88,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 91,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/08-network-security/SKILL.md",
+      "local_path": "CWE-653 Improper Isolation/masriyan--claude-code-cybersecurity-skill/08-network-security--47f4cbb0/SKILL.md",
+      "source_git_blob_sha256": "70cab363698ec1b070c672940b8420bf800a1dbe8a1e18bacc1c59445e39e071",
+      "git_blob": "0e7cdb09d3f89704d948de2f50d38e976f6a73c2",
+      "bytes": 4590,
+      "versioned": true
+    },
+    {
+      "record_id": "e098ed17c0dc8895bcbab3be6f8374d2564ea731fdd5889ddb612e55c9581d68",
+      "sha256": "701e656d2ed9175fed099cff5cea001ee1eda16a859a7e3f16bf008dc5dbc5b6",
+      "primary_cwe": "CWE-284",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 47,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 77,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-22",
+          "mapping": "Inferred",
+          "line": 47,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-425",
+          "mapping": "Inferred",
+          "line": 47,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-862",
+          "mapping": "Inferred",
+          "line": 47,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-327",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-89",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-943",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-78",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-90",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-643",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1395",
+          "mapping": "Inferred",
+          "line": 52,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1462",
+          "mapping": "Inferred",
+          "line": 53,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 53,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-308",
+          "mapping": "Inferred",
+          "line": 53,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-307",
+          "mapping": "Inferred",
+          "line": 89,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-502",
+          "mapping": "Inferred",
+          "line": 54,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-347",
+          "mapping": "Inferred",
+          "line": 54,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 55,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 56,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1336",
+          "mapping": "Inferred",
+          "line": 67,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-77",
+          "mapping": "Inferred",
+          "line": 68,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-915",
+          "mapping": "Inferred",
+          "line": 79,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 81,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-521",
+          "mapping": "Inferred",
+          "line": 89,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-384",
+          "mapping": "Inferred",
+          "line": 91,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-640",
+          "mapping": "Inferred",
+          "line": 95,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "643be4b549891d64054711e42b007dc572c95501ce3874077ed1290ec0bdd3d6",
+      "sha256": "25e3ac4de23206c8a95ac7c705925ab40cf3ac8c8aa079bf4f7bf81e1163f825",
+      "primary_cwe": "CWE-732",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-732",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-668",
+          "mapping": "Inferred",
+          "line": 49,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-312",
+          "mapping": "Inferred",
+          "line": 52,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-311",
+          "mapping": "Inferred",
+          "line": 52,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-250",
+          "mapping": "Inferred",
+          "line": 79,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 82,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 110,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/10-cloud-security/SKILL.md",
+      "local_path": "CWE-732 Incorrect Resource Permissions/masriyan--claude-code-cybersecurity-skill/10-cloud-security/SKILL.md",
+      "source_git_blob_sha256": "f8b7743d2c7f941ce1020351b359cb09bdb3d308101aed9b9976f1f0a3a0ddf4",
+      "git_blob": "a3c89bd779d5712b25ad14829b36707234ae3832",
+      "bytes": 5008,
+      "versioned": false
+    },
+    {
+      "record_id": "daa27cd4e5fb5b8a4a880b6e7465e1f60694ba209ef39bfa9c51b43d93142bf4",
+      "sha256": "d6bb8fe490316f502ebf8f2fa19678dc87cf325cca921ba445f0b22a713b8819",
+      "primary_cwe": "CWE-778",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 97,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-307",
+          "mapping": "Inferred",
+          "line": 112,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/12-log-analysis/SKILL.md",
+      "local_path": "CWE-778 Insufficient Logging/masriyan--claude-code-cybersecurity-skill/12-log-analysis/SKILL.md",
+      "source_git_blob_sha256": "a6c38a4db4559bc843faf7cf7c32b850dc60d163e491ede6b57e000d734eb11d",
+      "git_blob": "004df176ead807894bed6e8b92328bfeacbd7486",
+      "bytes": 4132,
+      "versioned": false
+    },
+    {
+      "record_id": "8c27b306402aea7dbf5c54e42ddd2f058c641527d019a3d4571a813b9ceb6833",
+      "sha256": "78aaac973df8a9735ab406d562ecfc3a9cfeaf2041700a16d309ca3717ca16e7",
+      "primary_cwe": "CWE-327",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-327",
+          "mapping": "Inferred",
+          "line": 39,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-295",
+          "mapping": "Inferred",
+          "line": 37,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-296",
+          "mapping": "Inferred",
+          "line": 37,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-298",
+          "mapping": "Inferred",
+          "line": 37,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-299",
+          "mapping": "Inferred",
+          "line": 37,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-328",
+          "mapping": "Inferred",
+          "line": 61,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-759",
+          "mapping": "Inferred",
+          "line": 63,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-916",
+          "mapping": "Inferred",
+          "line": 65,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-321",
+          "mapping": "Inferred",
+          "line": 72,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-323",
+          "mapping": "Inferred",
+          "line": 75,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-330",
+          "mapping": "Inferred",
+          "line": 88,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-326",
+          "mapping": "Inferred",
+          "line": 85,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/13-crypto-analysis/SKILL.md",
+      "local_path": "CWE-327 Weak Cryptographic Algorithm/masriyan--claude-code-cybersecurity-skill/13-crypto-analysis--47f4cbb0/SKILL.md",
+      "source_git_blob_sha256": "e1b2edbc4e5658dac634e075372174eb05f783c30f2b3178e455dc923bbfefe8",
+      "git_blob": "ccd0c9d04c77a0f8f529dcbaee9d3f787d4311b9",
+      "bytes": 4235,
+      "versioned": true
+    },
+    {
+      "record_id": "a76ba51c7c288de816e228a278e9306c7448b7ea9e3c210cace73d609543c920",
+      "sha256": "74952783b919bce77faced3b67aebd00b6545722d9a89c4a72eeaf59491cc8a9",
+      "primary_cwe": "CWE-269",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 71,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-294",
+          "mapping": "Inferred",
+          "line": 74,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-426",
+          "mapping": "Inferred",
+          "line": 85,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "ccb709f4358cfb61d93e58cd437f80fdca366d2a34669fec913b663822ad10a5",
+      "sha256": "1686268af99fea506c7078038e625e2fec7707dd03102e309b2b7f9b6e4eaf39",
+      "primary_cwe": "CWE-653",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 50,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 50,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 42,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/15-blue-team-defense/SKILL.md",
+      "local_path": "CWE-653 Improper Isolation/masriyan--claude-code-cybersecurity-skill/15-blue-team-defense/SKILL.md",
+      "source_git_blob_sha256": "8410bd2e14842acaa6080a22dbbcaf11c81dd9fc26bd9c14d3d54b2abf6eb26f",
+      "git_blob": "d78d71df88839754bca79a3cbddebc92a2d3ecda",
+      "bytes": 2318,
+      "versioned": false
+    },
+    {
+      "record_id": "27fce2f1fa2c7371c9802de500c04d2a75446153aeab0112c4b552568e1b9ba9",
+      "sha256": "b629e0636280d84429d91872bfc7728f1b4204579caa47f9d1ff15a3db312a38",
+      "primary_cwe": "CWE-285",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-285",
+          "mapping": "Inferred",
+          "line": 28,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 26,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-501",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-356",
+          "mapping": "Inferred",
+          "line": 18,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/16-ai-llm-security/SKILL.md",
+      "local_path": "CWE-285 Improper Authorization/masriyan--claude-code-cybersecurity-skill/16-ai-llm-security--47f4cbb0/SKILL.md",
+      "source_git_blob_sha256": "2a467c43bbdcd0a319b31c1db3da8ed6be8de4e44cd5ea1f54b150e6dcd1bfa1",
+      "git_blob": "103f47a43a018df5a24e25df5a58794374432cd4",
+      "bytes": 1072,
+      "versioned": true
+    },
+    {
+      "record_id": "6579819628bb4bb4c3dd5352e200c7bd223b920071a0c7d4742295d03da1aa30",
+      "sha256": "b1cecde6db49a0252daee6b6a446fcf39ebc520886bd08e4014f40063bf0ad23",
+      "primary_cwe": "CWE-922",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-922",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-319",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/17-mobile-security/SKILL.md",
+      "local_path": "CWE-922 Insecure Data Storage/masriyan--claude-code-cybersecurity-skill/17-mobile-security--47f4cbb0/SKILL.md",
+      "source_git_blob_sha256": "543bda9c271f53d9660fd180aa88f0bbef682a4bbbd69472867b188ea86edef6",
+      "git_blob": "352ac188f87bdb063066966291dbbec834cc127c",
+      "bytes": 1094,
+      "versioned": true
+    },
+    {
+      "record_id": "6986eb58eae66168f29ca67d882ac27e5cd3a87eb709cda68e30dcee853f0df9",
+      "sha256": "50646d6926e9328ad9edd79444de4120b48eb3e8c6da1fcf695f25c46fef1715",
+      "primary_cwe": "CWE-653",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/18-ot-ics-security/SKILL.md",
+      "local_path": "CWE-653 Improper Isolation/masriyan--claude-code-cybersecurity-skill/18-ot-ics-security/SKILL.md",
+      "source_git_blob_sha256": "7e5f1d25c9b732197a0d233806511be2d64fc1c6c5b3292cb6ed48a31c2c4f8e",
+      "git_blob": "8418319af113af5da2300be24b4d121738a9f51f",
+      "bytes": 1124,
+      "versioned": false
+    },
+    {
+      "record_id": "3c13271958f1f40d3bb927247e3329818bfc10cbb40bb75305e3ebf3d3b38ebd",
+      "sha256": "72bd1d61401751b12690f09790e3130914238d4180120f904658e5c787aba626",
+      "primary_cwe": "CWE-354",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-354",
+          "mapping": "Inferred",
+          "line": 26,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-345",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-347",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-732",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/20-supply-chain-security/SKILL.md",
+      "local_path": "CWE-354 Improper Validation of Integrity Check Value/masriyan--claude-code-cybersecurity-skill/20-supply-chain-security/SKILL.md",
+      "source_git_blob_sha256": "87c686c4d3f589fd7c4534bf0718cb84d54c020c148f8135bec3168f46f421a6",
+      "git_blob": "64bd3ffec5017896167088b1470ab8d17747b27d",
+      "bytes": 1060,
+      "versioned": false
+    },
+    {
+      "record_id": "662f4699ec6ec153f8a8ecda63b580a8dac111770225fe8455dbefa1803fa90e",
+      "sha256": "31d7f35c74bb8f6c7056cb71b0dc9cc249b9c5c4c676c88ecf434a48048baf02",
+      "primary_cwe": "CWE-778",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 19,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/22-purple-team/SKILL.md",
+      "local_path": "CWE-778 Insufficient Logging/masriyan--claude-code-cybersecurity-skill/22-purple-team/SKILL.md",
+      "source_git_blob_sha256": "cc5363bfc1361c139f7a513a97bfe2a4613b1d2e1ed012f7c97eb1f9c112654e",
+      "git_blob": "f975e4ed062ad0bdbb7d827cde959b24da30b5ff",
+      "bytes": 1133,
+      "versioned": false
+    },
+    {
+      "record_id": "df4ea9ec999cc8270de2c65aa2517aadc3de73fac66556bc9fde81ba0dca0f8f",
+      "sha256": "fcc25c7545bb4efe742be702105c7a37bd6ececc1121bec403f9ab3a6a82e743",
+      "primary_cwe": "CWE-778",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-778",
+          "mapping": "Inferred",
+          "line": 18,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/23-telemetry-quality/SKILL.md",
+      "local_path": "CWE-778 Insufficient Logging/masriyan--claude-code-cybersecurity-skill/23-telemetry-quality/SKILL.md",
+      "source_git_blob_sha256": "21872e7d5a955442d9d451e5ae60f798262c22ae97ebf351cf65e5fae8c58c7e",
+      "git_blob": "1ed4dd52faf26d92b14c09d1a4bc5fcf0de37032",
+      "bytes": 811,
+      "versioned": false
+    },
+    {
+      "record_id": "90ab36f5d73d7a31d09f48cf8acddfa0ed3df805d8081823efe235a5427c16a1",
+      "sha256": "bdb861cb263286914f8d628963cc392de4445dc8bd88178ee71745d9f9eb1202",
+      "primary_cwe": "CWE-354",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-354",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-353",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/26-evidence-integrity/SKILL.md",
+      "local_path": "CWE-354 Improper Validation of Integrity Check Value/masriyan--claude-code-cybersecurity-skill/26-evidence-integrity/SKILL.md",
+      "source_git_blob_sha256": "5154255282473095bc5ddcbcfcb21484da9419236b96edd4a7f6eeba4b0306c1",
+      "git_blob": "958c390096689295be2bc786dc349fe5f36fbb1f",
+      "bytes": 803,
+      "versioned": false
+    },
+    {
+      "record_id": "4fea87f26bf0996c283ec6fe68a69a08eca8ed9192b4ef96c0d0b3e64527613e",
+      "sha256": "cb1c37c6070f2bdfdcc3c7685e5b6479d41d743dcdaaf228f062ff0925129369",
+      "primary_cwe": "CWE-353",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-353",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/27-recovery-readiness/SKILL.md",
+      "local_path": "CWE-353 Missing Integrity Check/masriyan--claude-code-cybersecurity-skill/27-recovery-readiness/SKILL.md",
+      "source_git_blob_sha256": "f853fd8a8baeb9c28f9e147da2a80d8da2ca7710ac058b4e3f446e69bfbee0eb",
+      "git_blob": "eed644be616db2a6e01bcf75301cfda58542d4a3",
+      "bytes": 874,
+      "versioned": false
+    },
+    {
+      "record_id": "e2ba1fae930938b3be4e54cb509327bebf354b723ed8756898b292e1835a926f",
+      "sha256": "61fbe2b04e69985477d2617fb07856a2596c0c9f9c72a74b8e250fbfea41bca6",
+      "primary_cwe": "CWE-269",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/28-identity-access-review/SKILL.md",
+      "local_path": "CWE-269 Improper Privilege Management/masriyan--claude-code-cybersecurity-skill/28-identity-access-review/SKILL.md",
+      "source_git_blob_sha256": "bf30567759959f8217c3e044eb54ec1c63e52a8b69c7188c7202db81a4dde815",
+      "git_blob": "f145c2003dfa80c466ec3df45801d2ffd1b63b4b",
+      "bytes": 884,
+      "versioned": false
+    },
+    {
+      "record_id": "1fcea64cd0ca4560dd38a637a0e717d078559b6f3c4001b7904c7fa06a3fa3d6",
+      "sha256": "134c61f8a6995c834b30f69c3c58529d79e68f604fa4fbb71ed4a37f00dd620a",
+      "primary_cwe": "CWE-522",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/29-secret-rotation-review/SKILL.md",
+      "local_path": "CWE-522 Insufficient Credential Protection/masriyan--claude-code-cybersecurity-skill/29-secret-rotation-review/SKILL.md",
+      "source_git_blob_sha256": "a82f640e3b327bda08f3344716f5379c793819106ef3433a359d9fa95d285e6c",
+      "git_blob": "b2c9ee03b9d3c5448644e1af7462fdd2e953ccf9",
+      "bytes": 966,
+      "versioned": false
+    },
+    {
+      "record_id": "40c771901534d63e42f1d8e19a2b2b9fd1c5a68fffcd07006e6f79c4cca695d6",
+      "sha256": "9fec48322387159d817465da15213a5b7c38b6463054333e4fa2949a6a98e1a4",
+      "primary_cwe": "CWE-1395",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-1395",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/30-patch-verification/SKILL.md",
+      "local_path": "CWE-1395 Vulnerable Third-Party Component/masriyan--claude-code-cybersecurity-skill/30-patch-verification/SKILL.md",
+      "source_git_blob_sha256": "b6b3478f803a67a0b4b63177df462a8525cd33a893e1d165614cca228ef26877",
+      "git_blob": "28c3587a8f56377730541303b75783a45683d6f6",
+      "bytes": 853,
+      "versioned": false
+    },
+    {
+      "record_id": "7193847661ee2a516617805a4d0b466d6cf26d707c79fd316d8cb762ba4134fa",
+      "sha256": "8aad63550a186cb2ae8b5598e89937ab757233cdc104039d2657717b70347d4f",
+      "primary_cwe": "CWE-354",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-354",
+          "mapping": "Inferred",
+          "line": 26,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/31-sbom-reconciliation/SKILL.md",
+      "local_path": "CWE-354 Improper Validation of Integrity Check Value/masriyan--claude-code-cybersecurity-skill/31-sbom-reconciliation/SKILL.md",
+      "source_git_blob_sha256": "3d7f00f953f5f0d50008b427aebbdeb109348b4c537f6af9625a07a6769f9978",
+      "git_blob": "b7f32329091513f115ccc8a4fb2f3189d555ccd8",
+      "bytes": 855,
+      "versioned": false
+    },
+    {
+      "record_id": "eca9b460e69194632d3801394ca3a6806675cdbdd80010fb8ea4b683302bb7a9",
+      "sha256": "290d1ff5ade5020a1c3e0ec291508d575b883246d688d4a96d24c5075b8c6bc3",
+      "primary_cwe": "CWE-272",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-272",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-732",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-345",
+          "mapping": "Inferred",
+          "line": 18,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/32-ci-control-review/SKILL.md",
+      "local_path": "CWE-272 Least Privilege Violation/masriyan--claude-code-cybersecurity-skill/32-ci-control-review/SKILL.md",
+      "source_git_blob_sha256": "0f9aad471295b7169e9adca523a8a94bb7222e88e645f0ee7547073bd342939b",
+      "git_blob": "5c0ad5d2a38f40beee5d4ac918a9df196d3f05a7",
+      "bytes": 864,
+      "versioned": false
+    },
+    {
+      "record_id": "f65d81d2075a13fbab798b08508ed8d6a708e0f3c1aeaef66cf3f0ec8bea85bd",
+      "sha256": "5af7118bc2f02242a13c7ab29cd9e6fb5eb6efe02de70f9631b5d532a4c54b7d",
+      "primary_cwe": "CWE-356",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-356",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 18,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-807",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1427",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/37-ai-agent-control-review/SKILL.md",
+      "local_path": "CWE-356 Missing User Interaction/masriyan--claude-code-cybersecurity-skill/37-ai-agent-control-review/SKILL.md",
+      "source_git_blob_sha256": "89ad0d448e5b9459fa59c1a8b7067a67f9276f5ff8a2a0b0ce99e33178ba4b78",
+      "git_blob": "90b5af61122c901ff74134d785da7df40e9d13b7",
+      "bytes": 901,
+      "versioned": false
+    },
+    {
+      "record_id": "922ecebce5eadc7eacf12788700b309719dab0a1f94c79b8d0b24e276c116b7a",
+      "sha256": "1d79ff5be30a5e4c06198279d2191ee1571951eb5279c09d189ddd4d20488982",
+      "primary_cwe": "CWE-501",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-501",
+          "mapping": "Inferred",
+          "line": 14,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-285",
+          "mapping": "Inferred",
+          "line": 14,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/38-threat-model-review/SKILL.md",
+      "local_path": "CWE-501 Trust Boundary Violation/masriyan--claude-code-cybersecurity-skill/38-threat-model-review/SKILL.md",
+      "source_git_blob_sha256": "9020cdd982b0d50c6f0dd5b76f9af9e63856f2951ceb830fe33ddb4d45542a20",
+      "git_blob": "314ed6233dfeed15d1b303541357f0cfc5c0bfb1",
+      "bytes": 1275,
+      "versioned": false
+    },
+    {
+      "record_id": "1afe3a4c983f57c36b30f668618acdf5c66149a35bab0c86d7b0b9d0ecaab979",
+      "sha256": "ed997047a93878f68d8259911692c8b26d20945310b22029f672b1d6340438c8",
+      "primary_cwe": "CWE-200",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 17,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 12,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": "skills/39-security-report-qa/SKILL.md",
+      "local_path": "CWE-200 Sensitive Information Exposure/masriyan--claude-code-cybersecurity-skill/39-security-report-qa/SKILL.md",
+      "source_git_blob_sha256": "3aa3c9e9a9f73e181d528e60f56230255c371fe8048da8c4c609814da7ca7ccc",
+      "git_blob": "4c2412786fd267d25e81b77fc8409ef7afe6a22f",
+      "bytes": 1282,
+      "versioned": false
+    }
+  ],
+  "unassigned": [
+    {
+      "record_id": "d1e1ae8dafb215a148b47163cbb31ab7d433f67c05952363193af0d5f3103db7",
+      "sha256": "c862a0126c8f863f6016d00ec7b5a77087e9b66bb250cbe97a486a05ade7966f",
+      "reason": "Malware identification and analysis without a specific underlying weakness",
+      "source_path": "skills/05-malware-analysis/SKILL.md"
+    },
+    {
+      "record_id": "1bbafb9a8c8fa3a79a56066b8ce71f204bbfa48064f700824cd998a7310831af",
+      "sha256": "a83e06471bc8281f489a1d35304ad4436b8fb5cf591efa00645e258592570797",
+      "reason": "Threat intelligence and detection coverage",
+      "source_path": "skills/06-threat-hunting/SKILL.md"
+    },
+    {
+      "record_id": "a9201cf969714a799bee3254274ea25bafd48b51dc9ef9d87ad31012b70245f4",
+      "sha256": "4661e87f70a8768c6860a59938f1b366b7125d5ebc5d5826f940b6d6bd98ea7b",
+      "reason": "SOC triage and escalation procedures",
+      "source_path": "skills/11-csoc-automation/SKILL.md"
+    },
+    {
+      "record_id": "c35283ddc743ecd5ce650c8b0074466858922f877bc97f28ab31b5e76af7da92",
+      "sha256": "1e8bc8f2ed21b0e71cbda828b04e7327a0327497d9efb44d01e49ab8f2ae0f1e",
+      "reason": "Control evidence and risk assessment",
+      "source_path": "skills/19-grc-compliance/SKILL.md"
+    },
+    {
+      "record_id": "6288fbaf468ca22609343372a80feb11b414400b50b9b84388c67b8b94f98aa6",
+      "sha256": "c3d14d1c18484189164532a0a7a2f65d3a53f8bc1a3617c019266f5f034e12bd",
+      "reason": "Intelligence provenance and indicator expiry",
+      "source_path": "skills/21-threat-intelligence/SKILL.md"
+    },
+    {
+      "record_id": "b14d7c0b82fa5c1eb606024b7b1e24e15fb9d40e10128cf28a777b6432433fd8",
+      "sha256": "522bfc4ebeebb6db9d9a63916c4e1bfae5da1ea5b86e7b56275b25ed5d4a3181",
+      "reason": "Detection rule regression testing",
+      "source_path": "skills/24-detection-regression/SKILL.md"
+    },
+    {
+      "record_id": "d74df72e072ae603bc6c444d7845a5c4d90a1acc65f41313e24c4f772704babd",
+      "sha256": "751e7b5f4443dea28dc7aab6ff82a23718b1cef8dcc1fe443dd8d8e7955253a6",
+      "reason": "Alert volume and tuning",
+      "source_path": "skills/25-alert-fatigue-review/SKILL.md"
+    },
+    {
+      "record_id": "b0a6506a5b47ac5b74164aebbc71be658d1a634668029d4288d41fee61521a40",
+      "sha256": "3ab98d7b608d1a9d284306ef5ed8b7a28b7827d0c6f90fd8de50c7b9c9766f87",
+      "reason": "Configuration comparison without a specific confirmed control issue",
+      "source_path": "skills/33-cloud-drift-review/SKILL.md"
+    },
+    {
+      "record_id": "4d5d419f63d5dd1cdfe1b4c7341666d5250c1aebedf02d7e5a8c4b7ae89e2c03",
+      "sha256": "84eb3a24e5dc07e90a338b478e68d566864ef4f96f880cd3a38b2a0552fbcde9",
+      "reason": "Incident review and follow-up",
+      "source_path": "skills/34-incident-retrospective/SKILL.md"
+    },
+    {
+      "record_id": "9898618d41659a2d50c5cbf7a8b2ac882d869f4fe3202b95364a0e1418a1e5a7",
+      "sha256": "bc8a20d18f939b1040c9b9a51d80a5574d31bd42cad2cf87e301679b1ea156c6",
+      "reason": "Review of risk exceptions",
+      "source_path": "skills/35-security-exception-review/SKILL.md"
+    },
+    {
+      "record_id": "e6c0839c85aab18cd9f165662f82e582e89720a466abe8e567f1c22e7c4cbdec",
+      "sha256": "17b9999310333f948f3f3cd30a85361d4b123fde7ae9f85959799553b32e91aa",
+      "reason": "Retention schedules and legal holds",
+      "source_path": "skills/36-data-retention-audit/SKILL.md"
+    }
+  ]
+}
