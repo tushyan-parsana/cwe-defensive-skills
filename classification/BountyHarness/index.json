@@ -1,0 +1,1634 @@
+{
+  "repository": "zyphr-labs/bounty-harness",
+  "commit": "d594684bbbed52e2e0f894363b93ebbe7d9cba21",
+  "existing_commit": "8fda6b37c2088016dc321b2c8476a62f147a444c",
+  "scope": "All tracked SKILL.md and SKILLS.md files, case insensitive",
+  "taxonomy": "MITRE CWE 5.1",
+  "record_id": "SHA-256 of the UTF-8 repository-relative path",
+  "summary": {
+    "scanned": 48,
+    "classified": 39,
+    "explicit_references": 2,
+    "inferred_primary": 39,
+    "unmapped": 9,
+    "published": 3,
+    "reused": 0,
+    "classification_only": 36,
+    "primary_cwes": 21,
+    "all_cwes": 57,
+    "weaknesses": 56,
+    "groupings": 1,
+    "assignments": 133
+  },
+  "topics": {
+    "CWE-20": {
+      "folder": "CWE-20 Improper Input Validation",
+      "label": "Improper Input Validation",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-22": {
+      "folder": "CWE-22 Path Traversal",
+      "label": "Improper Limitation of a Pathname to a Restricted Directory",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-77": {
+      "folder": "CWE-77 Command Injection",
+      "label": "Improper Neutralization of Special Elements used in a Command",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-79": {
+      "folder": "CWE-79 XSS",
+      "label": "Improper Neutralization of Input During Web Page Generation",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 6
+    },
+    "CWE-88": {
+      "folder": "CWE-88 Argument Injection",
+      "label": "Improper Neutralization of Argument Delimiters in a Command",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-89": {
+      "folder": "CWE-89 SQL Injection",
+      "label": "Improper Neutralization of Special Elements used in an SQL Command",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-95": {
+      "folder": "CWE-95 Eval Injection",
+      "label": "Improper Neutralization of Directives in Dynamically Evaluated Code",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-116": {
+      "folder": "CWE-116 Improper Output Encoding",
+      "label": "Improper Encoding or Escaping of Output",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-193": {
+      "folder": "CWE-193 Off-by-One Error",
+      "label": "Off-by-one Error",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-200": {
+      "folder": "CWE-200 Sensitive Information Exposure",
+      "label": "Exposure of Sensitive Information to an Unauthorized Actor",
+      "entry_type": "Weakness",
+      "primary": 3,
+      "total": 5
+    },
+    "CWE-212": {
+      "folder": "CWE-212 Incomplete Sensitive Data Removal",
+      "label": "Improper Removal of Sensitive Information Before Storage or Transfer",
+      "entry_type": "Weakness",
+      "primary": 11,
+      "total": 15
+    },
+    "CWE-269": {
+      "folder": "CWE-269 Improper Privilege Management",
+      "label": "Improper Privilege Management",
+      "entry_type": "Weakness",
+      "primary": 2,
+      "total": 6
+    },
+    "CWE-284": {
+      "folder": "CWE-284 Improper Access Control",
+      "label": "Improper Access Control",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-285": {
+      "folder": "CWE-285 Improper Authorization",
+      "label": "Improper Authorization",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-287": {
+      "folder": "CWE-287 Improper Authentication",
+      "label": "Improper Authentication",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 5
+    },
+    "CWE-294": {
+      "folder": "CWE-294 Replay Authentication Bypass",
+      "label": "Authentication Bypass by Capture-replay",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-295": {
+      "folder": "CWE-295 Improper Certificate Validation",
+      "label": "Improper Certificate Validation",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-307": {
+      "folder": "CWE-307 Excessive Authentication Attempts",
+      "label": "Improper Restriction of Excessive Authentication Attempts",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-319": {
+      "folder": "CWE-319 Cleartext Transmission",
+      "label": "Cleartext Transmission of Sensitive Information",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-345": {
+      "folder": "CWE-345 Insufficient Data Authenticity Checks",
+      "label": "Insufficient Verification of Data Authenticity",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-346": {
+      "folder": "CWE-346 Origin Validation Error",
+      "label": "Origin Validation Error",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-347": {
+      "folder": "CWE-347 Improper Signature Verification",
+      "label": "Improper Verification of Cryptographic Signature",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-352": {
+      "folder": "CWE-352 CSRF",
+      "label": "Cross-Site Request Forgery",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-359": {
+      "folder": "CWE-359 Private Information Exposure",
+      "label": "Exposure of Private Personal Information to an Unauthorized Actor",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 7
+    },
+    "CWE-362": {
+      "folder": "CWE-362 Race Condition",
+      "label": "Concurrent Execution using Shared Resource with Improper Synchronization",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-367": {
+      "folder": "CWE-367 TOCTOU Race Condition",
+      "label": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-400": {
+      "folder": "CWE-400 Resource Exhaustion",
+      "label": "Uncontrolled Resource Consumption",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-434": {
+      "folder": "CWE-434 Unrestricted File Upload",
+      "label": "Unrestricted Upload of File with Dangerous Type",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-436": {
+      "folder": "CWE-436 Interpretation Conflict",
+      "label": "Interpretation Conflict",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-444": {
+      "folder": "CWE-444 HTTP Request Smuggling",
+      "label": "Inconsistent Interpretation of HTTP Requests",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-502": {
+      "folder": "CWE-502 Insecure Deserialization",
+      "label": "Deserialization of Untrusted Data",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-522": {
+      "folder": "CWE-522 Insufficient Credential Protection",
+      "label": "Insufficiently Protected Credentials",
+      "entry_type": "Weakness",
+      "primary": 2,
+      "total": 17
+    },
+    "CWE-524": {
+      "folder": "CWE-524 Sensitive Data in Cache",
+      "label": "Use of Cache Containing Sensitive Information",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-540": {
+      "folder": "CWE-540 Sensitive Data in Source Code",
+      "label": "Inclusion of Sensitive Information in Source Code",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-611": {
+      "folder": "CWE-611 XXE",
+      "label": "Improper Restriction of XML External Entity Reference",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-639": {
+      "folder": "CWE-639 IDOR",
+      "label": "Authorization Bypass Through User-Controlled Key",
+      "entry_type": "Weakness",
+      "primary": 4,
+      "total": 5
+    },
+    "CWE-640": {
+      "folder": "CWE-640 Weak Password Recovery",
+      "label": "Weak Password Recovery Mechanism for Forgotten Password",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-653": {
+      "folder": "CWE-653 Improper Isolation",
+      "label": "Improper Isolation or Compartmentalization",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-668": {
+      "folder": "CWE-668 Exposure to the Wrong Sphere",
+      "label": "Exposure of Resource to Wrong Sphere",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-770": {
+      "folder": "CWE-770 Missing Resource Limits",
+      "label": "Allocation of Resources Without Limits or Throttling",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-798": {
+      "folder": "CWE-798 Hardcoded Credentials",
+      "label": "Use of Hard-coded Credentials",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-829": {
+      "folder": "CWE-829 Untrusted Functionality Inclusion",
+      "label": "Inclusion of Functionality from Untrusted Control Sphere",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-837": {
+      "folder": "CWE-837 Improper Enforcement of Unique Actions",
+      "label": "Improper Enforcement of a Single, Unique Action",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-840": {
+      "folder": "CWE-840 Business Logic Errors",
+      "label": "Business Logic Errors",
+      "entry_type": "Grouping",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-841": {
+      "folder": "CWE-841 Improper Workflow Enforcement",
+      "label": "Improper Enforcement of Behavioral Workflow",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-915": {
+      "folder": "CWE-915 Mass Assignment",
+      "label": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-917": {
+      "folder": "CWE-917 Expression Language Injection",
+      "label": "Improper Neutralization of Special Elements used in an Expression Language Statement",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-918": {
+      "folder": "CWE-918 SSRF",
+      "label": "Server-Side Request Forgery",
+      "entry_type": "Weakness",
+      "primary": 1,
+      "total": 4
+    },
+    "CWE-942": {
+      "folder": "CWE-942 Permissive Cross-Domain Policy",
+      "label": "Permissive Cross-domain Security Policy with Untrusted Domains",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-943": {
+      "folder": "CWE-943 Data Query Injection",
+      "label": "Improper Neutralization of Special Elements in Data Query Logic",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-1265": {
+      "folder": "CWE-1265 Unintended Reentrancy",
+      "label": "Unintended Reentrant Invocation of Non-reentrant Code Via Nested Calls",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1275": {
+      "folder": "CWE-1275 Improper SameSite Cookie Attribute",
+      "label": "Sensitive Cookie with Improper SameSite Attribute",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1336": {
+      "folder": "CWE-1336 Template Injection",
+      "label": "Improper Neutralization of Special Elements Used in a Template Engine",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1426": {
+      "folder": "CWE-1426 Improper AI Output Validation",
+      "label": "Improper Validation of Generative AI Output",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1427": {
+      "folder": "CWE-1427 Prompt Injection",
+      "label": "Improper Neutralization of Input Used for LLM Prompting",
+      "entry_type": "Weakness",
+      "primary": 2,
+      "total": 2
+    },
+    "CWE-1462": {
+      "folder": "CWE-1462 Improper Session Management",
+      "label": "Improper Session Management",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1471": {
+      "folder": "CWE-1471 Parser Differential",
+      "label": "Insufficiently Controlled Parser Differential",
+      "entry_type": "Weakness",
+      "primary": 0,
+      "total": 1
+    }
+  },
+  "files": [
+    {
+      "record_id": "97b100cbb3ef3a967e34aab4f875832eecebeeffa86d7e8c35701aac143a466c",
+      "sha256": "cf46e1a2e8ceb4bcd546a3be8edb0644f12e86484243f5d0cbf44a8762bd3220",
+      "primary_cwe": "CWE-1427",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-1427",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": ".claude/skills/agent-safety/SKILL.md",
+      "local_path": "CWE-1427 Prompt Injection/zyphr-labs--bounty-harness/agent-safety/SKILL.md",
+      "git_blob": "2b34b7b4c34066c8a12a80d23b44fcfb17dea5e0",
+      "bytes": 1429
+    },
+    {
+      "record_id": "5e50d7b868de94b57669f43cec2212caf0d1f02bf58648f81a99fc29f464c4d0",
+      "sha256": "6581fe0d00fd4ed9a9e2de45f8e00970454b71b9e0f9af47648b8a66affbab5b",
+      "primary_cwe": "CWE-1427",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-1427",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-345",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1426",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-88",
+          "mapping": "Inferred",
+          "line": 29,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-287",
+          "mapping": "Inferred",
+          "line": 29,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "8b564a4a8ed9a1807cd1db8cb87e739566fc7a4ff39ef298bf515cfc4920a9c1",
+      "sha256": "e19ceeb2e4e23b57722e5f53863747314a7df7a0961e737ea8516a756c96bc1a",
+      "primary_cwe": "CWE-639",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-285",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-770",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-915",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 34,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "4c9c0ef53846d5d1165dd58b25d6613bbff1a0edbb8845f32b54370619debfa6",
+      "sha256": "1f40d565c856a9ee65b5edd3afc6529cb81b318b783c8b335043e40288bdb5b5",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 36,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 36,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "9806709e57335cb99e914db801c97b073cce7aa1c0f8b86b75eaa4097ae5e5e3",
+      "sha256": "aa4db4260d9c6ea0246e36855379a34450514c6ffd174fab8b1e769717301227",
+      "primary_cwe": "CWE-287",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-287",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-285",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1462",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-640",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-347",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-294",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-307",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "04bff6c17b26ca376c8ff9b73ec9f251c3986563e1583f9ab3493acc87c4e84a",
+      "sha256": "280cfe7483bdfb08ee9875a7acac049352335cd5ade23ef4c3011851500e4f89",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 14,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 14,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "a1d7bb9042e252b8e4cea937c0cd653d90c5dd90a83b9e4f13f143c011dfcc12",
+      "sha256": "644ecb709c8cc2c0d2e469e487dfc10f342c8ba0263ec2acf480ea4ff97dc14f",
+      "primary_cwe": "CWE-841",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-841",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-840",
+          "mapping": "Explicit",
+          "line": 43,
+          "basis": "Explicit grouping"
+        },
+        {
+          "id": "CWE-362",
+          "mapping": "Inferred",
+          "line": 37,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-837",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "36bd656322a825e98009e87aa21d83aa1e1e6d807774713a63ba0333b662afe9",
+      "sha256": "7eb9b7be48cc3b72bce5d31af5153db1a56660a3afcb9d75cbcbf25214c915b3",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "8815f2c2efa1c20be4342c760a3aa59aa525fabc8f8820c73953baa612e41438",
+      "sha256": "0514e8b0a763c40326d1444aaab23ef6e6177b2d8772c8a8e33c6a808f473374",
+      "primary_cwe": "CWE-829",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-829",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-20",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-798",
+          "mapping": "Inferred",
+          "line": 73,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-540",
+          "mapping": "Inferred",
+          "line": 73,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "d5dd852691645a17d99e455973e66808cde28d440626d532f4f5987c67045b60",
+      "sha256": "f8cce5963a6b9d562b596433f9fc3b217b6dd38cb9af8f33f906fa687e55aa78",
+      "primary_cwe": "CWE-668",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-668",
+          "mapping": "Inferred",
+          "line": 24,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 34,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "2e9189278ae5675d0a828f36ca07c3d56e54406ad7451829bf12f68d8bde7685",
+      "sha256": "da45af4c27ffe98bacce3958c7a057c2720a253baab6c1c2c2ca07f841a9ca29",
+      "primary_cwe": "CWE-352",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-352",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-942",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-346",
+          "mapping": "Inferred",
+          "line": 36,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1275",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "020f8c607b5bb4921a5070e891c057be33bb134b4a9af83580b39f367aeb2c07",
+      "sha256": "e6eea372c6811379bd30b347b645c678a7529a98b244603708190b97bccd0d9b",
+      "primary_cwe": "CWE-639",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-285",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "bcc9dcd76e47b90fce0da0adad33df88d3523ef6377fdb422b8a80c72787a5eb",
+      "sha256": "d465e9adb7daac0fa23819ec12abd3ee5bb90a87b25a180022cc72d4165f581b",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 14,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "d025ec807c695a1ca1e58ec5ccfca583ed0b6be44dd9ac5e158788a2c798cf22",
+      "sha256": "34051f505af687fce56d59b55da1767d3dbc3c59f8c7df567de3557abc205210",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "3e4000ad25ce5e983ac8bb24b9e7c80b821b96160c61b0dc700987bdd6cd0238",
+      "sha256": "8778d6a034b75ffe06608bfb918ed79d614e586637cf3f1d2acd9b5cf185cd3a",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "860f241aaba33092e2da8fd721a61f8af50311f08f5f70ae696aeaaf2e2c16e1",
+      "sha256": "f066554e7377ac7e9295048f4dd69eb95001cdd0b22f3bc879a335ea17b7fd2e",
+      "primary_cwe": "CWE-434",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-434",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-22",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-611",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "beaecafcd104feda1e5ac05a9febe1944a492f95976a9b157b7c62635319bb12",
+      "sha256": "b8e50cc53f0df141e99f09f102ae76ac488f44137d225d69f16bb03d36096135",
+      "primary_cwe": "CWE-639",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-287",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-400",
+          "mapping": "Inferred",
+          "line": 3,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-943",
+          "mapping": "Inferred",
+          "line": 33,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-89",
+          "mapping": "Inferred",
+          "line": 33,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 36,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-770",
+          "mapping": "Inferred",
+          "line": 58,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "084c1b7c40d54f6259875ba76fb992b6b2a76c4bafd28a269c4e8f1a3e92cdbe",
+      "sha256": "aad82b8ac56e3a173094ee0f678726adfaee68858eb81c7a6e4cb7d7ad542c57",
+      "primary_cwe": "CWE-444",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-444",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-524",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1471",
+          "mapping": "Inferred",
+          "line": 28,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-436",
+          "mapping": "Inferred",
+          "line": 28,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-294",
+          "mapping": "Inferred",
+          "line": 30,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 40,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "2473cbc5f442b2106324c55fa16f39e84e40a5385faa2b47007f7b8e1ca08180",
+      "sha256": "76c70843d97e385f3af9a94dec79498f0fe06063afa0baa5cfc48fa495530642",
+      "primary_cwe": "CWE-200",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 29,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 35,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "7bbffa5fc8b7736688d5e2f3f01117b32d9b794e107ce5c9bc43e667113d77a3",
+      "sha256": "9db49ec4400f01fa48ad21447adc4c2f39714cbd4832bab2025b0c8990e5537e",
+      "primary_cwe": "CWE-200",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 26,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 28,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 32,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "63592bb50cc377776538e946362143683a55457ba049e8a3d8835ea648d36905",
+      "sha256": "b5e83c6cc5fae0667171d24925df4eddd47d519fb729c93c92e0310da3f985fb",
+      "primary_cwe": "CWE-269",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 13,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "8bddfb176045a8afca244ab1286413474ae1b2f607526f62b9002ced84260526",
+      "sha256": "e7ea4a8e6398b15e5843884acb0bbf729c6d7e493fa994d5ff0ef3ffa8d56ae3",
+      "primary_cwe": "CWE-319",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-319",
+          "mapping": "Inferred",
+          "line": 33,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-295",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "602b62919b82da40e95001a11fa03c3726b1352147aac6244b856b54d6a7334f",
+      "sha256": "7e28d5ba6c3a30bfda3c9155c6bd8678cc90fc00d59a6eda9140953c21c2348a",
+      "primary_cwe": "CWE-200",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-200",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-653",
+          "mapping": "Inferred",
+          "line": 26,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "d639744239247793e187ca384ea8600038780d220f52979ca11a95f3a798aa05",
+      "sha256": "44fd39458fa1950556b698ce0793a689f885dd9e6acaaa11e73e97420b69d193",
+      "primary_cwe": "CWE-522",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-540",
+          "mapping": "Inferred",
+          "line": 24,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "d41e54354a8cb2ca003c5a39c2084de6247fefafe917325ea97cdef981fbec18",
+      "sha256": "9fa9a751b14116bc68a07380bceda886ab3bed4ab72f634b52a35374fdc246e4",
+      "primary_cwe": "CWE-522",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 24,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "cebf71d7a286e7d04ee4b7102a1fd1bb7fe8879622c3e18f25fed619f82bfbd6",
+      "sha256": "6f29a4950c7d18300df89320ceace77b5b6f4fbf4603a536b6ace9f6ff12f001",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 16,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Explicit",
+          "line": 93,
+          "basis": "Example field"
+        }
+      ]
+    },
+    {
+      "record_id": "86323ece2fa8c5d14a5b5716b03d56cd11af64da9a8e300701587cdf14c181f6",
+      "sha256": "248f77cad33785138b6ae0cbe58ab689eb4e86b839b9c89c1177fd7db8fe96b5",
+      "primary_cwe": "CWE-269",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 38,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 38,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "84ccf8eb95c0b7f2c8bff6e61d79ddba69aa37c8102002179ef960d2d70ef445",
+      "sha256": "612ee489a68a630bf3ee93bf3a9838feb5640f389c3e15459c878f0bfce20663",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 31,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 31,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "5b55d1b3d6a05bd3d923cfbf9d510bceb61081ad8e2e2347b8317858e8c6dc9d",
+      "sha256": "e311b608d45e98c5c2c499f999549aef622356a9abeae896dae25459b7a6fd04",
+      "primary_cwe": "CWE-362",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-362",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-367",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-770",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "3be4fc064c00d17c652e12cf01bfd29f80e354f93730609700b1fa5dd5d541d1",
+      "sha256": "7fd329bc2be34bf05e9cbbfee77e262ec516cadb200a0268ba5d154190e31253",
+      "primary_cwe": "CWE-77",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-77",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1336",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-502",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-95",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-917",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "bc2d041a55f79a6fd5bcb44fc8e2e487a70a2ae9127b1189dcd971976affd969",
+      "sha256": "52a8290c1b17186063a1a34c52680e92b38b0634ea0ac800ce314938994b8caf",
+      "primary_cwe": "CWE-540",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-540",
+          "mapping": "Inferred",
+          "line": 27,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "dbaa32d7412a36918e1c9ceaff800a59b4c71b64091b30126a24360a37cddec5",
+      "sha256": "a3018ad0af7dded242d31393dea57b3cba6926877920ca4cb88bac8694e20403",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 45,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 45,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 45,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-116",
+          "mapping": "Inferred",
+          "line": 38,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": ".claude/skills/reporting/SKILL.md",
+      "local_path": "CWE-212 Incomplete Sensitive Data Removal/zyphr-labs--bounty-harness/reporting/SKILL.md",
+      "git_blob": "463c29400ed0fc6dcfed685649ea8f4c4484e93c",
+      "bytes": 5494
+    },
+    {
+      "record_id": "c5613773c2dd638ccebc58bac0839f006dda8f539542c8a8eb0bdc610f5fb01c",
+      "sha256": "378db20d90080264b07d69fd8102bff3dbff31d28e14041860ac697ab585d15e",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "published",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 71,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 68,
+          "basis": "Reviewed text"
+        }
+      ],
+      "source_path": ".claude/skills/scope-manager/SKILL.md",
+      "local_path": "CWE-212 Incomplete Sensitive Data Removal/zyphr-labs--bounty-harness/scope-manager/SKILL.md",
+      "git_blob": "7d7602cf038204a5fad1d9372589f04d8a1e1234",
+      "bytes": 2796
+    },
+    {
+      "record_id": "d9a3be515f000863bf513ec801833081d2bddaf12a6297b92e8df6b5649fee2e",
+      "sha256": "c653c8524a680400f1f45a5560da41c71d94dadb590c7414f4bfd3e37c789777",
+      "primary_cwe": "CWE-89",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-943",
+          "mapping": "Inferred",
+          "line": 25,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-287",
+          "mapping": "Inferred",
+          "line": 34,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "ed805dc12d5823e89489bf64e4950629cc63ee36d5d6658e7bf515305cd5b282",
+      "sha256": "72376b2705c94ca4314d5b546954b5b9a9398a08c54722bbdac9cbbfc77f75d8",
+      "primary_cwe": "CWE-918",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 34,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "dad0e3fc78dcd2c6123a0a750663eebdd44fb724e7e7c58aeb157e5872375d11",
+      "sha256": "496741e2e5d31734879a7f13fb6e8437b07a85f0c132e1b18aaba9f30a568c23",
+      "primary_cwe": "CWE-212",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-212",
+          "mapping": "Inferred",
+          "line": 31,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-522",
+          "mapping": "Inferred",
+          "line": 31,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "9b4705b2e11571e9d5e81966072c0a066ff5471d48d2efb2f288d77337cb17df",
+      "sha256": "96aaa98ea64895e1add714a21f36790f11876f10e66f77297fee6d33c672c1e5",
+      "primary_cwe": "CWE-639",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "mapping": "Inferred",
+          "line": 90,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-287",
+          "mapping": "Inferred",
+          "line": 94,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-89",
+          "mapping": "Inferred",
+          "line": 45,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-918",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-269",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-359",
+          "mapping": "Inferred",
+          "line": 46,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "88ecc7cf713a2f7cdde0444da853d8df282f9f9553373f7caf6ff29e78ba0d55",
+      "sha256": "b9025b50ea803cd14f4b429b8abb0dddf30ead3a8c558c968903c6b23083ad02",
+      "primary_cwe": "CWE-284",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-284",
+          "mapping": "Inferred",
+          "line": 48,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-193",
+          "mapping": "Inferred",
+          "line": 50,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-1265",
+          "mapping": "Inferred",
+          "line": 53,
+          "basis": "Reviewed text"
+        },
+        {
+          "id": "CWE-294",
+          "mapping": "Inferred",
+          "line": 55,
+          "basis": "Reviewed text"
+        }
+      ]
+    },
+    {
+      "record_id": "fafeab47da7fb5c231fce8b8187310316eed8969a0de9060faf0c85f67f52938",
+      "sha256": "6b4cc3ebeb615fc1071300876711f54d65c8ad3262b17f3e557a960bfd016170",
+      "primary_cwe": "CWE-79",
+      "mapping": "Inferred",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "mapping": "Inferred",
+          "line": 4,
+          "basis": "Reviewed text"
+        }
+      ]
+    }
+  ],
+  "unassigned": [
+    {
+      "record_id": "fc4a3c45dccb58e6b4cbcc6c595ef841e7f8183a0f25756da829e34ba25b541e",
+      "sha256": "34a1d4047cd616ae570923b4d0beb3f705a8bca9fce0b7938c4a8cd5bac8c179",
+      "reason": "General binary analysis"
+    },
+    {
+      "record_id": "23b372039ef866fe3236f5288f3939716f59a2acf068fe0a61113703a9070153",
+      "sha256": "5cb31c840176678673432033cdf0f225a76bf3e3aacfc405c0aea9d8bfb7904a",
+      "reason": "Coverage inventory"
+    },
+    {
+      "record_id": "a96ff040b1a163b00dbe55397d81c15e4349b19a7d9fd7560264f8af95df74a5",
+      "sha256": "fefd4b1f23c1787eeca9334134791135c1c95bd28612348d126b060876096e08",
+      "reason": "General scanner integration"
+    },
+    {
+      "record_id": "b1ff11851728d62d4d67ec6a44d2da38451c4504b06afd933a8bb4ed7835fca2",
+      "sha256": "b06b19b8a056697b00e3e8941ffd5ae85193800f7d699f7a8cd7b9c673163d99",
+      "reason": "Weakness names appear only in reference links"
+    },
+    {
+      "record_id": "6b8f271215a2ba99d41732dddf91764c311faf18ba6ceb320395473de5b6f55c",
+      "sha256": "bc441896d341002efcfaabe14dccf4b57060a56063caa6336f5d39e7c4f65206",
+      "reason": "SARIF import"
+    },
+    {
+      "record_id": "8564405a1d9b78a0344d2192ecebcaa80defbeb1d2c1c20f27f1b6c2f4f53b13",
+      "sha256": "8fe9853ee87747c336eb7a1e8a25c3407f0df3d6b65ad02a91a77671d375060c",
+      "reason": "Evaluation and benchmarking"
+    },
+    {
+      "record_id": "5ed270a5b3dcc210593fa3fe63d23f5743175ed8f53bc1ff5dcdde90e51bb216",
+      "sha256": "cce1e7834cde618297e3db5aabe9b4042724ba6aa7c701ad9aa6373951f7c5da",
+      "reason": "Standards catalog"
+    },
+    {
+      "record_id": "ad3de9a6d5a770c8e5046311083f3a919903cfe422b37c1a2546010a66db0ac3",
+      "sha256": "1c351cedc2e45f82b6d5ff7bddc9ec9acefd4c9f0ac4413c3b4a2c7087ff16ef",
+      "reason": "General knowledge management"
+    },
+    {
+      "record_id": "9c719f7ca29a64c2cef7e87b14adc68d1864cb48538a6d649a91bc44262314e9",
+      "sha256": "50a6117580571fa4d071d3b4ab61bcae232f567489565a72756e87a50280cf82",
+      "reason": "Advisory research"
+    }
+  ]
+}
