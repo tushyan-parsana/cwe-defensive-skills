@@ -1,9 +1,0 @@
-# CWE-548 — Exposure of Information Through Directory Listing
-
-[All Threatswarm assignments](../classification/Threatswarm/README.md) · [Classification index](../classification/Threatswarm/index.json) · [MITRE definition](https://cwe.mitre.org/data/definitions/548.html)
-
-All matches are inferred. Each row represents one distinct source document.
-
-| Document or record ID | Match | Source line |
-| --- | --- | ---: |
-| [report-templates](../CWE-89/mukul975--Threatswarm/report-templates/SKILL.md#L307) | Related | 307 |

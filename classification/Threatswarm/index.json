@@ -160,7 +160,7 @@
         ".claude/skills/mitre-attack/SKILL.md",
         "threatswarm-plugin/skills/mitre-attack/SKILL.md"
       ],
-      "local_path": "CWE-269/mukul975--Threatswarm/mitre-attack/SKILL.md"
+      "local_path": "CWE-269 Improper Privilege Management/mukul975--Threatswarm/mitre-attack/SKILL.md"
     },
     {
       "id": "904773eda05051221278d154f4f41f3fb79dff609638d3e8d2b02a2ec9e37220",
@@ -431,7 +431,7 @@
         ".claude/skills/report-templates/SKILL.md",
         "threatswarm-plugin/skills/report-templates/SKILL.md"
       ],
-      "local_path": "CWE-89/mukul975--Threatswarm/report-templates/SKILL.md"
+      "local_path": "CWE-89 SQL Injection/mukul975--Threatswarm/report-templates/SKILL.md"
     },
     {
       "id": "18e45d72b065d7cc009aca3bc8afa1106d81fc1914ed0bd19d2b92b33ae11e12",

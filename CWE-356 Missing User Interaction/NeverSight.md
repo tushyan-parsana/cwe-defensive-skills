@@ -1,0 +1,229 @@
+# CWE-356 · Missing user confirmation
+
+[MITRE definition](https://cwe.mitre.org/data/definitions/356.html) · [All NeverSight classifications](../classification/NeverSight/README.md)
+
+Of 207 matching source files, 185 are filed here and 19 are linked from other CWE folders. Classification data is available for 3 additional files.
+
+## Primary skills
+
+| Skill | Primary CWE | Mapping | Evidence | Line |
+| --- | --- | --- | --- | ---: |
+| [`0xdarkmatter/claude-mods/setperms`](../CWE-356%20Missing%20User%20Interaction/0xdarkmatter--claude-mods/setperms/SKILL.md) | CWE-356 | Inferred | Example | 246 |
+| [`89jobrien/steve/command-optimization`](../CWE-356%20Missing%20User%20Interaction/89jobrien--steve/command-optimization/SKILL.md) | CWE-356 | Inferred | Example | 266 |
+| [`89jobrien/steve/file-organizer`](../CWE-356%20Missing%20User%20Interaction/89jobrien--steve/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 159 |
+| [`acaprino/alfio-claude-plugins/file-organizer`](../CWE-356%20Missing%20User%20Interaction/acaprino--alfio-claude-plugins/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`acedatacloud/skills/yuque`](../CWE-356%20Missing%20User%20Interaction/acedatacloud--skills/yuque/SKILL.md) | CWE-356 | Inferred | Guidance | 8 |
+| [`adnw-vinc/hermes-nextcloud/nextcloud`](../CWE-356%20Missing%20User%20Interaction/adnw-vinc--hermes-nextcloud/nextcloud/SKILL.md) | CWE-356 | Inferred | Guidance | 343 |
+| [`afonsoft/skills/sonarqube-autofix`](../CWE-356%20Missing%20User%20Interaction/afonsoft--skills/sonarqube-autofix/SKILL.md) | CWE-356 | Inferred | Guidance | 574 |
+| [`alexdamocles/oh-story-claudecode/story-deslop`](../CWE-356%20Missing%20User%20Interaction/alexdamocles--oh-story-claudecode/story-deslop/SKILL.md) | CWE-356 | Inferred | Guidance | 32 |
+| [`alexdcd/mafia-claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/alexdcd--mafia-claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`ananddtyagi/cc-marketplace/skills-manager`](../CWE-356%20Missing%20User%20Interaction/ananddtyagi--cc-marketplace/skills-manager/SKILL.md) | CWE-356 | Inferred | Guidance | 28 |
+| [`appium/skills/xcuitest-real-device-config`](../CWE-356%20Missing%20User%20Interaction/appium--skills/xcuitest-real-device-config/SKILL.md) | CWE-356 | Inferred | Guidance | 49 |
+| [`aradotso/claude-code-skills/claude-code-system-prompts`](../CWE-356%20Missing%20User%20Interaction/aradotso--claude-code-skills/claude-code-system-prompts/SKILL.md) | CWE-356 | Inferred | Mention | 128 |
+| [`aradotso/hermes-skills/openclaw-lark-integration`](../CWE-356%20Missing%20User%20Interaction/aradotso--hermes-skills/openclaw-lark-integration/SKILL.md) | CWE-356 | Inferred | Example | 332 |
+| [`aradotso/hermes-skills/openclaw-mission-control`](../CWE-356%20Missing%20User%20Interaction/aradotso--hermes-skills/openclaw-mission-control/SKILL.md) | CWE-356 | Inferred | Example | 312 |
+| [`ashexplained/roblox-skills/roblox-admin-tools-observability`](../CWE-356%20Missing%20User%20Interaction/ashexplained--roblox-skills/roblox-admin-tools-observability/SKILL.md) | CWE-356 | Inferred | Guidance | 30 |
+| [`automindtechnologie-jpg/ultimate-skill.md/file-organizer`](../CWE-356%20Missing%20User%20Interaction/automindtechnologie-jpg--ultimate-skill.md/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 114 |
+| [`aws-samples/sample-dbmig-aidlc/db-migration-orchestrator`](../CWE-356%20Missing%20User%20Interaction/aws-samples--sample-dbmig-aidlc/db-migration-orchestrator/SKILL.md) | CWE-356 | Inferred | Guidance | 32 |
+| [`b1ithe/skills/docker-skill`](../CWE-356%20Missing%20User%20Interaction/b1ithe--skills/docker-skill/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`bahayonghang/academic-writing-skills/latex-thesis-zh`](../CWE-356%20Missing%20User%20Interaction/bahayonghang--academic-writing-skills/latex-thesis-zh/SKILL.md) | CWE-356 | Inferred | Mention | 58 |
+| [`benkoben/skills/micropython-skills`](../CWE-356%20Missing%20User%20Interaction/benkoben--skills/micropython-skills/SKILL.md) | CWE-356 | Inferred | Guidance | 237 |
+| [`berriai/litellm-skills/delete-key`](../CWE-356%20Missing%20User%20Interaction/berriai--litellm-skills/delete-key/SKILL.md) | CWE-356 | Inferred | Mention | 31 |
+| [`berriai/litellm-skills/delete-model`](../CWE-356%20Missing%20User%20Interaction/berriai--litellm-skills/delete-model/SKILL.md) | CWE-356 | Inferred | Mention | 33 |
+| [`berriai/litellm-skills/delete-org`](../CWE-356%20Missing%20User%20Interaction/berriai--litellm-skills/delete-org/SKILL.md) | CWE-356 | Inferred | Mention | 31 |
+| [`berriai/litellm-skills/delete-team`](../CWE-356%20Missing%20User%20Interaction/berriai--litellm-skills/delete-team/SKILL.md) | CWE-356 | Inferred | Mention | 31 |
+| [`berriai/litellm-skills/delete-user`](../CWE-356%20Missing%20User%20Interaction/berriai--litellm-skills/delete-user/SKILL.md) | CWE-356 | Inferred | Mention | 31 |
+| [`binjuhor/shadcn-lar/ck-ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/binjuhor--shadcn-lar/ck-ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 217 |
+| [`bitjaru/styleseed/ss-audit`](../CWE-356%20Missing%20User%20Interaction/bitjaru--styleseed/ss-audit/SKILL.md) | CWE-356 | Inferred | Guidance | 53 |
+| [`boshu2/agentops/pre-mortem`](../CWE-356%20Missing%20User%20Interaction/boshu2--agentops/pre-mortem/SKILL.md) | CWE-356 | Inferred | Guidance | 68 |
+| [`buildbetter-app/product-os/plan-ai-model-rollout`](../CWE-356%20Missing%20User%20Interaction/buildbetter-app--product-os/plan-ai-model-rollout/SKILL.md) | CWE-356 | Inferred | Guidance | 25 |
+| [`bytedance/agentkit-samples/byted-escloud`](../CWE-356%20Missing%20User%20Interaction/bytedance--agentkit-samples/byted-escloud/SKILL.md) | CWE-356 | Inferred | Guidance | 27 |
+| [`c0ng-web/codex-skill/openclaw-secret-scanning-maintainer`](../CWE-356%20Missing%20User%20Interaction/c0ng-web--codex-skill/openclaw-secret-scanning-maintainer/SKILL.md) | CWE-356 | Inferred | Mention | 233 |
+| [`caidanw/skills/design-system`](../CWE-356%20Missing%20User%20Interaction/caidanw--skills/design-system/SKILL.md) | CWE-356 | Inferred | Mention | 206 |
+| [`cat-tj/ui-ux-pro-max/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/cat-tj--ui-ux-pro-max/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`clawic/skills/alerts`](../CWE-356%20Missing%20User%20Interaction/clawic--skills/alerts/SKILL.md) | CWE-356 | Inferred | Guidance | 98 |
+| [`coder/skills/setup`](../CWE-356%20Missing%20User%20Interaction/coder--skills/setup/SKILL.md) | CWE-356 | Inferred | Mention | 65 |
+| [`codingheader/myskills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/codingheader--myskills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`commandcodeai/agent-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/commandcodeai--agent-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`compdfkit/compdf-skills/compdf-page-editor`](../CWE-356%20Missing%20User%20Interaction/compdfkit--compdf-skills/compdf-page-editor/SKILL.md) | CWE-356 | Inferred | Guidance | 27 |
+| [`composio-community/awesome-codex-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/composio-community--awesome-codex-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`composiohq/awesome-claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/composiohq--awesome-claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`composiohq/awesome-claude-skills/github-automation`](../CWE-356%20Missing%20User%20Interaction/composiohq--awesome-claude-skills/github-automation/SKILL.md) | CWE-356 | Inferred | Guidance | 193 |
+| [`composiohq/awesome-codex-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/composiohq--awesome-codex-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`crrristang726/windows-c-drive-cleanup-skill/windows-c-drive-cleanup`](../CWE-356%20Missing%20User%20Interaction/crrristang726--windows-c-drive-cleanup-skill/windows-c-drive-cleanup/SKILL.md) | CWE-356 | Inferred | Mention | 43 |
+| [`cuellarfr/design-skills/design-critique`](../CWE-356%20Missing%20User%20Interaction/cuellarfr--design-skills/design-critique/SKILL.md) | CWE-356 | Inferred | Guidance | 497 |
+| [`daleseo/git-skills/git-recovery`](../CWE-356%20Missing%20User%20Interaction/daleseo--git-skills/git-recovery/SKILL.md) | CWE-356 | Inferred | Example | 441 |
+| [`darkmatter/skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/darkmatter--skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 220 |
+| [`darrenhinde/openagentscontrol/context-manager`](../CWE-356%20Missing%20User%20Interaction/darrenhinde--openagentscontrol/context-manager/SKILL.md) | CWE-356 | Inferred | Mention | 452 |
+| [`davepoon/buildwithclaude/file-organizer`](../CWE-356%20Missing%20User%20Interaction/davepoon--buildwithclaude/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 149 |
+| [`dembrandt/dembrandt-skills/status-colors-and-errors`](../CWE-356%20Missing%20User%20Interaction/dembrandt--dembrandt-skills/status-colors-and-errors/SKILL.md) | CWE-356 | Inferred | Guidance | 142 |
+| [`dodatech/approved-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/dodatech--approved-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`ekasc/skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/ekasc--skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`envhaven/envhaven/use-whatsapp`](../CWE-356%20Missing%20User%20Interaction/envhaven--envhaven/use-whatsapp/SKILL.md) | CWE-356 | Inferred | Guidance | 27 |
+| [`everything-ok/next-token/hui-constraints`](../CWE-356%20Missing%20User%20Interaction/everything-ok--next-token/hui-constraints/SKILL.md) | CWE-356 | Inferred | Mention | 60 |
+| [`factorial-io/skills/phabalicious`](../CWE-356%20Missing%20User%20Interaction/factorial-io--skills/phabalicious/SKILL.md) | CWE-356 | Inferred | Description | 3 |
+| [`fellipeutaka/leon/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/fellipeutaka--leon/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`flexoid/ticktick-cli/ticktick-cli`](../CWE-356%20Missing%20User%20Interaction/flexoid--ticktick-cli/ticktick-cli/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`forward-future/loop-library/loop-library`](../CWE-356%20Missing%20User%20Interaction/forward-future--loop-library/loop-library/SKILL.md) | CWE-356 | Inferred | Guidance | 154 |
+| [`forward-future/loop-library/loopy`](../CWE-356%20Missing%20User%20Interaction/forward-future--loop-library/loopy/SKILL.md) | CWE-356 | Inferred | Guidance | 197 |
+| [`forward-future/loopy/loop-library`](../CWE-356%20Missing%20User%20Interaction/forward-future--loopy/loop-library/SKILL.md) | CWE-356 | Inferred | Guidance | 230 |
+| [`forward-future/loopy/loopy`](../CWE-356%20Missing%20User%20Interaction/forward-future--loopy/loopy/SKILL.md) | CWE-356 | Inferred | Guidance | 197 |
+| [`frostfoe7/rdz/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/frostfoe7--rdz/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`gocallum/nextjs16-agent-skills/ai-sdk-6-skills`](../CWE-356%20Missing%20User%20Interaction/gocallum--nextjs16-agent-skills/ai-sdk-6-skills/SKILL.md) | CWE-356 | Inferred | Mention | 55 |
+| [`grand151/awesome-opencode-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/grand151--awesome-opencode-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`gtrabanco/agentic-workflow/review-design`](../CWE-356%20Missing%20User%20Interaction/gtrabanco--agentic-workflow/review-design/SKILL.md) | CWE-356 | Inferred | Guidance | 35 |
+| [`guanyang/open-agent-hub/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/guanyang--open-agent-hub/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`hainamchung/agent-assistant/file-organizer`](../CWE-356%20Missing%20User%20Interaction/hainamchung--agent-assistant/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`halqme/skills/perform-safely`](../CWE-356%20Missing%20User%20Interaction/halqme--skills/perform-safely/SKILL.md) | CWE-356 | Inferred | Guidance | 10 |
+| [`heriki/oh-story-codex/story-deslop`](../CWE-356%20Missing%20User%20Interaction/heriki--oh-story-codex/story-deslop/SKILL.md) | CWE-356 | Inferred | Guidance | 29 |
+| [`huminglong/my_claude_skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/huminglong--my_claude_skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`ideacco/baoyu-skills-openclaw/baoyu-post-to-wechat`](../CWE-356%20Missing%20User%20Interaction/ideacco--baoyu-skills-openclaw/baoyu-post-to-wechat/SKILL.md) | CWE-356 | Inferred | Guidance | 417 |
+| [`iliaal/ai-skills/agent-native-architecture`](../CWE-356%20Missing%20User%20Interaction/iliaal--ai-skills/agent-native-architecture/SKILL.md) | CWE-356 | Inferred | Guidance | 113 |
+| [`infrasity-labs/dev-gtm-claude-skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/infrasity-labs--dev-gtm-claude-skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`insight68/skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/insight68--skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 152 |
+| [`jackjin1997/clawforge/deep-agents-orchestration`](../CWE-356%20Missing%20User%20Interaction/jackjin1997--clawforge/deep-agents-orchestration/SKILL.md) | CWE-356 | Inferred | Guidance | 11 |
+| [`jackjin1997/clawforge/framework-selection`](../CWE-356%20Missing%20User%20Interaction/jackjin1997--clawforge/framework-selection/SKILL.md) | CWE-356 | Inferred | Mention | 112 |
+| [`jamesrochabrun/skills/apple-hig-designer`](../CWE-356%20Missing%20User%20Interaction/jamesrochabrun--skills/apple-hig-designer/SKILL.md) | CWE-356 | Inferred | Guidance | 242 |
+| [`jasonkneen/housekeeping-skill/housekeeping`](../CWE-356%20Missing%20User%20Interaction/jasonkneen--housekeeping-skill/housekeeping/SKILL.md) | CWE-356 | Inferred | Guidance | 192 |
+| [`jezweb/claude-skills/ai-sdk-core`](../CWE-356%20Missing%20User%20Interaction/jezweb--claude-skills/ai-sdk-core/SKILL.md) | CWE-356 | Inferred | Guidance | 134 |
+| [`joe-qai/qa-skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/joe-qai--qa-skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`johnie/skills/wp-cli`](../CWE-356%20Missing%20User%20Interaction/johnie--skills/wp-cli/SKILL.md) | CWE-356 | Inferred | Heading | 41 |
+| [`jonatangs777/ai-skill-agent-control-deck-2026/automation-automation-risk-controls-skill-2026`](../CWE-356%20Missing%20User%20Interaction/jonatangs777--ai-skill-agent-control-deck-2026/automation-automation-risk-controls-skill-2026/SKILL.md) | CWE-356 | Inferred | Section | 50 |
+| [`jonatangs777/ai-skill-agent-control-deck-2026/mathematics-formal-verification-mathematics-skill-2026`](../CWE-356%20Missing%20User%20Interaction/jonatangs777--ai-skill-agent-control-deck-2026/mathematics-formal-verification-mathematics-skill-2026/SKILL.md) | CWE-356 | Inferred | Section | 50 |
+| [`jonatangs777/ai-skill-agent-control-deck-2026/programming-type-system-driven-design-skill-2026`](../CWE-356%20Missing%20User%20Interaction/jonatangs777--ai-skill-agent-control-deck-2026/programming-type-system-driven-design-skill-2026/SKILL.md) | CWE-356 | Inferred | Section | 50 |
+| [`jonatangs777/ai-skill-agent-control-deck-2026/robotics-ethical-robotic-deployment-skill-2026`](../CWE-356%20Missing%20User%20Interaction/jonatangs777--ai-skill-agent-control-deck-2026/robotics-ethical-robotic-deployment-skill-2026/SKILL.md) | CWE-356 | Inferred | Section | 50 |
+| [`jpropato/siba/file-organizer`](../CWE-356%20Missing%20User%20Interaction/jpropato--siba/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 114 |
+| [`jst-well-dan/skill-box/file-organizer`](../CWE-356%20Missing%20User%20Interaction/jst-well-dan--skill-box/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`julianobarbosa/claude-code-skills/tldr`](../CWE-356%20Missing%20User%20Interaction/julianobarbosa--claude-code-skills/tldr/SKILL.md) | CWE-356 | Inferred | Mention | 118 |
+| [`julianromli/ai-skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/julianromli--ai-skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`kastalien-research/thoughtbox-dot-claude/mcp-client-builder`](../CWE-356%20Missing%20User%20Interaction/kastalien-research--thoughtbox-dot-claude/mcp-client-builder/SKILL.md) | CWE-356 | Inferred | Example | 369 |
+| [`kelvinz/cobb/commit`](../CWE-356%20Missing%20User%20Interaction/kelvinz--cobb/commit/SKILL.md) | CWE-356 | Inferred | Guidance | 29 |
+| [`kilo-org/kilo-marketplace/collibra-chip`](../CWE-356%20Missing%20User%20Interaction/kilo-org--kilo-marketplace/collibra-chip/SKILL.md) | CWE-356 | Inferred | Mention | 50 |
+| [`kilo-org/kilo-marketplace/hadoop`](../CWE-356%20Missing%20User%20Interaction/kilo-org--kilo-marketplace/hadoop/SKILL.md) | CWE-356 | Inferred | Guidance | 206 |
+| [`kilo-org/kilo-marketplace/mysql`](../CWE-356%20Missing%20User%20Interaction/kilo-org--kilo-marketplace/mysql/SKILL.md) | CWE-356 | Inferred | Section | 94 |
+| [`koubos/ui-ux-pro-max/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/koubos--ui-ux-pro-max/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`kyldvs/setup/work-with-justfiles`](../CWE-356%20Missing%20User%20Interaction/kyldvs--setup/work-with-justfiles/SKILL.md) | CWE-356 | Inferred | Guidance | 212 |
+| [`langbaseinc/agent-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/langbaseinc--agent-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`langchain-ai/deepagentsjs/file-organizer`](../CWE-356%20Missing%20User%20Interaction/langchain-ai--deepagentsjs/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 71 |
+| [`langchain-ai/langchain-skills/deep-agents-orchestration`](../CWE-356%20Missing%20User%20Interaction/langchain-ai--langchain-skills/deep-agents-orchestration/SKILL.md) | CWE-356 | Inferred | Guidance | 11 |
+| [`langchain-ai/langchain-skills/framework-selection`](../CWE-356%20Missing%20User%20Interaction/langchain-ai--langchain-skills/framework-selection/SKILL.md) | CWE-356 | Inferred | Mention | 112 |
+| [`laststance/skills/git`](../CWE-356%20Missing%20User%20Interaction/laststance--skills/git/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`lunchpaillola/pipa-skills/pipa-follow-up-reminders`](../CWE-356%20Missing%20User%20Interaction/lunchpaillola--pipa-skills/pipa-follow-up-reminders/SKILL.md) | CWE-356 | Inferred | Guidance | 181 |
+| [`lvtd-llc/skills/calibredb`](../CWE-356%20Missing%20User%20Interaction/lvtd-llc--skills/calibredb/SKILL.md) | CWE-356 | Inferred | Mention | 44 |
+| [`magnus919/agent-skills/kubernetes`](../CWE-356%20Missing%20User%20Interaction/magnus919--agent-skills/kubernetes/SKILL.md) | CWE-356 | Inferred | Guidance | 22 |
+| [`majiayu000/claude-skill-registry/file-organizer`](../CWE-356%20Missing%20User%20Interaction/majiayu000--claude-skill-registry/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`masriyan/claude-code-cybersecurity-skill/11-csoc-automation`](../CWE-356%20Missing%20User%20Interaction/masriyan--claude-code-cybersecurity-skill/11-csoc-automation/SKILL.md) | CWE-356 | Inferred | Example | 484 |
+| [`megastep/codex-skills/axiom-app-intents-ref`](../CWE-356%20Missing%20User%20Interaction/megastep--codex-skills/axiom-app-intents-ref/SKILL.md) | CWE-356 | Inferred | Example | 428 |
+| [`megastep/codex-skills/code-documenter`](../CWE-356%20Missing%20User%20Interaction/megastep--codex-skills/code-documenter/SKILL.md) | CWE-356 | Inferred | Guidance | 85 |
+| [`mercatorproj/documentation-governance/documentation-governance`](../CWE-356%20Missing%20User%20Interaction/mercatorproj--documentation-governance/documentation-governance/SKILL.md) | CWE-356 | Inferred | Mention | 29 |
+| [`microck/ordinary-claude-skills/claudisms`](../CWE-356%20Missing%20User%20Interaction/microck--ordinary-claude-skills/claudisms/SKILL.md) | CWE-356 | Inferred | Mention | 36 |
+| [`microck/ordinary-claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/microck--ordinary-claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`microsoft/amplifier-bundle-skills/skillify`](../CWE-356%20Missing%20User%20Interaction/microsoft--amplifier-bundle-skills/skillify/SKILL.md) | CWE-356 | Inferred | Guidance | 105 |
+| [`minhtri2710/skills/llm-trust-boundary`](../CWE-356%20Missing%20User%20Interaction/minhtri2710--skills/llm-trust-boundary/SKILL.md) | CWE-356 | Inferred | Guidance | 45 |
+| [`nagyvikt/vercel-design-skill/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/nagyvikt--vercel-design-skill/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`nannaolympicbroadcast/embeddeddevagentskill/embedded-dev-antigravity`](../CWE-356%20Missing%20User%20Interaction/nannaolympicbroadcast--embeddeddevagentskill/embedded-dev-antigravity/SKILL.md) | CWE-356 | Inferred | Guidance | 250 |
+| [`neodejack/skills/writing-justfiles`](../CWE-356%20Missing%20User%20Interaction/neodejack--skills/writing-justfiles/SKILL.md) | CWE-356 | Inferred | Example | 100 |
+| [`nikhilmaddirala/gtd-cc/gh-subtrees`](../CWE-356%20Missing%20User%20Interaction/nikhilmaddirala--gtd-cc/gh-subtrees/SKILL.md) | CWE-356 | Inferred | Guidance | 56 |
+| [`nikhilmaddirala/gtd-cc/gh-tasks`](../CWE-356%20Missing%20User%20Interaction/nikhilmaddirala--gtd-cc/gh-tasks/SKILL.md) | CWE-356 | Inferred | Guidance | 96 |
+| [`nikiskaarup/skills/umbraco-mcp-dev-ops-headless`](../CWE-356%20Missing%20User%20Interaction/nikiskaarup--skills/umbraco-mcp-dev-ops-headless/SKILL.md) | CWE-356 | Inferred | Guidance | 43 |
+| [`njacknot/oh-story/story-deslop`](../CWE-356%20Missing%20User%20Interaction/njacknot--oh-story/story-deslop/SKILL.md) | CWE-356 | Inferred | Guidance | 32 |
+| [`notque/claude-code-toolkit/batch-editor`](../CWE-356%20Missing%20User%20Interaction/notque--claude-code-toolkit/batch-editor/SKILL.md) | CWE-356 | Inferred | Guidance | 32 |
+| [`notque/claude-code-toolkit/image-auditor`](../CWE-356%20Missing%20User%20Interaction/notque--claude-code-toolkit/image-auditor/SKILL.md) | CWE-356 | Inferred | Guidance | 59 |
+| [`oceanbase/oceanbase-skills/oceanbase-deploy`](../CWE-356%20Missing%20User%20Interaction/oceanbase--oceanbase-skills/oceanbase-deploy/SKILL.md) | CWE-356 | Inferred | Guidance | 47 |
+| [`oimiragieo/agent-studio/sentry-monitoring`](../CWE-356%20Missing%20User%20Interaction/oimiragieo--agent-studio/sentry-monitoring/SKILL.md) | CWE-356 | Inferred | Guidance | 11 |
+| [`oimiragieo/agent-studio/smart-revert`](../CWE-356%20Missing%20User%20Interaction/oimiragieo--agent-studio/smart-revert/SKILL.md) | CWE-356 | Inferred | Guidance | 10 |
+| [`okou-ai/okou-skills/agentphone`](../CWE-356%20Missing%20User%20Interaction/okou-ai--okou-skills/agentphone/SKILL.md) | CWE-356 | Inferred | Heading | 181 |
+| [`okx/onchainos-skills/okx-mcp-services`](../CWE-356%20Missing%20User%20Interaction/okx--onchainos-skills/okx-mcp-services/SKILL.md) | CWE-356 | Inferred | Mention | 57 |
+| [`onfloukimson/devkimson-skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/onfloukimson--devkimson-skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`op7418/dsh-guizang-design/humanizer-zh`](../CWE-356%20Missing%20User%20Interaction/op7418--dsh-guizang-design/humanizer-zh/SKILL.md) | CWE-356 | Inferred | Guidance | 106 |
+| [`openakita/openakita/github-automation`](../CWE-356%20Missing%20User%20Interaction/openakita--openakita/github-automation/SKILL.md) | CWE-356 | Inferred | Guidance | 197 |
+| [`ovachiever/droid-tings/file-organizer`](../CWE-356%20Missing%20User%20Interaction/ovachiever--droid-tings/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`pageai-pro/ralph-loop/mysql`](../CWE-356%20Missing%20User%20Interaction/pageai-pro--ralph-loop/mysql/SKILL.md) | CWE-356 | Inferred | Section | 81 |
+| [`petekp/agent-skills/interaction-design`](../CWE-356%20Missing%20User%20Interaction/petekp--agent-skills/interaction-design/SKILL.md) | CWE-356 | Inferred | Mention | 128 |
+| [`petekp/claude-code-setup/interaction-design`](../CWE-356%20Missing%20User%20Interaction/petekp--claude-code-setup/interaction-design/SKILL.md) | CWE-356 | Inferred | Mention | 128 |
+| [`petekp/claude-skills/interaction-design`](../CWE-356%20Missing%20User%20Interaction/petekp--claude-skills/interaction-design/SKILL.md) | CWE-356 | Inferred | Mention | 128 |
+| [`peterbamuhigire/skills-web-dev/ai-agents-tools`](../CWE-356%20Missing%20User%20Interaction/peterbamuhigire--skills-web-dev/ai-agents-tools/SKILL.md) | CWE-356 | Inferred | Guidance | 69 |
+| [`planetscale/database-skills/mysql`](../CWE-356%20Missing%20User%20Interaction/planetscale--database-skills/mysql/SKILL.md) | CWE-356 | Inferred | Section | 81 |
+| [`plurigrid/asi/file-organizer`](../CWE-356%20Missing%20User%20Interaction/plurigrid--asi/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 153 |
+| [`poletron/custom-rules/file-organizer`](../CWE-356%20Missing%20User%20Interaction/poletron--custom-rules/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 117 |
+| [`prat011/awesome-llm-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/prat011--awesome-llm-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`prorise-cool/claude-code-multi-agent/file-organizer`](../CWE-356%20Missing%20User%20Interaction/prorise-cool--claude-code-multi-agent/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`prorise-cool/prorise-claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/prorise-cool--prorise-claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`proxymanapp/proxyman-skill.md/proxyman-cli`](../CWE-356%20Missing%20User%20Interaction/proxymanapp--proxyman-skill.md/proxyman-cli/SKILL.md) | CWE-356 | Inferred | Mention | 38 |
+| [`qin1473692580-ux/oh-story-claudecode/story-deslop`](../CWE-356%20Missing%20User%20Interaction/qin1473692580-ux--oh-story-claudecode/story-deslop/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`qodex-ai/ai-agent-skills/data-organization-system`](../CWE-356%20Missing%20User%20Interaction/qodex-ai--ai-agent-skills/data-organization-system/SKILL.md) | CWE-356 | Inferred | Guidance | 149 |
+| [`questnova502/claude-skills-sync/file-organizer`](../CWE-356%20Missing%20User%20Interaction/questnova502--claude-skills-sync/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`richhemsley3/claude-design-skills/design-critique`](../CWE-356%20Missing%20User%20Interaction/richhemsley3--claude-design-skills/design-critique/SKILL.md) | CWE-356 | Inferred | Guidance | 209 |
+| [`rodrigobranas/iadevt6_4/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/rodrigobranas--iadevt6_4/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`roerohan/skills/frontend-design`](../CWE-356%20Missing%20User%20Interaction/roerohan--skills/frontend-design/SKILL.md) | CWE-356 | Inferred | Guidance | 96 |
+| [`rolemodel/rolemodel-skills/usability-heuristics`](../CWE-356%20Missing%20User%20Interaction/rolemodel--rolemodel-skills/usability-heuristics/SKILL.md) | CWE-356 | Inferred | Guidance | 108 |
+| [`salemaziel/ticktick-cli-for-agents/ticktick-cli`](../CWE-356%20Missing%20User%20Interaction/salemaziel--ticktick-cli-for-agents/ticktick-cli/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`scchearn/loam/loam-starting`](../CWE-356%20Missing%20User%20Interaction/scchearn--loam/loam-starting/SKILL.md) | CWE-356 | Inferred | Guidance | 117 |
+| [`sebas-aikon-intelligence/antigravity-awesome-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/sebas-aikon-intelligence--antigravity-awesome-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 114 |
+| [`sergekostenchuk/ui-ux-agent-skill-system/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/sergekostenchuk--ui-ux-agent-skill-system/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`sickn33/agentic-awesome-skills/autonomous-agents`](../CWE-356%20Missing%20User%20Interaction/sickn33--agentic-awesome-skills/autonomous-agents/SKILL.md) | CWE-356 | Inferred | Heading | 829 |
+| [`sickn33/agentic-awesome-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/sickn33--agentic-awesome-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 117 |
+| [`sickn33/antigravity-awesome-skills/agentphone`](../CWE-356%20Missing%20User%20Interaction/sickn33--antigravity-awesome-skills/agentphone/SKILL.md) | CWE-356 | Inferred | Heading | 204 |
+| [`sickn33/antigravity-awesome-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/sickn33--antigravity-awesome-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 114 |
+| [`sickn33/antigravity-awesome-skills/github-automation`](../CWE-356%20Missing%20User%20Interaction/sickn33--antigravity-awesome-skills/github-automation/SKILL.md) | CWE-356 | Inferred | Guidance | 193 |
+| [`skillcreatorai/ai-agent-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/skillcreatorai--ai-agent-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`skillcreatorai/awesome-agent-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/skillcreatorai--awesome-agent-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`spiosifidis/my-claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/spiosifidis--my-claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`starchild-ai-agent/official-skills/project-design`](../CWE-356%20Missing%20User%20Interaction/starchild-ai-agent--official-skills/project-design/SKILL.md) | CWE-356 | Inferred | Mention | 354 |
+| [`steipete/clawdis/openclaw-secret-scanning-maintainer`](../CWE-356%20Missing%20User%20Interaction/steipete--clawdis/openclaw-secret-scanning-maintainer/SKILL.md) | CWE-356 | Inferred | Mention | 198 |
+| [`stripe/link-cli/link-balance`](../CWE-356%20Missing%20User%20Interaction/stripe--link-cli/link-balance/SKILL.md) | CWE-356 | Inferred | Mention | 72 |
+| [`stripe/purl/pay-for-http-request`](../CWE-356%20Missing%20User%20Interaction/stripe--purl/pay-for-http-request/SKILL.md) | CWE-356 | Inferred | Heading | 148 |
+| [`sundial-org/awesome-openclaw-skills/digital-ocean`](../CWE-356%20Missing%20User%20Interaction/sundial-org--awesome-openclaw-skills/digital-ocean/SKILL.md) | CWE-356 | Inferred | Guidance | 92 |
+| [`sundial-org/awesome-openclaw-skills/postgres`](../CWE-356%20Missing%20User%20Interaction/sundial-org--awesome-openclaw-skills/postgres/SKILL.md) | CWE-356 | Inferred | Guidance | 43 |
+| [`tanuj0071/opencode-skills/ui-ux-pro-max`](../CWE-356%20Missing%20User%20Interaction/tanuj0071--opencode-skills/ui-ux-pro-max/SKILL.md) | CWE-356 | Inferred | Mention | 214 |
+| [`tkolleh/skills/jira`](../CWE-356%20Missing%20User%20Interaction/tkolleh--skills/jira/SKILL.md) | CWE-356 | Inferred | Mention | 67 |
+| [`tribblesz/fileorganize/file-organizer`](../CWE-356%20Missing%20User%20Interaction/tribblesz--fileorganize/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 118 |
+| [`truefoundry/tfy-agent-skills/access-tokens`](../CWE-356%20Missing%20User%20Interaction/truefoundry--tfy-agent-skills/access-tokens/SKILL.md) | CWE-356 | Inferred | Mention | 104 |
+| [`tumf/skills/agentic-cli-design`](../CWE-356%20Missing%20User%20Interaction/tumf--skills/agentic-cli-design/SKILL.md) | CWE-356 | Inferred | Guidance | 68 |
+| [`vimukthirajapaksha/agent-skills/set-up-wso2-open-banking`](../CWE-356%20Missing%20User%20Interaction/vimukthirajapaksha--agent-skills/set-up-wso2-open-banking/SKILL.md) | CWE-356 | Inferred | Section | 24 |
+| [`volcengine/ark-cli/arkcli-custommodel`](../CWE-356%20Missing%20User%20Interaction/volcengine--ark-cli/arkcli-custommodel/SKILL.md) | CWE-356 | Inferred | Guidance | 15 |
+| [`wecomteam/wecom-cli/wecomcli-edit-todo`](../CWE-356%20Missing%20User%20Interaction/wecomteam--wecom-cli/wecomcli-edit-todo/SKILL.md) | CWE-356 | Inferred | Guidance | 217 |
+| [`wecomteam/wecom-cli/wecomcli-todo`](../CWE-356%20Missing%20User%20Interaction/wecomteam--wecom-cli/wecomcli-todo/SKILL.md) | CWE-356 | Inferred | Guidance | 350 |
+| [`wyattowalsh/agents/agent-runtime-governance`](../CWE-356%20Missing%20User%20Interaction/wyattowalsh--agents/agent-runtime-governance/SKILL.md) | CWE-356 | Inferred | Guidance | 137 |
+| [`wyattowalsh/agents/nerdbot`](../CWE-356%20Missing%20User%20Interaction/wyattowalsh--agents/nerdbot/SKILL.md) | CWE-356 | Inferred | Guidance | 145 |
+| [`xfstudio/skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/xfstudio--skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 114 |
+| [`yonkoo11/frontend-design-skills/frontend-design`](../CWE-356%20Missing%20User%20Interaction/yonkoo11--frontend-design-skills/frontend-design/SKILL.md) | CWE-356 | Inferred | Guidance | 290 |
+| [`yousufjoyian/claude-skills/file-organizer`](../CWE-356%20Missing%20User%20Interaction/yousufjoyian--claude-skills/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+| [`zenstory-ai/oh-story-claudecode/story-deslop`](../CWE-356%20Missing%20User%20Interaction/zenstory-ai--oh-story-claudecode/story-deslop/SKILL.md) | CWE-356 | Inferred | Guidance | 31 |
+| [`zixun-github/aisdlc/spec-pack-abandon`](../CWE-356%20Missing%20User%20Interaction/zixun-github--aisdlc/spec-pack-abandon/SKILL.md) | CWE-356 | Inferred | Guidance | 10 |
+| [`zouloux/agentic-workflow/directives`](../CWE-356%20Missing%20User%20Interaction/zouloux--agentic-workflow/directives/SKILL.md) | CWE-356 | Inferred | Guidance | 64 |
+| [`zpankz/mcp-skillset/file-organizer`](../CWE-356%20Missing%20User%20Interaction/zpankz--mcp-skillset/file-organizer/SKILL.md) | CWE-356 | Inferred | Guidance | 148 |
+
+## Related skills
+
+| Skill | Primary CWE | Mapping | Evidence | Line |
+| --- | --- | --- | --- | ---: |
+| [`howells/arc/letsgo`](../CWE-1004%20Missing%20HttpOnly%20Cookie%20Flag/howells--arc/letsgo/SKILL.md) | CWE-1004 | Inferred | Guidance | 539 |
+| [`changxubo/agentscope-python/agentscope`](../CWE-1427%20Prompt%20Injection/changxubo--agentscope-python/agentscope/SKILL.md) | CWE-1427 | Inferred | Mention | 444 |
+| [`chenchen913/maoke-skills/skill-evaluator`](../CWE-1427%20Prompt%20Injection/chenchen913--maoke-skills/skill-evaluator/SKILL.md) | CWE-1427 | Inferred | Guidance | 156 |
+| [`ivanfilhoz/dotenc/dotenc`](../CWE-1427%20Prompt%20Injection/ivanfilhoz--dotenc/dotenc/SKILL.md) | CWE-1427 | Inferred | Section | 22 |
+| [`mastepanoski/claude-skills/owasp-llm-top10`](../CWE-1427%20Prompt%20Injection/mastepanoski--claude-skills/owasp-llm-top10/SKILL.md) | CWE-1427 | Inferred | Guidance | 226 |
+| [`oimiragieo/agent-studio/computer-use`](../CWE-1427%20Prompt%20Injection/oimiragieo--agent-studio/computer-use/SKILL.md) | CWE-1427 | Inferred | Guidance | 465 |
+| [`sharpdeveye/maestro/guard`](../CWE-1427%20Prompt%20Injection/sharpdeveye--maestro/guard/SKILL.md) | CWE-1427 | Inferred | Guidance | 84 |
+| [`violabg/dev-recruit/ai-integration`](../CWE-201%20Sensitive%20Data%20in%20Sent%20Messages/violabg--dev-recruit/ai-integration/SKILL.md) | CWE-201 | Inferred | Guidance | 179 |
+| [`simota/agent-skills/palette`](../CWE-362%20Race%20Condition/simota--agent-skills/palette/SKILL.md) | CWE-362 | Inferred | Example | 635 |
+| [`agents-inc/skills/ai-patterns-tool-use-patterns`](../CWE-390%20Ignored%20Error/agents-inc--skills/ai-patterns-tool-use-patterns/SKILL.md) | CWE-390 | Inferred | Guidance | 83 |
+| [`goldsky-io/goldsky-agent/subgraph-doctor`](../CWE-476%20NULL%20Pointer%20Dereference/goldsky-io--goldsky-agent/subgraph-doctor/SKILL.md) | CWE-476 | Inferred | Mention | 217 |
+| [`selimerunkut/opencode-unified-security-skill/unified-security`](../CWE-502%20Insecure%20Deserialization/selimerunkut--opencode-unified-security-skill/unified-security/SKILL.md) | CWE-502 | Inferred | Guidance | 133 |
+| [`aradotso/codex-skills/codexguide-reference`](../CWE-540%20Sensitive%20Data%20in%20Source%20Code/aradotso--codex-skills/codexguide-reference/SKILL.md) | CWE-540 | Inferred | Example | 207 |
+| [`contentstack/contentstack-agent-skills/cms-localization`](../CWE-798%20Hardcoded%20Credentials/contentstack--contentstack-agent-skills/cms-localization/SKILL.md) | CWE-798 | Inferred | Guidance | 76 |
+| [`lunchpaillola/pipa-skills/pipa-triggers`](../CWE-798%20Hardcoded%20Credentials/lunchpaillola--pipa-skills/pipa-triggers/SKILL.md) | CWE-798 | Inferred | Mention | 251 |
+| [`howells/arc/audit`](../CWE-799%20Improper%20Interaction%20Frequency%20Control/howells--arc/audit/SKILL.md) | CWE-799 | Inferred | Guidance | 121 |
+| [`jezweb/claude-skills/elevenlabs-agents`](../CWE-835%20Infinite%20Loop/jezweb--claude-skills/elevenlabs-agents/SKILL.md) | CWE-835 | Inferred | Guidance | 1262 |
+| [`vektorisma/engineering-agent-skills/security-and-hardening`](../CWE-918%20SSRF/vektorisma--engineering-agent-skills/security-and-hardening/SKILL.md) | CWE-918 | Inferred | Guidance | 384 |
+| [`vinvcn/addyosmani-agent-skills-zh/security-and-hardening`](../CWE-918%20SSRF/vinvcn--addyosmani-agent-skills-zh/security-and-hardening/SKILL.md) | CWE-918 | Inferred | Example | 470 |
+
+## Classification only
+
+These entries retain their topic assignments. The [index](../classification/NeverSight/index.json) contains the full record IDs and mapping evidence types.
+
+| Record ID prefix | Primary CWE | Mapping | Evidence | Reason |
+| --- | --- | --- | --- | --- |
+| `baa87d00f01e0197` | CWE-1427 | Inferred | Example | content review |
+| `d1984e556e72c79f` | CWE-1427 | Inferred | Guidance | content review |
+| `1278433db1ce2549` | CWE-1427 | Inferred | Guidance | content review |
