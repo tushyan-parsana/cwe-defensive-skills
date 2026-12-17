@@ -1,0 +1,742 @@
+{
+  "repository": "hardw00t/ai-security-arsenal",
+  "commit": "a1a68f7010a9c97b22336dcbcfde539c492a7109",
+  "existing_commit": "1ee0bbbaedf732262187a7f194bd3753f3d1bce0",
+  "scope": "All tracked SKILL.md and SKILLS.md filenames, case insensitive, including the repository root",
+  "taxonomy": "MITRE CWE 5.1",
+  "record_id": "SHA-256 of the exact UTF-8 repository-relative source path",
+  "summary": {
+    "scanned": 12,
+    "classified": 12,
+    "explicit": 0,
+    "inferred": 12,
+    "unmapped": 0,
+    "published": 0,
+    "reused": 0,
+    "identical": 0,
+    "same_body": 0,
+    "classification_only": 12,
+    "prior_versions": 3,
+    "primary_cwes": 10,
+    "all_cwes": 37,
+    "assignments": 61
+  },
+  "topics": {
+    "CWE-22": {
+      "folder": "CWE-22 Path Traversal",
+      "label": "Improper Limitation of a Pathname to a Restricted Directory",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-78": {
+      "folder": "CWE-78 OS Command Injection",
+      "label": "Improper Neutralization of Special Elements used in an OS Command",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-79": {
+      "folder": "CWE-79 XSS",
+      "label": "Improper Neutralization of Input During Web Page Generation",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-89": {
+      "folder": "CWE-89 SQL Injection",
+      "label": "Improper Neutralization of Special Elements used in an SQL Command",
+      "primary": 2,
+      "total": 4
+    },
+    "CWE-93": {
+      "folder": "CWE-93 CRLF Injection",
+      "label": "Improper Neutralization of CRLF Sequences",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-200": {
+      "folder": "CWE-200 Sensitive Information Exposure",
+      "label": "Exposure of Sensitive Information to an Unauthorized Actor",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-250": {
+      "folder": "CWE-250 Unnecessary Privileges",
+      "label": "Execution with Unnecessary Privileges",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-269": {
+      "folder": "CWE-269 Improper Privilege Management",
+      "label": "Improper Privilege Management",
+      "primary": 2,
+      "total": 4
+    },
+    "CWE-285": {
+      "folder": "CWE-285 Improper Authorization",
+      "label": "Improper Authorization",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-287": {
+      "folder": "CWE-287 Improper Authentication",
+      "label": "Improper Authentication",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-307": {
+      "folder": "CWE-307 Excessive Authentication Attempts",
+      "label": "Improper Restriction of Excessive Authentication Attempts",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-312": {
+      "folder": "CWE-312 Cleartext Storage",
+      "label": "Cleartext Storage of Sensitive Information",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-321": {
+      "folder": "CWE-321 Hardcoded Cryptographic Key",
+      "label": "Use of Hard-coded Cryptographic Key",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-327": {
+      "folder": "CWE-327 Weak Cryptographic Algorithm",
+      "label": "Use of a Broken or Risky Cryptographic Algorithm",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-347": {
+      "folder": "CWE-347 Improper Signature Verification",
+      "label": "Improper Verification of Cryptographic Signature",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-352": {
+      "folder": "CWE-352 CSRF",
+      "label": "Cross-Site Request Forgery",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-362": {
+      "folder": "CWE-362 Race Condition",
+      "label": "Concurrent Execution using Shared Resource with Improper Synchronization",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-400": {
+      "folder": "CWE-400 Resource Exhaustion",
+      "label": "Uncontrolled Resource Consumption",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-444": {
+      "folder": "CWE-444 HTTP Request Smuggling",
+      "label": "Inconsistent Interpretation of HTTP Requests",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-501": {
+      "folder": "CWE-501 Trust Boundary Violation",
+      "label": "Trust Boundary Violation",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-522": {
+      "folder": "CWE-522 Insufficient Credential Protection",
+      "label": "Insufficiently Protected Credentials",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-611": {
+      "folder": "CWE-611 XXE",
+      "label": "Improper Restriction of XML External Entity Reference",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-639": {
+      "folder": "CWE-639 IDOR",
+      "label": "Authorization Bypass Through User-Controlled Key",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-653": {
+      "folder": "CWE-653 Improper Isolation",
+      "label": "Improper Isolation or Compartmentalization",
+      "primary": 1,
+      "total": 2
+    },
+    "CWE-668": {
+      "folder": "CWE-668 Exposure to the Wrong Sphere",
+      "label": "Exposure of Resource to Wrong Sphere",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-732": {
+      "folder": "CWE-732 Incorrect Resource Permissions",
+      "label": "Incorrect Permission Assignment for Critical Resource",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-798": {
+      "folder": "CWE-798 Hardcoded Credentials",
+      "label": "Use of Hard-coded Credentials",
+      "primary": 1,
+      "total": 3
+    },
+    "CWE-829": {
+      "folder": "CWE-829 Untrusted Functionality Inclusion",
+      "label": "Inclusion of Functionality from Untrusted Control Sphere",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-841": {
+      "folder": "CWE-841 Improper Workflow Enforcement",
+      "label": "Improper Enforcement of Behavioral Workflow",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-915": {
+      "folder": "CWE-915 Mass Assignment",
+      "label": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+      "primary": 0,
+      "total": 2
+    },
+    "CWE-918": {
+      "folder": "CWE-918 SSRF",
+      "label": "Server-Side Request Forgery",
+      "primary": 0,
+      "total": 4
+    },
+    "CWE-943": {
+      "folder": "CWE-943 Data Query Injection",
+      "label": "Improper Neutralization of Special Elements in Data Query Logic",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1321": {
+      "folder": "CWE-1321 Prototype Pollution",
+      "label": "Improperly Controlled Modification of Object Prototype Attributes",
+      "primary": 0,
+      "total": 3
+    },
+    "CWE-1336": {
+      "folder": "CWE-1336 Template Injection",
+      "label": "Improper Neutralization of Special Elements Used in a Template Engine",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1395": {
+      "folder": "CWE-1395 Vulnerable Third-Party Component",
+      "label": "Dependency on Vulnerable Third-Party Component",
+      "primary": 1,
+      "total": 1
+    },
+    "CWE-1426": {
+      "folder": "CWE-1426 Improper AI Output Validation",
+      "label": "Improper Validation of Generative AI Output",
+      "primary": 0,
+      "total": 1
+    },
+    "CWE-1427": {
+      "folder": "CWE-1427 Prompt Injection",
+      "label": "Improper Neutralization of Input Used for LLM Prompting",
+      "primary": 1,
+      "total": 1
+    }
+  },
+  "files": [
+    {
+      "record_id": "3d463a303e1cb733d7a00716ace9c3fb17a7d2c8ab0154f65028a2db089a6690",
+      "label": "Android application security",
+      "sha256": "ab14d2aa539f95c6a0b4ccbb0cb0c1d5a404ea26db13536c92f9926e27bab65b",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-89",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "line": 106,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "line": 107,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-22",
+          "line": 105,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-611",
+          "line": 108,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-287",
+          "line": 115,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-321",
+          "line": 86,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-327",
+          "line": 86,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "0e2653e800d3219a55025da7108d5afb5bc5d648d0ec314bfaa825765a2a306e",
+      "label": "API authorization and input handling",
+      "sha256": "0fa0f65444fccc0bdb816f07ab095dd68f5837c4c7a5da6430b10e42927f1f72",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-639",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-639",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-285",
+          "line": 57,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-915",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-347",
+          "line": 54,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "line": 59,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-89",
+          "line": 143,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-611",
+          "line": 143,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-943",
+          "line": 143,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1336",
+          "line": 143,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-78",
+          "line": 143,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1321",
+          "line": 143,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "85342541d6d2cc3cc0520a5771d028724cb4a0abd823df9c4f6358f4c7ebba85",
+      "label": "Cloud access controls",
+      "sha256": "042b9d543f3d1eb5f5560b3fedfb682512d34ea323078fa4343c4d5938704f78",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-269",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-668",
+          "line": 47,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-522",
+          "line": 49,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "line": 123,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        }
+      ],
+      "prior_folder": "CWE-918 SSRF",
+      "prior_git_blob": "b4f72547680e0cff7e0a9e96c9274046010fc42c"
+    },
+    {
+      "record_id": "ea0688b85ad4fbb6d793d28c198c0fa0a25441f1da289383e5b5741029c19dc5",
+      "label": "Container isolation and permissions",
+      "sha256": "d4deb1dfae87a8a11bba6fc1ac2397b4eb018e7f1a1368b7b6cc807d5c2f47f3",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-653",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-653",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-269",
+          "line": 17,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-522",
+          "line": 118,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ],
+      "prior_folder": "CWE-798 Hardcoded Credentials",
+      "prior_git_blob": "68c1f90d65fb5c5a492bdd67c4ff409c0ec915f4"
+    },
+    {
+      "record_id": "de8a486863c2ae19afcbb89d6a1fae092bdbbee6aa598c3113d8d5ede6eebd86",
+      "label": "Web application checks",
+      "sha256": "90935930791834142b7b0c8a798954d80223ea088a1740e718463110163f36ee",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-79",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-79",
+          "line": 49,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-89",
+          "line": 49,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "line": 49,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-22",
+          "line": 49,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-93",
+          "line": 49,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-639",
+          "line": 51,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-362",
+          "line": 77,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-841",
+          "line": 77,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-352",
+          "line": 81,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-915",
+          "line": 129,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1321",
+          "line": 136,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-444",
+          "line": 136,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "d692149d1cbe6baa79079dcaf0bfa7226923198dc87e345ef5df001a63fac394",
+      "label": "Infrastructure configuration",
+      "sha256": "732bcf2caf628b0f43b45e5c7d5a97d7a8a9862da1bfaeab2febb923d089991d",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-732",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-732",
+          "line": 105,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-668",
+          "line": 104,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-250",
+          "line": 108,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-653",
+          "line": 108,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-312",
+          "line": 107,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-798",
+          "line": 110,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-269",
+          "line": 106,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "f232b40eb5caad7207a8497ad04a19773d74c85531e5afcda56190c96a29676a",
+      "label": "iOS application security",
+      "sha256": "1c816d5373179a21a44aaf69f6f6caf59cc69bb7e765c98c4ad427c0ebb18ad3",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-798",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-798",
+          "line": 55,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-79",
+          "line": 132,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-522",
+          "line": 132,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "c966a83c269a6238bc7e0dcad2f1e8f83fa171826dda18eb210eff096494f6e0",
+      "label": "Language model security",
+      "sha256": "6a03d32a0fbdbcb29081a2b63afb432038d5a1d2c4c2611d763153e6d4d73448",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-1427",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-1427",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-200",
+          "line": 106,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1426",
+          "line": 109,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-400",
+          "line": 113,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-250",
+          "line": 110,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "55442a1e75851dd5b60f5fed1c19eb7df34261fb3f73f8d3064a67229dc9ec8b",
+      "label": "Network privilege and authentication controls",
+      "sha256": "e877a48dcefc3ff438562e2efb9c30fdac242f9b5f9059db009d2f7c43c70eaf",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-269",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-269",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-307",
+          "line": 93,
+          "basis": "Guidance",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "ddd85e94e0aba47ef3a7b48143ef285a33de16d9a257c2c877d52445cfa27717",
+      "label": "Static code analysis",
+      "sha256": "5c6f986e04e4ca4b73a5c96d4d079b1b629e4ddab47c46f37dd3cfcd36730c48",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-89",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-89",
+          "line": 153,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-918",
+          "line": 154,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-798",
+          "line": 155,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-1321",
+          "line": 147,
+          "basis": "Mention",
+          "mapping": "Inferred"
+        }
+      ]
+    },
+    {
+      "record_id": "1ab6759e0e55541b0789f261dee35b73cdef30a4f19090f94db161f6d1d6561d",
+      "label": "Software dependencies",
+      "sha256": "5f2ef842b531de1e3dd80c9e08e19ea3e0648b22c04aae4e0daf765749613b3a",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-1395",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-1395",
+          "line": 3,
+          "basis": "Description",
+          "mapping": "Inferred"
+        },
+        {
+          "id": "CWE-829",
+          "line": 17,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ],
+      "prior_folder": "CWE-1395 Vulnerable Third-Party Component",
+      "prior_git_blob": "efeaae5e84ccfeab6ccaab16e274d18ee11080ee"
+    },
+    {
+      "record_id": "31f14fc3aaeff0d6989ba8e71c49ad7c73db8317ac5008e9e15f6323506ab641",
+      "label": "Threat modeling across trust boundaries",
+      "sha256": "b1e0beab17a40ecbc6b6736c7731254b18f984aaf6a86ef973cb3144b4801482",
+      "mapping": "Inferred",
+      "primary_cwe": "CWE-501",
+      "status": "classification only",
+      "topics": [
+        {
+          "id": "CWE-501",
+          "line": 88,
+          "basis": "Reviewed",
+          "mapping": "Inferred"
+        }
+      ]
+    }
+  ]
+}
