@@ -1,0 +1,20 @@
+{
+  "name": "ctf-methodology",
+  "version": "1.0.0",
+  "description": "Trigger-routed CTF & authorized offensive-security methodology playbooks (web, Linux/Windows privesc, Active Directory, pivoting, RE, pwn, crypto, forensics/DFIR/SOC, malware, hardware, stego/OSINT). 75 decision-tree playbooks, token-optimized trigger routing. Works with the XHack AI Agent (https://xhack.io) and Claude. Authorized CTF/lab use only.",
+  "author": {
+    "name": "Salman Khan",
+    "url": "https://www.linkedin.com/in/salman0x01/"
+  },
+  "homepage": "https://xhack.io",
+  "keywords": [
+    "ctf", "security", "pentest", "web", "privilege-escalation", "active-directory",
+    "reverse-engineering", "pwn", "crypto", "forensics", "dfir", "soc", "malware",
+    "hardware", "steganography", "osint", "methodology", "xhack", "ai-agent"
+  ],
+  "license": "MIT (authorized security testing, CTF, and education only)",
+  "skill": "./SKILL.md",
+  "entry": "./SKILL.md",
+  "triggerIndex": "./triggers.min.json",
+  "playbooks": "./instructions"
+}
