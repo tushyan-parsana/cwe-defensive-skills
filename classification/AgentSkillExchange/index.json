@@ -1,0 +1,3611 @@
+{
+ "repository": "https://github.com/agentskillexchange/skills",
+ "commit": "da747b065d50f63a1dc325b815fb7f2446364b20",
+ "scope": "All case-insensitive SKILL.md and SKILLS.md basenames recursively under skills/",
+ "taxonomy": "MITRE CWE 5.1",
+ "taxonomy_source": "https://cwe.mitre.org/data/downloads.html",
+ "record_id": "SHA-256 of the exact UTF-8 path from the source repository root",
+ "method": "Explicit references to active MITRE weakness IDs take precedence. Inferences use the skill title, filename, headings, guidance, and mentions. Repeated matches receive more weight. The first topic determines the primary folder. Lines are one-based. An empty line value means the filename supplied the evidence. These assignments describe topics and do not establish that vulnerabilities exist.",
+ "summary": {
+  "scanned": 3398,
+  "classified": 154,
+  "explicit": 0,
+  "inferred": 154,
+  "unmapped": 3244,
+  "published": 140,
+  "classification_only": 14,
+  "primary_cwes": 32,
+  "all_cwes": 40,
+  "assignments": 192,
+  "cwes_with_files": 33,
+  "folders_with_files": 27
+ },
+ "topics": {
+  "CWE-20": {
+   "label": "Improper Input Validation",
+   "definition": "https://cwe.mitre.org/data/definitions/20.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-74": {
+   "label": "Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "definition": "https://cwe.mitre.org/data/definitions/74.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-78": {
+   "label": "Improper Neutralization of Special Elements used in an OS Command",
+   "definition": "https://cwe.mitre.org/data/definitions/78.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-79": {
+   "label": "Improper Neutralization of Input During Web Page Generation",
+   "definition": "https://cwe.mitre.org/data/definitions/79.html",
+   "primary": 2,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 2,
+   "total": 2
+  },
+  "CWE-89": {
+   "label": "Improper Neutralization of Special Elements used in an SQL Command",
+   "definition": "https://cwe.mitre.org/data/definitions/89.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 3,
+   "total": 3
+  },
+  "CWE-212": {
+   "label": "Improper Removal of Sensitive Information Before Storage or Transfer",
+   "definition": "https://cwe.mitre.org/data/definitions/212.html",
+   "primary": 3,
+   "published_primary": 3,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 3
+  },
+  "CWE-269": {
+   "label": "Improper Privilege Management",
+   "definition": "https://cwe.mitre.org/data/definitions/269.html",
+   "primary": 4,
+   "published_primary": 3,
+   "published_related": 1,
+   "classification_only": 1,
+   "total": 5
+  },
+  "CWE-284": {
+   "label": "Improper Access Control",
+   "definition": "https://cwe.mitre.org/data/definitions/284.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-285": {
+   "label": "Improper Authorization",
+   "definition": "https://cwe.mitre.org/data/definitions/285.html",
+   "primary": 2,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-287": {
+   "label": "Improper Authentication",
+   "definition": "https://cwe.mitre.org/data/definitions/287.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-294": {
+   "label": "Authentication Bypass by Capture-replay",
+   "definition": "https://cwe.mitre.org/data/definitions/294.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-295": {
+   "label": "Improper Certificate Validation",
+   "definition": "https://cwe.mitre.org/data/definitions/295.html",
+   "primary": 2,
+   "published_primary": 2,
+   "published_related": 3,
+   "classification_only": 0,
+   "total": 5
+  },
+  "CWE-296": {
+   "label": "Improper Following of a Certificate's Chain of Trust",
+   "definition": "https://cwe.mitre.org/data/definitions/296.html",
+   "primary": 4,
+   "published_primary": 4,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-298": {
+   "label": "Improper Validation of Certificate Expiration",
+   "definition": "https://cwe.mitre.org/data/definitions/298.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 3,
+   "classification_only": 0,
+   "total": 3
+  },
+  "CWE-299": {
+   "label": "Improper Check for Certificate Revocation",
+   "definition": "https://cwe.mitre.org/data/definitions/299.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 4,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-312": {
+   "label": "Cleartext Storage of Sensitive Information",
+   "definition": "https://cwe.mitre.org/data/definitions/312.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 4,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-327": {
+   "label": "Use of a Broken or Risky Cryptographic Algorithm",
+   "definition": "https://cwe.mitre.org/data/definitions/327.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 2,
+   "classification_only": 0,
+   "total": 3
+  },
+  "CWE-347": {
+   "label": "Improper Verification of Cryptographic Signature",
+   "definition": "https://cwe.mitre.org/data/definitions/347.html",
+   "primary": 14,
+   "published_primary": 14,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 14
+  },
+  "CWE-352": {
+   "label": "Cross-Site Request Forgery",
+   "definition": "https://cwe.mitre.org/data/definitions/352.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 2
+  },
+  "CWE-362": {
+   "label": "Concurrent Execution using Shared Resource with Improper Synchronization",
+   "definition": "https://cwe.mitre.org/data/definitions/362.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-390": {
+   "label": "Detection of Error Condition Without Action",
+   "definition": "https://cwe.mitre.org/data/definitions/390.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 1,
+   "classification_only": 0,
+   "total": 2
+  },
+  "CWE-401": {
+   "label": "Missing Release of Memory after Effective Lifetime",
+   "definition": "https://cwe.mitre.org/data/definitions/401.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-425": {
+   "label": "Direct Request",
+   "definition": "https://cwe.mitre.org/data/definitions/425.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-521": {
+   "label": "Weak Password Requirements",
+   "definition": "https://cwe.mitre.org/data/definitions/521.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-522": {
+   "label": "Insufficiently Protected Credentials",
+   "definition": "https://cwe.mitre.org/data/definitions/522.html",
+   "primary": 31,
+   "published_primary": 29,
+   "published_related": 0,
+   "classification_only": 2,
+   "total": 31
+  },
+  "CWE-532": {
+   "label": "Insertion of Sensitive Information into Log File",
+   "definition": "https://cwe.mitre.org/data/definitions/532.html",
+   "primary": 2,
+   "published_primary": 2,
+   "published_related": 1,
+   "classification_only": 0,
+   "total": 3
+  },
+  "CWE-561": {
+   "label": "Dead Code",
+   "definition": "https://cwe.mitre.org/data/definitions/561.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-639": {
+   "label": "Authorization Bypass Through User-Controlled Key",
+   "definition": "https://cwe.mitre.org/data/definitions/639.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-653": {
+   "label": "Improper Isolation or Compartmentalization",
+   "definition": "https://cwe.mitre.org/data/definitions/653.html",
+   "primary": 3,
+   "published_primary": 3,
+   "published_related": 2,
+   "classification_only": 0,
+   "total": 5
+  },
+  "CWE-693": {
+   "label": "Protection Mechanism Failure",
+   "definition": "https://cwe.mitre.org/data/definitions/693.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-732": {
+   "label": "Incorrect Permission Assignment for Critical Resource",
+   "definition": "https://cwe.mitre.org/data/definitions/732.html",
+   "primary": 2,
+   "published_primary": 2,
+   "published_related": 2,
+   "classification_only": 0,
+   "total": 4
+  },
+  "CWE-770": {
+   "label": "Allocation of Resources Without Limits or Throttling",
+   "definition": "https://cwe.mitre.org/data/definitions/770.html",
+   "primary": 3,
+   "published_primary": 3,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 3
+  },
+  "CWE-798": {
+   "label": "Use of Hard-coded Credentials",
+   "definition": "https://cwe.mitre.org/data/definitions/798.html",
+   "primary": 5,
+   "published_primary": 5,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 5
+  },
+  "CWE-829": {
+   "label": "Inclusion of Functionality from Untrusted Control Sphere",
+   "definition": "https://cwe.mitre.org/data/definitions/829.html",
+   "primary": 4,
+   "published_primary": 4,
+   "published_related": 3,
+   "classification_only": 0,
+   "total": 7
+  },
+  "CWE-942": {
+   "label": "Permissive Cross-domain Security Policy with Untrusted Domains",
+   "definition": "https://cwe.mitre.org/data/definitions/942.html",
+   "primary": 1,
+   "published_primary": 0,
+   "published_related": 0,
+   "classification_only": 1,
+   "total": 1
+  },
+  "CWE-1104": {
+   "label": "Use of Unmaintained Third Party Components",
+   "definition": "https://cwe.mitre.org/data/definitions/1104.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-1333": {
+   "label": "Inefficient Regular Expression Complexity",
+   "definition": "https://cwe.mitre.org/data/definitions/1333.html",
+   "primary": 1,
+   "published_primary": 1,
+   "published_related": 0,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-1395": {
+   "label": "Dependency on Vulnerable Third-Party Component",
+   "definition": "https://cwe.mitre.org/data/definitions/1395.html",
+   "primary": 43,
+   "published_primary": 43,
+   "published_related": 1,
+   "classification_only": 1,
+   "total": 45
+  },
+  "CWE-1426": {
+   "label": "Improper Validation of Generative AI Output",
+   "definition": "https://cwe.mitre.org/data/definitions/1426.html",
+   "primary": 0,
+   "published_primary": 0,
+   "published_related": 1,
+   "classification_only": 0,
+   "total": 1
+  },
+  "CWE-1427": {
+   "label": "Improper Neutralization of Input Used for LLM Prompting",
+   "definition": "https://cwe.mitre.org/data/definitions/1427.html",
+   "primary": 14,
+   "published_primary": 10,
+   "published_related": 2,
+   "classification_only": 4,
+   "total": 16
+  }
+ },
+ "files": [
+  {
+   "record_id": "02ee6c006200fc43a171b09c4658a78426765af24fac1a45f1c00cf8ca1beb99",
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-269/agentskillexchange--skills/audit-aws-iam-policies-for-risky-permissions-with-cloudsplaining/SKILL.md",
+   "source_path": "skills/audit-aws-iam-policies-for-risky-permissions-with-cloudsplaining/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "7d4f6bf5eb014795870386973cb4460fe43da001",
+   "sha256": "417bb6c0d7d89a84810da23a08d1e2cd82962e8b4cc94e125118761bc7753239",
+   "bytes": 2630,
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "8c1817e5727269b8b38ee3675354eb0b75bf9605501bfadf8c28c70643ec8216",
+   "primary_cwe": "CWE-732",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-732/agentskillexchange--skills/audit-github-actions-for-privilege-and-supply-chain-risks-with-zizmor/SKILL.md",
+   "source_path": "skills/audit-github-actions-for-privilege-and-supply-chain-risks-with-zizmor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "b68df73ba4910c5a20ba3514ae917d4696f67b14",
+   "sha256": "b9db36cf5a661fe7068f9edb38264987c2d0bca4f9f465ff8dc9a23e44d34791",
+   "bytes": 1421,
+   "topics": [
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "924e66bd297319777609ee188951ee065524e73ad4622cda90c9729a525a9247",
+   "primary_cwe": "CWE-732",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-732/agentskillexchange--skills/audit-github-actions-workflows-for-insecure-permissions-and-unpinned-actions/SKILL.md",
+   "source_path": "skills/audit-github-actions-workflows-for-insecure-permissions-and-unpinned-actions/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "b4707bcd9ad2a4f4b866b532d391d3605b7a4b13",
+   "sha256": "ec64c9010c99292b2632e04ce1872fdc4c469129c53c545563ea0ccc6ed94fa5",
+   "bytes": 1848,
+   "topics": [
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "fc039e4be980161184e8e61690dfa21c22fcbae87480f819867a0bed3efde1cd",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/audit-python-dependency-sets-for-known-vulnerabilities-before-release-or-environment-promotion-with-safety/SKILL.md",
+   "source_path": "skills/audit-python-dependency-sets-for-known-vulnerabilities-before-release-or-environment-promotion-with-safety/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a2acd211ac225238085aa2286043e29b538d3299",
+   "sha256": "5d92938fdd407d7807665dc443cf7c7b71b8ff95025f8326a678b1744eb562e3",
+   "bytes": 2148,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 33
+    },
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b408dc8eb97a5c82f0439c77e9c70ee3562eb5a7f6c7a905befc69db9ef3333b",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/audit-python-environments-and-requirements-files-for-known-vulnerabilities-with-pip-audit/SKILL.md",
+   "source_path": "skills/audit-python-environments-and-requirements-files-for-known-vulnerabilities-with-pip-audit/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "8e05760e559f69720bbce915446093fec9390c63",
+   "sha256": "7c5b9775ddf27a002ee0bc2e9f754f094dca224d63fc288f0a241435aa6837f2",
+   "bytes": 2060,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "21c343275037fae30ad0aa0a68b120257b5fcf69d6baa398ef201573f43fee9d",
+   "primary_cwe": "CWE-327",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-327/agentskillexchange--skills/audit-ssh-servers-and-clients-for-weak-algorithms-and-risky-config-drift-with-ssh-audit/SKILL.md",
+   "source_path": "skills/audit-ssh-servers-and-clients-for-weak-algorithms-and-risky-config-drift-with-ssh-audit/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a819459d3b796f2f5afccfe8a336c912b6369134",
+   "sha256": "866bb4075ddfdea839b23862732d8a79eb50fe4609057b2f7fab9b32b5b11935",
+   "bytes": 1876,
+   "topics": [
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "f9f401c6fe1866aef5a594024921a533fcd521177461a42f0e56fd9d88114931",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/automation-integration-preflight/SKILL.md",
+   "source_path": "skills/automation-integration-preflight/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "abfaa2542561435566bcf11bea83c8ebe001d969",
+   "sha256": "7f5e36a050f072c2c5af2ed261d84c1c3bb749902f308dd7e6715acee87706ce",
+   "bytes": 5390,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 29
+    }
+   ]
+  },
+  {
+   "record_id": "250e4c1bf953eebe6b9f90c5cf614bc13318202fac4521208b840a07fb82cfab",
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "50c610cd428fb5db56971260e55a311edf8dd5575f404c73c3755d30d820347b",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/baseline-and-review-repository-secret-findings-with-detect-secrets/SKILL.md",
+   "source_path": "skills/baseline-and-review-repository-secret-findings-with-detect-secrets/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "bbca0b4b77df70945d9d9f1c8c76e202f1737c0b",
+   "sha256": "2b61218bc5456d71f9d1a1d07bec852106df2e2d76eb923f6565bfcfb031f63b",
+   "bytes": 1816,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "2d45063377253d6c8ccd00623712108f53400a79996f48c845a412800145a3af",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "47a814dddde7c4dc3e99623ee8d22c1b8c0b1868de0cdf0e4b120f3fffcf2141",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/betterleaks-secrets-scanner/SKILL.md",
+   "source_path": "skills/betterleaks-secrets-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "31cc8ceae367bfce989a69d73f00fae1587645f0",
+   "sha256": "47c051a94db51f1669fcf1f2f9b1f89f4bd4474878c82d05d67f4293e9c3b221",
+   "bytes": 1219,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "febb3b8678a583ec30a764f18fe4f383ad7d8615a72354e191298424211d32e1",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/block-agent-egress-mcp-prompt-injection-and-secret-exfiltration-before-agents-touch-the-open-internet-with-pipelock/SKILL.md",
+   "source_path": "skills/block-agent-egress-mcp-prompt-injection-and-secret-exfiltration-before-agents-touch-the-open-internet-with-pipelock/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "8d93b95e8ad0065f698c7d8d6b95f223e52496e8",
+   "sha256": "b7d8c4db6cf44cdef1dc0eaca49ad61df974e75e921475a5fecf7fb1269e9d6b",
+   "bytes": 2280,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "b8bd5ba9cb36e72376f17cb102a75c5ed17b6f8d39673f73235b5918b89691e6",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/block-secret-leaks-before-commit-or-push-with-ggshield/SKILL.md",
+   "source_path": "skills/block-secret-leaks-before-commit-or-push-with-ggshield/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "740fcb41534729c760902ae862ccf5581b263852",
+   "sha256": "4a44c0225403d9158087f701ce0ef388c92a640a5494aca06d70a97858928000",
+   "bytes": 1359,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "a05746a42110a41b5f8875f5d9cb09c8d458a7a2ae29868f1285d894b9113245",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/block-unsafe-agent-actions-and-scan-newly-added-skills-with-agentguard/SKILL.md",
+   "source_path": "skills/block-unsafe-agent-actions-and-scan-newly-added-skills-with-agentguard/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "4e8b47727e2eb1ff0cff79b9ec6e09d8c9f6f0ca",
+   "sha256": "320d488944f7aa3bdef18e13dd4ce43cc2674df34d9fb09bc9feed8067509d93",
+   "bytes": 2300,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "c265417c2c046e9ba9ceca6fc0dcdf7992fcbf8b3806eca3597224ce322fab63",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/broker-api-credentials-to-ai-agents-without-exposing-raw-keys-using-onecli/SKILL.md",
+   "source_path": "skills/broker-api-credentials-to-ai-agents-without-exposing-raw-keys-using-onecli/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f8ac9164b71b798236123d0542a8db51d8fa49df",
+   "sha256": "f32dc0c6f5522f1e13a24c0c406dfb4a01b928c1b7f6b52ad254cb9c248ce9dc",
+   "bytes": 1364,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "3c72854811f8b9a1a139495bd5126557e59e6ce5107372aa2c19369c4fd58c1d",
+   "primary_cwe": "CWE-285",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-285/agentskillexchange--skills/build-and-debug-custom-wordpress-rest-api-endpoints-with-schema-and-permission-guardrails/SKILL.md",
+   "source_path": "skills/build-and-debug-custom-wordpress-rest-api-endpoints-with-schema-and-permission-guardrails/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "c683674da013b326e34803a834a836ca5620c879",
+   "sha256": "e660f28b08cf7b8563db41c1dcfe1bf1d7c3a966711c3de8e4c25d043ec14c43",
+   "bytes": 2207,
+   "topics": [
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b9ee758a3e2d3b572c721ce6c8c64bc8f86d9acb7bf2ddcc2ff9c246399725c5",
+   "primary_cwe": "CWE-352",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-352/agentskillexchange--skills/build-validate-one-enferno-admin-feature/SKILL.md",
+   "source_path": "skills/build-validate-one-enferno-admin-feature/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "109a129107f1b3a7ecab61a7cf695c295d64fb14",
+   "sha256": "082dd975ace7815cf7a481febe5b949fef2b253d8b26c632dc4cc280e3e83934",
+   "bytes": 1685,
+   "topics": [
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "288fc0d216ce48bde945dd7b10c588d1f0d5af9085da73f412d3f114b347d9b0",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "6dcb8830fe5445a79c08f3cb4bf6d49debdc03ca9c639048c984483cfc77b8aa",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/catch-agent-era-ci-cd-and-permission-misconfigurations-before-shipping-with-ship-safe/SKILL.md",
+   "source_path": "skills/catch-agent-era-ci-cd-and-permission-misconfigurations-before-shipping-with-ship-safe/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "7f2ba8479cd4f6675467d002502638397933fd33",
+   "sha256": "28fa78d237d51d19283105c7c69954a8692db8418a66b45542f8db1cf756a5be",
+   "bytes": 1867,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-732",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "c73a49aace2775b187cad12d6c2ca35e3cbe6c22ed43f76f03861b33f621b4d9",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/circleci-orb-auditor/SKILL.md",
+   "source_path": "skills/circleci-orb-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "890acc3aefa12616458e6497975b1f9c896a8d51",
+   "sha256": "e77601ae108e8af90ab820bc19bd63e5b4d566aa9b3f73b2eb693a6743af2d81",
+   "bytes": 1303,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "cafbd85656a6bf9b47e21a869f96976a09a772318edb14f9efe0f44dec853c50",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/circleci-orb-dependency-auditor-4/SKILL.md",
+   "source_path": "skills/circleci-orb-dependency-auditor-4/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "4eeb841011c7d4429e8df3197b6deeef539e21cf",
+   "sha256": "5baa456588778643fa24626814ae4dba879e7ae4973766726f6d3988b64f0a2e",
+   "bytes": 1350,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b650e16366b589ea0c34f026a843328f1dc06524196f343919f65e1f43290edc",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/circleci-orb-dependency-scanner-4/SKILL.md",
+   "source_path": "skills/circleci-orb-dependency-scanner-4/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2734a20c691ab6acd21923f3fa2d20d47688c3ce",
+   "sha256": "c904839e693be4491fb2fdb36ddec96533e3f98b9da9f73181fe4bc46db02f59",
+   "bytes": 1326,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "f804a53e1327e3cff14576ea0ced17694449e8d45be30c56476e73b7ea02e51f",
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-269/agentskillexchange--skills/cloudtrail-anomaly-detection-agent/SKILL.md",
+   "source_path": "skills/cloudtrail-anomaly-detection-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "49f4e542a252adebafb1b053e0833b1b7affb410",
+   "sha256": "2540935b2a4db9432458b0cc938b1bb261117ac71ca8f907d0c1de45ae55b7f4",
+   "bytes": 1479,
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "d030a1ccceb3492f7403843f3530b8995c365bef05c635e34ad60de069601cce",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/container-image-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/container-image-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "306677026eb5b5e01824a9ac9640274331d2030a",
+   "sha256": "965b4b8a02afb0c55d0fb9feed0e40da6443c4e9aa0f21bf668c229a06b7a095",
+   "bytes": 1849,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "f21cb839d94f0852d5db32e52f37a57e0293bf6ec92bebf302092e6bf0a60e16",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/cosign-artifact-signature-verifier/SKILL.md",
+   "source_path": "skills/cosign-artifact-signature-verifier/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "d0dce0a018c5217ec2352ec150af9183067614ba",
+   "sha256": "19ac379c183fcfe5fda957351187737766734ed40ed1d8401bf3dc45fd1b704b",
+   "bytes": 2380,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "bdaf20a79eaf817a16abc2f6a37b11a606e3127859c9a845b0ec924167f99ace",
+   "primary_cwe": "CWE-693",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-693/agentskillexchange--skills/csp-policy-analyzer/SKILL.md",
+   "source_path": "skills/csp-policy-analyzer/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "3b1d9157c954b3a47f649ac4bf38d1430fb69ee5",
+   "sha256": "57e45eb1ad32c07b52425a3b60e35cbf6c5ceabde4c8c1b87f4fb1fcaeceabd2",
+   "bytes": 1297,
+   "topics": [
+    {
+     "id": "CWE-693",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "a185cf938e5d8f7c792c13a9852146c8fe29f5f6be2826fa3db160a3939d8018",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/cyclonedx-sbom-generator/SKILL.md",
+   "source_path": "skills/cyclonedx-sbom-generator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "d08b52609e8e83b66ee0dd52c89085f222179054",
+   "sha256": "9f29d722e00f97d97208b0a936c67a419d46b198e537a033fd31b7748b471097",
+   "bytes": 2271,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "02e58d4c1a0f8aae4631b048c7f684684e4a0bfd9e2d889ca5831fb70fdd4a9e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/dependency-vulnerability-scanner-agent/SKILL.md",
+   "source_path": "skills/dependency-vulnerability-scanner-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "e47638b0e91b2c18980dfcb731184c2472341e40",
+   "sha256": "ae5463711637d5799f7e83b5d369ff1e8fd6db8f64ea3b924e9128ce4974f4fc",
+   "bytes": 2061,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "9bf1cc11f1baba753e4b26d5c388692c6888e848b067b7e5b6f168b095071812",
+   "primary_cwe": "CWE-284",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-284/agentskillexchange--skills/directus-open-source-headless-cms-backend-platform/SKILL.md",
+   "source_path": "skills/directus-open-source-headless-cms-backend-platform/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "76e4341d762895146b018ffac4fdd5832665a416",
+   "sha256": "fdd85471d553d8ad8ffdd634b2541b92ec5e3c2b26991eff2b1a57c399b3544e",
+   "bytes": 1408,
+   "topics": [
+    {
+     "id": "CWE-284",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "6f8559b7d32710e19becbf517d269aac297f414e872eb53d7c692dbbbe535387",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/docker-compose-health-checker/SKILL.md",
+   "source_path": "skills/docker-compose-health-checker/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "8589cc313818bfe05b515dd08e51fdfd6d457ed8",
+   "sha256": "d0c2b603b2e1a0a5219de70e56b8a5a6155ec74ea61d9f6cce4763cc098b82e2",
+   "bytes": 1440,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e9ef1e920ff41bd356dc2121200de5afb62b31a2d5812d5d15806d3796738732",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/docker-image-vulnerability-triage/SKILL.md",
+   "source_path": "skills/docker-image-vulnerability-triage/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "8c2e800aec05b5611f2e7d70d11b92d2742fee9f",
+   "sha256": "4f5c6938e8505d343e93e65b28060c7baccacb894a3838f37e72f4e4d875e94d",
+   "bytes": 1120,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "23398e4c4c185711640418c82a56f38c98fcdc95cdc8bd04783e089e5d780eb0",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/dockerfile-security-hardening-advisor/SKILL.md",
+   "source_path": "skills/dockerfile-security-hardening-advisor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a7fc26e866acc76547a7d65bc2934d64a4276d14",
+   "sha256": "97abab6bf3e391ccd3d8c71dd9abf6f886e839fd2a03c5b8c6eb403d82e8671f",
+   "bytes": 1732,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e21fe8a5c563679d7c6bda7763eaf2f655dbcd02f6015d1cd93d6b2fde5a7fba",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/encrypt-and-decrypt-age-secrets-with-hardware-backed-yubikey-identities/SKILL.md",
+   "source_path": "skills/encrypt-and-decrypt-age-secrets-with-hardware-backed-yubikey-identities/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "9231f5d0aacab1ccec3daa9dbd8348afdd64e3a1",
+   "sha256": "dc0be98714563667e4c3d21216d480eb072f0789cf142af4427962ee9bde6b2d",
+   "bytes": 1470,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "989b704f477809ed94cba1435c9ffb6223149a06249880eed9b4019b3034c158",
+   "primary_cwe": "CWE-425",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-425",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "315c28da63d86ce4af3ff0b78eeacf3df0c4f311fc34fcf7834c9f7bb82dd87e",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/filter-prompts-and-model-outputs-for-injection-secrets-toxicity-and-policy-risks-with-llm-guard/SKILL.md",
+   "source_path": "skills/filter-prompts-and-model-outputs-for-injection-secrets-toxicity-and-policy-risks-with-llm-guard/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2ba84eb68ac3c371b160bf8c792ab9d31a06507c",
+   "sha256": "62ff515a0082d3b24d8bd4fb0799b7a47e108136a438fb09b1d837bc3714e707",
+   "bytes": 1978,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 17
+    },
+    {
+     "id": "CWE-1426",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 17
+    }
+   ]
+  },
+  {
+   "record_id": "d25f95f96d2fdecb30bed248cb16fb469f7e315c7857ad2979fcf390b08dbb7f",
+   "primary_cwe": "CWE-212",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-212/agentskillexchange--skills/gate-agent-inputs-and-outputs-with-superagent-safety-checks/SKILL.md",
+   "source_path": "skills/gate-agent-inputs-and-outputs-with-superagent-safety-checks/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "cf8e1bd789563c63a957f214c38adba190bdea71",
+   "sha256": "9d6585a1fbc76ad85830d08ae12c84621a800588438dcab73780d30a15f7e3a9",
+   "bytes": 1388,
+   "topics": [
+    {
+     "id": "CWE-212",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "6bce00f1335c01fbc616f23fb6b2b969dad7300d2ae405651f810558ead9e4df",
+   "primary_cwe": "CWE-390",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-390/agentskillexchange--skills/gauntlet/SKILL.md",
+   "source_path": "skills/gauntlet/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "cba9b737a8b03e0abf4cc2371afd9c7aa9411c72",
+   "sha256": "94044092d0672550234b9ba0830d02a51ef9a61c9a86ec34956a91459e6dce33",
+   "bytes": 10722,
+   "topics": [
+    {
+     "id": "CWE-390",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 49
+    }
+   ]
+  },
+  {
+   "record_id": "68c28db6cb14319ee807567a5927df98cc4d4cedf84bebd534e3249027fa36fa",
+   "primary_cwe": "CWE-532",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-532/agentskillexchange--skills/generate-images-and-video-with-uberllm/SKILL.md",
+   "source_path": "skills/generate-images-and-video-with-uberllm/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "4fe3dc7d5f5e5e699bf88c02f632c8f1ee509231",
+   "sha256": "9c465a37c5923a03ba7f789ee0eaeb73b124a6b701e0ebde8dd22fa29d22c6f9",
+   "bytes": 13305,
+   "topics": [
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 215
+    }
+   ]
+  },
+  {
+   "record_id": "0d960ee036c4db62399c93f7cae5a2d925a06352cfe5cbf35a8170091cc54b45",
+   "primary_cwe": "CWE-532",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-532/agentskillexchange--skills/generate-images-with-atlas-cloud/SKILL.md",
+   "source_path": "skills/generate-images-with-atlas-cloud/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "80d4782fcce7bbd19226c9a2b9fc7cbb16ed4f0f",
+   "sha256": "fe85c8d1f297fd02d4975debc2f9a8711322f463a0053881c386d00c47bc7121",
+   "bytes": 8696,
+   "topics": [
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 179
+    }
+   ]
+  },
+  {
+   "record_id": "cb7123e01326dad89cfed35f49f171be6e3f5ea57ee63eb0a27ee16da173af7b",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/git-secret-scanner-gitleaks/SKILL.md",
+   "source_path": "skills/git-secret-scanner-gitleaks/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2fe367f08d938b0e6497ea1cc394e94dfdd6f824",
+   "sha256": "f68df0c61c49752ac6b24294fd37bfd62f46fe17a7cdc895fc37a9d73869c753",
+   "bytes": 1752,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "7a6d33177ac2e3d8e450c21def1903e946148309a20d89304cb1c358c0f1b049",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/git-secret-scanner/SKILL.md",
+   "source_path": "skills/git-secret-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f5d846a8f5ee55647a6b4d3be03098b52bc16f18",
+   "sha256": "fae20abc73123acd263d41ae46b8ebb8a23adaa1ffcf13d35ad3ae63ef1202d5",
+   "bytes": 1722,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "a58bde1082ac42d2fc5f056ee86509c880ce28461dd6f131f62667fe67b14dab",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/git-secrets-precommit-scanner/SKILL.md",
+   "source_path": "skills/git-secrets-precommit-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f571fa259425abf8d5e8066758f5ee31c7c53464",
+   "sha256": "c3099c5536d672626f2123e447ff2585a5fcbb39837bb8bf9917e8975eed0368",
+   "bytes": 1938,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "7edf7777e0a9ee2b3a5840e67f88083f9daade6b4e88cbda406aa1848e07fd97",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/github-actions-workflow-composer-2/SKILL.md",
+   "source_path": "skills/github-actions-workflow-composer-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "dbfc0df2aaf02505b5f55b43ea5bc88fbf5c647c",
+   "sha256": "29e32184a6c624227b2f442714cc94befb13a8056652beef919e9591b25ad570",
+   "bytes": 1482,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "32bb2cdcd1d5c571d726311564737984cc5c795d1e0d357e30551d7d125673e6",
+   "primary_cwe": "CWE-798",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-798/agentskillexchange--skills/gitleaks-git-secret-scanner/SKILL.md",
+   "source_path": "skills/gitleaks-git-secret-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "b82fce7d27b5ce0d8b7697489bec02c697d3c3f4",
+   "sha256": "0173080525bfe7c2fda871c40a22f82d90d9ca626c768fe2ecd4213358aab173",
+   "bytes": 1732,
+   "topics": [
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "fdd6c235c86810d24c93c84c650326a4d9815a4e5868c371b4706103fd66e87b",
+   "primary_cwe": "CWE-653",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-653/agentskillexchange--skills/give-mcp-agents-disposable-code-execution-sandboxes-with-opensandbox-mcp/SKILL.md",
+   "source_path": "skills/give-mcp-agents-disposable-code-execution-sandboxes-with-opensandbox-mcp/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "9c0d10de884cd30224510d5a1fec6f5ddff7643c",
+   "sha256": "7a06ec86e07b9e4b836484a827144a0fffd8a1b3d193990373ef5205d50fa57a",
+   "bytes": 2389,
+   "topics": [
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "479291161ec9895263743a279be7e720a867ae654731babdd9fc578aa4eb5f1e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/grype-container-sbom-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/grype-container-sbom-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "72480c720f6d517f134a08ab99e6d808ed1bdf78",
+   "sha256": "3fbaf61ec58b3e8f4f3cb1cef21d370c246005e676afe022e507922efed6801d",
+   "bytes": 1785,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "373384b3edc954b372bc4550273d9407b3d9b530bef6c3be2ec97fabf24817be",
+   "primary_cwe": "CWE-285",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-285",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-287",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-639",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b00ce0fca99eab3dbb526acf72550eff34efccae0f047acb1e7ea5d87930e2d5",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/hashicorp-vault-mcp-server/SKILL.md",
+   "source_path": "skills/hashicorp-vault-mcp-server/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "da7c9835eccc666c8285c6e56bdbeeacd79ca540",
+   "sha256": "6675560f7b17cb16a79a2aabf0fb4f744e10224694937472f2d4e6924d764d91",
+   "bytes": 1844,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e68d5bbc8f37a3bd1de377efaf0aef6deeccced5ad184582e7b7c444f743091d",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/hashicorp-vault-secret-rotation-agent-2/SKILL.md",
+   "source_path": "skills/hashicorp-vault-secret-rotation-agent-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "96d9c9f111eb9b8e7a7d896b4303ebb76a80091c",
+   "sha256": "b18b1870e0cf08c3750b24ecba50b895084b3faca83acc2484ba07ad07c91125",
+   "bytes": 2015,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b414e4c3cada0c65c972ae9ef041aeeef238e1b616142c88c4e9d2caffee054a",
+   "primary_cwe": "CWE-798",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-798/agentskillexchange--skills/hashicorp-vault-secret-scanner-2/SKILL.md",
+   "source_path": "skills/hashicorp-vault-secret-scanner-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "c6115cadea9e2d05fa580811eae1ba045698f064",
+   "sha256": "d5d1446c59b86808966ad41f126028bfce0c3fdac3c9b17fee021933be8f94e8",
+   "bytes": 1901,
+   "topics": [
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "de260f7e4d85e32a3125d356917996e36e34651c9858859b000c7b620f20a8b3",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/hashicorp-vault-secrets-rotation-agent-2/SKILL.md",
+   "source_path": "skills/hashicorp-vault-secrets-rotation-agent-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "65863c9c68ec9584542d84334115d27477fdeeb2",
+   "sha256": "46b36c26c72b858a471614aac3b133e31ae8cd764ac6d3490cc0c6378b786fbc",
+   "bytes": 1933,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "79b54819384a3f8a19585120b0e127fd3c9ca5c2cf50600694829e4a3cbd4c77",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/heisenberg-supply-chain-health-checker/SKILL.md",
+   "source_path": "skills/heisenberg-supply-chain-health-checker/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "137be687d684ee3e2ffb1c57a71178966c4327d6",
+   "sha256": "e8383db8f3548737c25db400c158517a7b0d1000f647dd0dd9d460212329737a",
+   "bytes": 1977,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "bf2b8d973754124384ae18006064da12bf666a133b5d4cc463b9ea6ba232417b",
+   "primary_cwe": "CWE-798",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-798/agentskillexchange--skills/infisical-cli-secrets-injection-and-access-management/SKILL.md",
+   "source_path": "skills/infisical-cli-secrets-injection-and-access-management/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "73e8066660e6a0904b9eddb530c2ebededea5225",
+   "sha256": "db9fb03789d84727f9df051192a0ef26ab11e8ab3c0d742389e0d9a6a3410540",
+   "bytes": 1727,
+   "topics": [
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "0e61d6f6728f0e633f10623af3b934c1369cadbc5f8d4ef27b54eae77165156b",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/infisical-secret-management-platform/SKILL.md",
+   "source_path": "skills/infisical-secret-management-platform/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "95869d75527faa2389a8c6f727340a4f0a006443",
+   "sha256": "481b01b6d2f8209f0e7117835403911a7a9d539d394026e06150cf40c2f19023",
+   "bytes": 2430,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "672bacaa585e85a41ef68bfe28c952ae678c82ad79193584451a2b5c4c6cce54",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/inject-sops-managed-secrets-into-nixos-and-home-manager-configs-with-sops-nix/SKILL.md",
+   "source_path": "skills/inject-sops-managed-secrets-into-nixos-and-home-manager-configs-with-sops-nix/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "d69dcfc3308a343e0be757e37a2e9d104f1ccea6",
+   "sha256": "cd55210121039bfb6d4e7ea88a3936d57c1503c024f6b021f88761bdea4979cf",
+   "bytes": 2063,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "aac7faafcfcd2b0a47cb136b9ad78ac8d0873219a3a211aaee0ee6c7234a9abe",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/jenkins-groovy-shared-library-auditor/SKILL.md",
+   "source_path": "skills/jenkins-groovy-shared-library-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "b50f332ee23180915df24fff69510f50a476018f",
+   "sha256": "cfde4559e3e74d19f5ea270410b488882ab8cb6dc1b8dc0fafc5d269283cca31",
+   "bytes": 1805,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "5652076e9e46ba39723469d8fa50b9adbe42d7044afb1ba0390bbc06befe662d",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/jenkins-pipeline-linter-pro/SKILL.md",
+   "source_path": "skills/jenkins-pipeline-linter-pro/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2fffe4edb6b4ad3d626c134b7e1365e5fcd4a7bf",
+   "sha256": "1264b4dfa65707d370337959f27687af27c818fd54c46c306f130858d9b2f389",
+   "bytes": 1825,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "f45bf8fb58c0603e34b2af9352de98e7bf5ea573514bb944f9dac3e79d8de0e3",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/jenkins-shared-library-auditor-agent/SKILL.md",
+   "source_path": "skills/jenkins-shared-library-auditor-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a0d29e3384351705f0ecc9540b1585c0d6adfb69",
+   "sha256": "a6b6079d93a714d66e1d9569ea144b0065759fb94e6e293b50ddac6750561458",
+   "bytes": 1801,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "354d0891f7fadfd98eee5dcae8b2bd2d4ae30c2624e80458a6871e1497733caa",
+   "primary_cwe": "CWE-770",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-770/agentskillexchange--skills/krakend-high-performance-stateless-api-gateway/SKILL.md",
+   "source_path": "skills/krakend-high-performance-stateless-api-gateway/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "bad1a8bfa3428edfefa725711283058bb54a4975",
+   "sha256": "26aba26ef3f22e845ec76540064b7509b1beb2fb052ea5cf2a0b2d12d6728d22",
+   "bytes": 1207,
+   "topics": [
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "6e7207cfdc08c162c674add8c30b41269e10dfa56458642fd8af0b45ab118bc1",
+   "primary_cwe": "CWE-295",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-295/agentskillexchange--skills/lint-x509-certificates-against-web-pki-rules-with-zlint-before-issuance-or-rollout/SKILL.md",
+   "source_path": "skills/lint-x509-certificates-against-web-pki-rules-with-zlint-before-issuance-or-rollout/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "d03553d35182f52f1ee10c1633b7db1c798e858c",
+   "sha256": "dbe75b00eec37c654e96280d013e851490c81d547f6de97629582578c1ad5cda",
+   "bytes": 1569,
+   "topics": [
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "241683da99cf36af75029abd85d9cd6a9e2de21bec72f638983ed72b2b44cba5",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/little-canary-inbound-screening/SKILL.md",
+   "source_path": "skills/little-canary-inbound-screening/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "e942a73ac58f7b6e731a93b0c2ed9daf4129418b",
+   "sha256": "d2b19ad1517f9a3fa54cecaa5c510bed4921c0a23a61e12b75d1540258b431ff",
+   "bytes": 3895,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "288520213feb6728bdb089dedeaa15d73519fa92f406becf73ff04d8922737f5",
+   "primary_cwe": "CWE-798",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-798/agentskillexchange--skills/mcp-config-guard/SKILL.md",
+   "source_path": "skills/mcp-config-guard/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "283973d68050dea16824ea188a81d318fbc13af4",
+   "sha256": "1d968ecb7757e1107abd46ed3399db87cd9c53355d893fb0c5ee2369e5724e9a",
+   "bytes": 1831,
+   "topics": [
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "4499179702d533f1729ca4769060bcf52c94b57ab08b3328f94d9b41418675fe",
+   "primary_cwe": "CWE-770",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-770/agentskillexchange--skills/metamcp-unified-mcp-server-aggregator-gateway/SKILL.md",
+   "source_path": "skills/metamcp-unified-mcp-server-aggregator-gateway/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a7022e10c27b128a7a4a8d8cda4b6ef8af571d56",
+   "sha256": "9e25b0f3c7334fbf5f9c3f85160cb0501cab66f849cc3ddbafa8f2a300b127d5",
+   "bytes": 1336,
+   "topics": [
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "5dafcf6f08f3eee39d6109e51819d000761ae19ecfcc24f9bc544fd50ade8ec3",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/multi-lens-review/SKILL.md",
+   "source_path": "skills/multi-lens-review/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "85acdaaf4365d948408ef2f3037a0bcc00edd61f",
+   "sha256": "8981f1d684f3d9aeef99c4eef90a4d2086be632b15d725d3540a5c5b66ad92cc",
+   "bytes": 6459,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 54
+    },
+    {
+     "id": "CWE-20",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 54
+    }
+   ]
+  },
+  {
+   "record_id": "6140317b9412b4d9403f6c63d3099d627754a366e066cf6392448c0e58af7c0a",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-audit-deep-scanner/SKILL.md",
+   "source_path": "skills/npm-audit-deep-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "572fc2be01d56956752459c5f25e358c9ce9a7f6",
+   "sha256": "a1d8efb4f98282f0759301cfbc112361adf7d06abbea2f9c6edc9c45e22030bf",
+   "bytes": 1438,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "1f5a827f680102754ad1c0f7f5889e1f99e39340cd7df38aef8625013c0d3ddf",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-audit-dependency-report-generator/SKILL.md",
+   "source_path": "skills/npm-audit-dependency-report-generator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "de8f07d2038e550f1e50b89916c28321c621b278",
+   "sha256": "c23f2c5a1ad2049564cae2fb5c4c733965e70e4e5ede3eebdf22294138b7770b",
+   "bytes": 1725,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "db0fb85a2e7ef6e06beb2af5c523d8af6adb81ec18a1a329cc6d7fcf23f74525",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-dependency-audit-resolver/SKILL.md",
+   "source_path": "skills/npm-dependency-audit-resolver/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "01022ad8d2c4b761e3fe9ffbce24cbf28803bcad",
+   "sha256": "e29d30f8ae2bb9b2f2bfdeda230c1db61f9e8e3e09a8e80788df6daf7cc81039",
+   "bytes": 1508,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "c06e695bc84ab39a76921f12e9e81b571939e2f6014aa1a89028175c032d1e77",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-dependency-audit-scanner/SKILL.md",
+   "source_path": "skills/npm-dependency-audit-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "99448728a4eae6ccb847b9c4108038f65d8fef0c",
+   "sha256": "fb0d823ef9a4e05701efda5459cd70e661eaab317fe7ac40bdf7f4d5f75fda79",
+   "bytes": 1580,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "eb7646a94994caa8ffaa200f6a9ecceaf5bbc4e7a04baf8e2d809bda957bd51e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-package-analyzer/SKILL.md",
+   "source_path": "skills/npm-package-analyzer/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "76931c4e2c68130ee4d937013acb47e1c007a50c",
+   "sha256": "3bb7650e8b4e34dd374cfc96d8796c8881d542d8d67e66b841cc03a0f508d463",
+   "bytes": 1397,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "c2db5743f8692ef9ce08aaefe5d2728e7d9bd246198d9553dec4cb726139e751",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-package-audit-analyzer/SKILL.md",
+   "source_path": "skills/npm-package-audit-analyzer/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "94f0ab0d1de67910f3035821e07f618a46eb9f57",
+   "sha256": "091444cb844d524ad20e87a32b4a1faadf01a6739fdcc2b98f500d6bf3ac475b",
+   "bytes": 1534,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "a1fd34ad1fde5e97dd7cb64811324337a745baf0a8899afdba70a4ad03f43be0",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-package-audit-license-checker/SKILL.md",
+   "source_path": "skills/npm-package-audit-license-checker/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "355069755c9a8daf86ea7f22ddf94caffaa36bbf",
+   "sha256": "61e61ff5782a64a317235451f7114afb444b57e97a092aec2bd1dbedb715fc57",
+   "bytes": 1606,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "768a30b7aa415d1da68f53272e332433413602d4931109d45b677c67a5e87df7",
+   "primary_cwe": "CWE-829",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-829/agentskillexchange--skills/npm-package-dependency-auditor/SKILL.md",
+   "source_path": "skills/npm-package-dependency-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "9317b5e956a187f3626a0c1a6e41c63c62d3c159",
+   "sha256": "2cd2b7607ca6b19bff1eb27e807ba79a3065bc8a7e7e68a770b19fc83a379361",
+   "bytes": 1346,
+   "topics": [
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "9ef784ef4c03dc1e6807ddec15165d284126cec10efcd360db078e8cd972a281",
+   "primary_cwe": "CWE-829",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-829/agentskillexchange--skills/npm-package-supply-chain-auditor/SKILL.md",
+   "source_path": "skills/npm-package-supply-chain-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "bfbdd2ce5d35eee194d9cd4bbedfd229f3cabee1",
+   "sha256": "7ac9231f5986511d58fad072d7e324f3adea01a55d295dd422aaef26c9862ad5",
+   "bytes": 2110,
+   "topics": [
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "d20d74d577ee76a8fd7dc3eda7377a00d065e6bb56df433e336a2dde8ddca582",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-package-vulnerability-runbook/SKILL.md",
+   "source_path": "skills/npm-package-vulnerability-runbook/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "467748ef48f008d2d67a887854c21b278e029ba3",
+   "sha256": "fe73b414ea2fb775e14c07099adac7308518347307ff3906fe7a2ca6fcadd1f1",
+   "bytes": 1468,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "5ee2424dd3dea42e08fa6eee661cd541da468fac8205d1e0d1719283fe919ee0",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/npm-package-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/npm-package-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "eae5d5bbf436c68a49d80af2b63d60ff62b232c0",
+   "sha256": "9403c84a8d23201da3f35979fe9811f325ba194fb336f82e643e8fbeba4ac038",
+   "bytes": 1523,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "4a49fb302b59be8b8713ba1cfa1dcc0d363d2587596352056e0fa88bdea1ff0a",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/osv-scanner-dependency-vulnerability-detector/SKILL.md",
+   "source_path": "skills/osv-scanner-dependency-vulnerability-detector/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "3cfafb9c3dfe7166f03570926c0d5cad44df56e4",
+   "sha256": "a29dac2ba920532ac7f8bb3e046b79a3069ac731daf569cda2364bbbd7b7ddcd",
+   "bytes": 1311,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "9b3fa33d8399a4ebbd4d6b6ea0fbe55e259f6e556d0a0898f80f10ac0e7c551b",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/otel-collector-pipeline-designer/SKILL.md",
+   "source_path": "skills/otel-collector-pipeline-designer/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "e596998b29e3c2cefa1525d9575256428135f887",
+   "sha256": "b92575b69e9302c3b0a2dd89130a346e4c0d397f298b894b35ead10d779d0812",
+   "bytes": 1992,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 32
+    }
+   ]
+  },
+  {
+   "record_id": "2e0ae2e2bfcd3e4e99119e1c859941dedf63471d477cddc3e61afaeb678ab75d",
+   "primary_cwe": "CWE-79",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b390fdcba8b8cc72d83414e56468f2059735beef917679515c06e74515300bef",
+   "primary_cwe": "CWE-942",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-942",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "0ef1d1d599678016375f23ad5699815c4c3b8a98d3a98e784ca1f5ac68c0d9a3",
+   "primary_cwe": "CWE-79",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-79",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-352",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e8d12267257eab591df3932b875ce7323b1069d087792332ac55535498d7388e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/package-vuln-scanner-osv-api/SKILL.md",
+   "source_path": "skills/package-vuln-scanner-osv-api/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "3d40e86f1688c0c4d3d6804321e443f43fd54f31",
+   "sha256": "ec79ca62ed758a00384b255264f9196e8dcfbc9cbb46c105d82a9f9ea816c0d8",
+   "bytes": 1055,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b924406e61438f4acfe6ec97c3eae65c8256ea8a2db603fd69e6ae56db1519a1",
+   "primary_cwe": "CWE-362",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-362/agentskillexchange--skills/pre-landing-review/SKILL.md",
+   "source_path": "skills/pre-landing-review/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "d2b291600f0ae3068bff2a3adc134e054b8b36e6",
+   "sha256": "604b329a7e3404161d5fd1587fafcd0ab19e268a9cf73a31b926f92d18f79e2a",
+   "bytes": 4102,
+   "topics": [
+    {
+     "id": "CWE-362",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 50
+    },
+    {
+     "id": "CWE-390",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 59
+    }
+   ]
+  },
+  {
+   "record_id": "84bba62494ba247dfa41cf6bb76f82ed43d1d6f32a9dfd4cef67bad8e4fcc06a",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/preflight-agent-specs-for-prompt-injection-risk-across-prompt-tool-and-architecture-layers-with-prompt-hardener/SKILL.md",
+   "source_path": "skills/preflight-agent-specs-for-prompt-injection-risk-across-prompt-tool-and-architecture-layers-with-prompt-hardener/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "fde1fe70ad177b13c5f0c21baa9db6f87ea1125d",
+   "sha256": "49487440297680dc71c336b65a04d37a822578168c790233b3e53b411e9bc965",
+   "bytes": 2371,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "0aa620d43fe5e830800c7a5d0fda2a4d381a2dfd409090185094cc5f39d238e4",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/python-dependency-graph-resolver/SKILL.md",
+   "source_path": "skills/python-dependency-graph-resolver/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2833ef8f2257656803a4e8a7a016d993f6374862",
+   "sha256": "e7f53d0036f3a9fa177f226862eef720fbfae51b50186cea3d506a85f6c62eb1",
+   "bytes": 1602,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "58e7ed2e687f844765d2ca8fc5ca9e102cd3df4eab9b65801319d8a7cea19191",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "e51c483fb208e59bb576254cf8fe0e5b464bed8f7bb91bd4ab4d8a9bc6ca0d6c",
+   "primary_cwe": "CWE-212",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-212/agentskillexchange--skills/redact-pii-from-text-before-sharing-or-indexing-with-scrubadub/SKILL.md",
+   "source_path": "skills/redact-pii-from-text-before-sharing-or-indexing-with-scrubadub/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "80c0a708d710fdda829e91e8672fe2af34200768",
+   "sha256": "4efe95da002d8dc24e850cb961b0e408e83f587193fc572b5dd567bf52cdeaa7",
+   "bytes": 1749,
+   "topics": [
+    {
+     "id": "CWE-212",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "eb2cc1f3fb8c32adcd9bd155006ca75a31a0a9e3c80b109ae2c0aa12780e29ba",
+   "primary_cwe": "CWE-1333",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1333/agentskillexchange--skills/regex-pattern-test-suite-generator/SKILL.md",
+   "source_path": "skills/regex-pattern-test-suite-generator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "72144fdacc3b50934be1b9cd937751f64fbb6484",
+   "sha256": "83fa1a69fee331b69c9fbb8b49f885d7a932909872db53afa34fa5fd97f67d27",
+   "bytes": 1867,
+   "topics": [
+    {
+     "id": "CWE-1333",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "9ad29e4f99efe35c55097eabcf8d0910036fdb6b69236cbfa68098333ba1dded",
+   "primary_cwe": "CWE-89",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-89",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "533476d4d8dbf158c084177cac7c6b9ca87ed5b3609b1b881016e93830595bf6",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/rewrite-git-history-to-purge-secrets-binaries-or-accidental-paths-before-sharing-a-repo/SKILL.md",
+   "source_path": "skills/rewrite-git-history-to-purge-secrets-binaries-or-accidental-paths-before-sharing-a-repo/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "9df4722c13e18670ae3b9a504314aa4c8455f5c4",
+   "sha256": "7d7dbba262211bba99b11d2882714c5e684ee6a197d65915f8d04581fa5bf61d",
+   "bytes": 2074,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "62512a48504069ff552727ef55928dbdfc87dd9707d174f0028a7d39a5f5d09a",
+   "primary_cwe": "CWE-653",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-653/agentskillexchange--skills/run-agents-in-disposable-microvm-sandboxes-with-network-allowlists-and-secret-injection-using-matchlock/SKILL.md",
+   "source_path": "skills/run-agents-in-disposable-microvm-sandboxes-with-network-allowlists-and-secret-injection-using-matchlock/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "5e4c9d588d1c9e0488fc9a42e8b51000ba07283f",
+   "sha256": "495aedf5e45c894b5759737c6aad015c0df5b700c7082c9c0d8fc6fc66e32ed5",
+   "bytes": 1750,
+   "topics": [
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "d67495f58ee8bf989296caf439924d8b920697a318a4cad4b8e216d3ee12e8b0",
+   "primary_cwe": "CWE-269",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-269/agentskillexchange--skills/run-shopify-admin-product-order-customer-and-inventory-workflows-through-mcp/SKILL.md",
+   "source_path": "skills/run-shopify-admin-product-order-customer-and-inventory-workflows-through-mcp/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "8c19896019404359b20ddf63dbe2ecfd489c5dcf",
+   "sha256": "84f2d8de6dd334d5ce62079d9fb6b205cd3ba705305e5deefc50dced09898253",
+   "bytes": 1773,
+   "topics": [
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 25
+    }
+   ]
+  },
+  {
+   "record_id": "068f024098fc2518f59fd1431835978217ef124f16e86a92e128407376bb50d6",
+   "primary_cwe": "CWE-212",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-212/agentskillexchange--skills/run-supervised-mcp-browser-automation-with-auto-browser/SKILL.md",
+   "source_path": "skills/run-supervised-mcp-browser-automation-with-auto-browser/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "93eee12df07a85a9512f3f016a1c8a6f68ca9fa0",
+   "sha256": "edda978d03010de4719c8b995c7361de31a644e708d6fb0776478ef95743af89",
+   "bytes": 2678,
+   "topics": [
+    {
+     "id": "CWE-212",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 40
+    }
+   ]
+  },
+  {
+   "record_id": "ae41c19ca4e1fb5f44b22218a1f2a47372cf3462f6c76d9af5feb59f5b3a00fc",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/sbom-generator-cve-matcher/SKILL.md",
+   "source_path": "skills/sbom-generator-cve-matcher/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "92a07b83d12ab87cce1748b96a6a39bff7a39850",
+   "sha256": "5f0fff12fde04183f26da3008b5cbafeeeea38e87c2357552d67d48e60751133",
+   "bytes": 1827,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "dace765efbb374651105b875aef0defa71db027f7db4ae40aca201a2c960c3d6",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/sbom-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/sbom-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "03176daa3a7f9daf783fc7319dbe13b0268f3c78",
+   "sha256": "9f143a65a602f6d0fe83c521893b75f5b0f70a8fca4d99b62028efb02aa4d211",
+   "bytes": 1324,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "1ad04262bf662f04a440f2b1fc0ff6d4682aaa5abe221b63467a56bac847b0b1",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/scan-agent-dependencies-and-container-inputs-with-owasp-dep-scan/SKILL.md",
+   "source_path": "skills/scan-agent-dependencies-and-container-inputs-with-owasp-dep-scan/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "171317ff708ae062b382eb281fe1817029dad448",
+   "sha256": "cbb7578e9ee52f3116d14ac09d1a55bdd52362b7951f9facc499db0fb1020760",
+   "bytes": 2310,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "623bd5c74e1a04cd4d6712ff39ab6dde0fdde9e4dd7ad9de051ffc5c540e39db",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/scan-agent-skills-before-installation-with-ironheights/SKILL.md",
+   "source_path": "skills/scan-agent-skills-before-installation-with-ironheights/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "76c10f9010faa6b3815690fd10c5d31f971974be",
+   "sha256": "e9b7efdecfa9b0b44a2bc5f58f053c036ef83b46a278f7c14549aa9935e9fef5",
+   "bytes": 3099,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "68caff9ff47f7977b17d1d8574703f71071979c7e30e74eec92e217b05e21515",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/scan-agent-skills-before-installation-with-skillspector/SKILL.md",
+   "source_path": "skills/scan-agent-skills-before-installation-with-skillspector/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "2de0bec8ad13f5c505d6360f9d8dd26120f5809f",
+   "sha256": "74252e2a3c477b421a602a80dcd1f51bc4f36d231d3a33753ab477deefe2a8f9",
+   "bytes": 1556,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "341148df9068e4e8982b0842dc31e952dc3dd24ad099545ca53740becbc735d8",
+   "primary_cwe": "CWE-798",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-798/agentskillexchange--skills/scan-claude-code-configs-for-secrets-permission-drift-and-unsafe-mcp-hookups-with-agentshield/SKILL.md",
+   "source_path": "skills/scan-claude-code-configs-for-secrets-permission-drift-and-unsafe-mcp-hookups-with-agentshield/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "6c607fcf8eca19065ef5475f4173cf1f467cde69",
+   "sha256": "22b672d24fdecf6648eefdb204d125eb635342a2e020a81a4346152c4470928e",
+   "bytes": 1623,
+   "topics": [
+    {
+     "id": "CWE-798",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "35cd6faba59d19d29fea4377d37fbb6f7e78283d2a42cb5e56239e41cb00e0e6",
+   "primary_cwe": "CWE-1104",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1104/agentskillexchange--skills/scan-images-filesystems-and-sboms-for-end-of-life-software-before-unsupported-components-ship-with-xeol/SKILL.md",
+   "source_path": "skills/scan-images-filesystems-and-sboms-for-end-of-life-software-before-unsupported-components-ship-with-xeol/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "0c7c5fe9a6f644c5d54655957c6b0dd046a7ccf9",
+   "sha256": "c303169f25c01a0bf913b98b9084a6549b7cd6e4a2a9810ec4c00ec4ed9b425b",
+   "bytes": 1903,
+   "topics": [
+    {
+     "id": "CWE-1104",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "e8a370d76d9e2d4e0802a77c1ab36e1f2a5b0ec0fdd64b033d27864842dea8e3",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 17
+    }
+   ]
+  },
+  {
+   "record_id": "15a58deb1224022b6bd1eab652aa2202863af5d2e5371afeff6a462ec891b91e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/scan-mcp-servers-for-security-findings-before-connecting-them-to-agents-with-mcp-scanner/SKILL.md",
+   "source_path": "skills/scan-mcp-servers-for-security-findings-before-connecting-them-to-agents-with-mcp-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "aecf750319ebff61ac759306b78c066fc2a84b64",
+   "sha256": "163f788e266df846ef268dd8223d352b6aceb60efef3471d98ad92c3953dd9e2",
+   "bytes": 2604,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 36
+    }
+   ]
+  },
+  {
+   "record_id": "07d3e28cde10d857218b9f08360d8ed1bcddf8eb5d993a10c4ab17e3baa17592",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/scan-project-dependencies-for-supply-chain-vulnerabilities-with-murphysec/SKILL.md",
+   "source_path": "skills/scan-project-dependencies-for-supply-chain-vulnerabilities-with-murphysec/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "7a998ee620486b6cf340c985c26741d649606228",
+   "sha256": "0ba6f64eb7ad531e984a0968a4eeb8f95c999a33e70bee9790508c6896eda969",
+   "bytes": 1961,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "1cc7f0d6962e20fb6bedc95e65337c9df722afb45237286e119170cafb6dc37e",
+   "primary_cwe": "CWE-78",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-78/agentskillexchange--skills/scan-python-code-for-risky-security-patterns-with-bandit-before-review-or-release/SKILL.md",
+   "source_path": "skills/scan-python-code-for-risky-security-patterns-with-bandit-before-review-or-release/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "62e0838c12c918b94c10995a610df3be6fff55ac",
+   "sha256": "8e1b179f17b4731e731c5e574a985efd9ae61a214355484a82b51013a1a6dc33",
+   "bytes": 1699,
+   "topics": [
+    {
+     "id": "CWE-78",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "d1b815397ebe4f51bcecf9352a948878f00c3d8accb7c163b62db946b7d0af74",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/scan-repositories-for-ai-supply-chain-and-agent-security-risks-with-medusa-security/SKILL.md",
+   "source_path": "skills/scan-repositories-for-ai-supply-chain-and-agent-security-risks-with-medusa-security/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "5b4467aa81d61ed5775ec090aa734fbc8bce84fc",
+   "sha256": "22199e8465d4545a0b6879c72297df2590cd09f3a3a2427e0e5a168afa270274",
+   "bytes": 1971,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "7172e7d4a3b9a11aa97705feae215361ca4cb1a8d2e144f441c2d050d58d0ed5",
+   "primary_cwe": "CWE-829",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-829/agentskillexchange--skills/scan-repositories-for-shai-hulud-2-0-supply-chain-indicators-with-the-detector-action/SKILL.md",
+   "source_path": "skills/scan-repositories-for-shai-hulud-2-0-supply-chain-indicators-with-the-detector-action/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "1a39c9c1062eecf040feba4c04fd67a40db17589",
+   "sha256": "c38f5d7158836076a14dc64e3ca266764fce720b2396d274f5a3f2a1c6072725",
+   "bytes": 2103,
+   "topics": [
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "d9a163285957869c8f5c7d43707de6a501ebbcb0cab58be034729c83fe052e3e",
+   "primary_cwe": "CWE-829",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-829/agentskillexchange--skills/screen-packages-and-agent-skill-repos-for-malware-and-supply-chain-risk-before-adoption-with-safedep-vet/SKILL.md",
+   "source_path": "skills/screen-packages-and-agent-skill-repos-for-malware-and-supply-chain-risk-before-adoption-with-safedep-vet/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "c07e5667028e3a51c8cc078e0ac390814d47203d",
+   "sha256": "a834152f71731f34d3a7c0fed9d8d1c86496c9b050652328f815193b6ae34242",
+   "bytes": 1634,
+   "topics": [
+    {
+     "id": "CWE-829",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "4097c23cbca48d601a0a327bc103f45178eefdef1778cd0ab21ce2c797bf0116",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/seal-kubernetes-secrets-into-git-safe-manifests-with-kubeseal/SKILL.md",
+   "source_path": "skills/seal-kubernetes-secrets-into-git-safe-manifests-with-kubeseal/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "5e718512702500491648b14261588516e270ee08",
+   "sha256": "427a16eb7a9f90898da28cfb4381c6379b719df761819f4d5e7c63dec713323c",
+   "bytes": 2113,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "0ee2b90dca5f17258fb2263a33dd3109c51c031eeb71a07c1e3aef26fed5e640",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/secuveri-identity-age-verification-integration/SKILL.md",
+   "source_path": "skills/secuveri-identity-age-verification-integration/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "85cd4a879d688a009839e2f089990b5787d4399c",
+   "sha256": "e27fea20ac353edffdb08c4ccd539f6f9736d1e76f2385bfc60ab19794b19d79",
+   "bytes": 6609,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 27
+    }
+   ]
+  },
+  {
+   "record_id": "bfd378fa14b6833376dc8799a79448f472ebc2478e60a1c2caed5f40335aeef8",
+   "primary_cwe": "CWE-74",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-74/agentskillexchange--skills/semgrep-security-review-agent/SKILL.md",
+   "source_path": "skills/semgrep-security-review-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "1131a70b0397e540d60389b03565599a7dd86304",
+   "sha256": "3a189685cf7ec219f2c2a43c5d46d2e196a1a2be855c0362f425d6c223dfd566",
+   "bytes": 2016,
+   "topics": [
+    {
+     "id": "CWE-74",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "aaeb4c85364a633de7c62b82ba05c82ef664d24b006b906b3673c0bc440ccd4b",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/sigstore-cosign-container-signature-checker/SKILL.md",
+   "source_path": "skills/sigstore-cosign-container-signature-checker/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "ddd7ff90120db125e8cc32102147051ade51ce2b",
+   "sha256": "119d639a6f59edf8e4a680935a300cd0ad1942431bd891745a166751063a7c9d",
+   "bytes": 2448,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "cf84f943d2feedc5aa741876085219466bb49faa233b7fdc796e62ea7c58f4b9",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/sigstore-cosign-container-verifier/SKILL.md",
+   "source_path": "skills/sigstore-cosign-container-verifier/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "896bd18a616747b7cea2d83d4fdb3426fffe221d",
+   "sha256": "38fa0e3cc17347d411f772e28e0b45560498830d6f81d8295600e92e6cf24ac6",
+   "bytes": 2275,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "91824a792fd615fb882d2f0febf68a436d58d3ee319e653bba96a7a5a3a5d1d6",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/sigstore-cosign-verification-pipeline/SKILL.md",
+   "source_path": "skills/sigstore-cosign-verification-pipeline/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "52c4565725051aedd53673f5a8561606e9fa5e33",
+   "sha256": "6434ead77e6cf2e24b855bbf4c82fbdfd508842abcf38e91db8e520718c92422",
+   "bytes": 2369,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "42c929ddad24b4eff470dff8b0ed35b272b547fd6cb2efd2f9987285e1b322cf",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/sigstore-cosign-verifier-2/SKILL.md",
+   "source_path": "skills/sigstore-cosign-verifier-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "407c18af642dc6cebb2d572c93349ca4f48028e5",
+   "sha256": "0c377ca0c87a706f84098c00f30252020a4a8408bf71e6fa84f9b544e5d7d495",
+   "bytes": 2302,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "cb78f8c4a9f6344324f091c7a81df87c4165507fc45c52402bab57048c497667",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/slack-bolt-event-subscription-debugger/SKILL.md",
+   "source_path": "skills/slack-bolt-event-subscription-debugger/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "294feab97438c00f485aa5b3f2249d447efdd215",
+   "sha256": "a9c617738be4d5bd6aaa03fdfda535ab23c34b7d5e54dd881c3f95f8bb5e390d",
+   "bytes": 2122,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "9b490f66cc305d6600c6b4f1f7b5ec53cf486898eeaf818a5bcd649f9c2ff1f9",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/snyk-agent-scan-mcp-skill-security-scanner/SKILL.md",
+   "source_path": "skills/snyk-agent-scan-mcp-skill-security-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "4efccb9ea0a83698efe7065f4fdb8bfd10d85f14",
+   "sha256": "5caf07dd18573676891727332b960e3509014a18d4fb93badb6b0c46b81e64f3",
+   "bytes": 1365,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "106f1c2ffd45097b48946a0adf6aceed2c8da8e22d92cafe3d9b7e0e5ad762ac",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/snyk-agent-scan/SKILL.md",
+   "source_path": "skills/snyk-agent-scan/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "3fb04ca2c8c55b2c7a717da1f81ed76f76743a2a",
+   "sha256": "8aca524868799dbe7e80a65aca5259e96d24a253eba7491b963ace526b09f129",
+   "bytes": 2386,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "a990c0024ef5c7618d15f798ab091e3c71f368008c06f0481648841d3749cf2e",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/snyk-container-vulnerability-agent/SKILL.md",
+   "source_path": "skills/snyk-container-vulnerability-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f3833c3e788366b05624a294da3c03f932d28b33",
+   "sha256": "b4c96daf6b3270f80ea5c6457db808bff30b1b72f1a14ab93e106a007e5ce50b",
+   "bytes": 2066,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "80e02ee62aaa83aa2761452b49994e8f36ba14c6b794de84b6ad72b36d96caaf",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/snyk-dependency-audit-skill/SKILL.md",
+   "source_path": "skills/snyk-dependency-audit-skill/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "0feba8bac2aefab7bc8dc3c90e70d4e45fc400ad",
+   "sha256": "7370e07673201301523716575a8a12b1a40679727ad3e79dd8a1e38cc6295216",
+   "bytes": 2074,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e302c28989bd42cea98f26853fa8f7a1e89159f916ca092617e556a5d308fb81",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/snyk-dependency-vulnerability-auditor/SKILL.md",
+   "source_path": "skills/snyk-dependency-vulnerability-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "b4f745b6f0b6622269f4aef4bea53c6073db1dc0",
+   "sha256": "e2288160ad3c32352256bb098a5fb14dca57b246e2bbd76440e861e3a2249b56",
+   "bytes": 2090,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "c3c0fe31b0290ef79d91be325f9084a08c519e6e414bda755a3671b4184d70b8",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/snyk-open-source-dependency-auditor/SKILL.md",
+   "source_path": "skills/snyk-open-source-dependency-auditor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "580f3f168f4314f068658b2cb1895a033ff12294",
+   "sha256": "cf6fcfe70afbc7b228cbe76f8b2538a464e415e3336a29573651c600c1710f47",
+   "bytes": 2079,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "82402b952947a1caf9a1646c5284c0c74c15ad096a587caa0e184473cfe743e0",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/snyk-vulnerability-scanner-agent/SKILL.md",
+   "source_path": "skills/snyk-vulnerability-scanner-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "5527239e63efc4caf83b34920c4df7d66a842093",
+   "sha256": "25b2e4e33c209cfec4cff9309fd8d0c0f3b678a54c2330f3ea604c9d3d859bae",
+   "bytes": 2191,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "b68952b18000084400084a7eec85694216b5bd96ea04fcc484c7b9698175b778",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/sops-encrypted-secrets-editor-manager/SKILL.md",
+   "source_path": "skills/sops-encrypted-secrets-editor-manager/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "13d7bb7b1b15132e4b3f4863d8768e60006ce317",
+   "sha256": "33715a02393178b679c726438b7bf304a66906f309bcdac6d781b1053e9356b5",
+   "bytes": 1318,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e7d26253394cfd76e7a5bb70adc2ace0bb6f2e5b760aea5a2b3a9a7d417ecf10",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/sops-secret-file-encryption-rotation/SKILL.md",
+   "source_path": "skills/sops-secret-file-encryption-rotation/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "91a2c53389307717340a25d5ce77056294c7bc51",
+   "sha256": "2f61a424e8c8f74de617025827b4ca3daaa6c9827f439903604be6618f561fe5",
+   "bytes": 1272,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-312",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "90d88e6a9138a41dcb1ec0367376153daf4ee8cfaf7d667f8a811ea98b77188d",
+   "primary_cwe": "CWE-296",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-296/agentskillexchange--skills/ssl-certificate-auditor-agent/SKILL.md",
+   "source_path": "skills/ssl-certificate-auditor-agent/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "c9d09cf2abc62ab49a4f56adeec12c796d37ac24",
+   "sha256": "3d26fc177876e91e68838a153d309ed5829222c07af709054e10bde1ce7429a2",
+   "bytes": 1867,
+   "topics": [
+    {
+     "id": "CWE-296",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-299",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "c78bc2d09177d686416edd1351f5bb3816670fadab089a00549946907f7e26e0",
+   "primary_cwe": "CWE-296",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-296/agentskillexchange--skills/ssl-certificate-chain-validator-2/SKILL.md",
+   "source_path": "skills/ssl-certificate-chain-validator-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "09d449256f2d204ea7afc7e294a212c5f983ab6b",
+   "sha256": "0cbe463d327e62ea1929760f6d9f82823257ad20fbd280a09d7cc2e8bc2240a3",
+   "bytes": 1188,
+   "topics": [
+    {
+     "id": "CWE-296",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-298",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-299",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e1f6634c4e3e6f752ad18220729c6b5eddbc8c69d8b1491228f722267b8ee4ab",
+   "primary_cwe": "CWE-295",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-295/agentskillexchange--skills/ssl-tls-certificate-validator-monitor/SKILL.md",
+   "source_path": "skills/ssl-tls-certificate-validator-monitor/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f250295791829b8947e2e593ee62c809a14538b0",
+   "sha256": "95cf248acebb2c4e5222a202cdcd90863d89cb746ff618c874466d29b310bb41",
+   "bytes": 1260,
+   "topics": [
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-298",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-299",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "19b3c5c012244b61418451640de0a28fb0d5755b191c825668c8706950787134",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/start-governed-claude-code-sessions-with-short-lived-service-credentials-using-kontext-cli/SKILL.md",
+   "source_path": "skills/start-governed-claude-code-sessions-with-short-lived-service-credentials-using-kontext-cli/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "94fcdc0375d01d4991ba9dc1c5351f581c7aba59",
+   "sha256": "ebae233e2ec6a0738c64fdadba7cb9daaaefb72f196d0e2e6059489d5fac3963",
+   "bytes": 2338,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "a6164921114c18996874bbeadecf8d35b844a4156df475a85ffd23d94d11940c",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1427/agentskillexchange--skills/statically-scan-agent-repos-for-prompt-injection-and-unsafe-mcp-configs-with-agent-audit/SKILL.md",
+   "source_path": "skills/statically-scan-agent-repos-for-prompt-injection-and-unsafe-mcp-configs-with-agent-audit/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "881849b49be6ca28f4062ca1ab19ab47294dc449",
+   "sha256": "8fbfbe13b68537ce82201dba7f57bc218a780ef854a7a65a822e500062546c10",
+   "bytes": 1932,
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "4e8af7cb0443ff66d63278e028da01dbcbf133878e9f371218fa7274071e027f",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/stockpile-market-mcp/SKILL.md",
+   "source_path": "skills/stockpile-market-mcp/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "918ec22c5014babd6ffc3f86eaecddab59e876ef",
+   "sha256": "cf0953b35b05b7337e4e8a3495bcf7b79ab2ac1442188490d10af384001788cf",
+   "bytes": 7400,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Mention",
+     "line": 53
+    },
+    {
+     "id": "CWE-532",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 53
+    }
+   ]
+  },
+  {
+   "record_id": "68143c4ab93f088862b1b9613d67da441184e697c29951b2313a06d5c7cb341a",
+   "primary_cwe": "CWE-1427",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-1427",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "ecd0aee4d578ad43ab2ce05d4025e29f58adde0d50092074dc95f2adef50a96b",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/stripe-connect-account-provisioner/SKILL.md",
+   "source_path": "skills/stripe-connect-account-provisioner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "12c8c5ee69ccf545b59e72a5c6d93b49a376222a",
+   "sha256": "76f40202de09fe3eba77ce4447a084d541efbdae7b56944e50ddc7627c8f8307",
+   "bytes": 1919,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "6b1f6bc8e15745567b024173e555c8d35312b0a57dd94efbc886a12ba4314b3b",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/stripe-webhook-signature-verifier/SKILL.md",
+   "source_path": "skills/stripe-webhook-signature-verifier/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a64a936e614a7539bf65d4da6f36981b4e060e5b",
+   "sha256": "47eb772fffea42e349400bc0e1af0b085f473285f2337d5b7f106b8604fac283",
+   "bytes": 2075,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-294",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e4bb66b69493f5a0b2caccb4eb16d5cf4f7ace06b073d480bb13c1ee3d47993b",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/svix-enterprise-webhook-delivery-service/SKILL.md",
+   "source_path": "skills/svix-enterprise-webhook-delivery-service/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "f3d93fc5bbf5c54ff6d5d5be413db34c73225ec9",
+   "sha256": "3e0e21ad81c7a2427ed3de1074c45b481408b7eed9bc3f6e0bca74c150d1d22f",
+   "bytes": 1252,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "85d191719d814a258772af7e29e2b3d92357056a8989be14f6c99fb944b5c01d",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "f8801a527f154ccf35c6247bda4a5e519a3ba404eeb7e010ef5ce3691d1a4573",
+   "primary_cwe": "CWE-296",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-296/agentskillexchange--skills/tls-certificate-chain-analyzer/SKILL.md",
+   "source_path": "skills/tls-certificate-chain-analyzer/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "223062f42b48141279846f0f08b719251e0887eb",
+   "sha256": "8077a1d5b4c6f3b9b4773422b011ec3210c7e2508382b5ad2504a98d4d4e99df",
+   "bytes": 1164,
+   "topics": [
+    {
+     "id": "CWE-296",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-327",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-298",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "3bec8cca82314e4b574b12ff4ad8c345e5ef5a59e597e0802ef3b856cf9b140f",
+   "primary_cwe": "CWE-296",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-296/agentskillexchange--skills/tls-certificate-chain-validator/SKILL.md",
+   "source_path": "skills/tls-certificate-chain-validator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a330358162ae6da2f387d6a7fa1988c293fcefbb",
+   "sha256": "eda88808cace29f2274a716ca2ff24aa4e341933038b23ddb7a3eaebaf4e57bd",
+   "bytes": 1287,
+   "topics": [
+    {
+     "id": "CWE-296",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-295",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-299",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "f38144276727cdbe30394b0b71e3259f20ab8a5d0db7fc057e4c59edf1b79372",
+   "primary_cwe": "CWE-401",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-401/agentskillexchange--skills/trace-python-memory-allocation-hotspots-before-leaks-and-spikes-reach-production-with-memray/SKILL.md",
+   "source_path": "skills/trace-python-memory-allocation-hotspots-before-leaks-and-spikes-reach-production-with-memray/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "5ab53862c4b84815ea6677f9305267f862dc8c60",
+   "sha256": "3c6a52f026f1335b79c52e4a1b1b684bcef4499157fb9b6f5bf027268e974633",
+   "bytes": 1493,
+   "topics": [
+    {
+     "id": "CWE-401",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "764969f12db3f013e691701b8aa658abc0e03395b18d5900d935ceb2ff227561",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-container-iac-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/trivy-container-iac-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "df17ba06e1abfe305f09dc13617d64627549d1a8",
+   "sha256": "61a0c2faf4b8e7d31fa08dd50b22db127c10c208bf0023bc17437a132dbbe57c",
+   "bytes": 1652,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "e8b34c1869386af2be8c7ba7ab4772d7da0958d46a176edf503502617676f518",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-container-image-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/trivy-container-image-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a798891e2c04c0a23426052c6631e84bbfe6148b",
+   "sha256": "7064eb0e8aafafc26052cc04441b3b9e256c43cadde1908bebd200c9b4dcad1b",
+   "bytes": 1629,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "151714b44995510279d450aa8e1a117ce409e8de327845c6b1eaeee32cba2cdd",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-container-scanner-2/SKILL.md",
+   "source_path": "skills/trivy-container-scanner-2/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "466aa7a0e34a343654aae4708e19fcd700b7024a",
+   "sha256": "bf0bb5882cfed6dc27d47cf5366cb5d147495c6330ba58cfe7f31c0955edaf65",
+   "bytes": 1574,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "8c84e519a9fd505aba799b05599a56f6f889ed5c6b905c1cf48f030413026b1d",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-container-security-scanner/SKILL.md",
+   "source_path": "skills/trivy-container-security-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "a2cc8645e86479d3e6490695f4803dff50068f43",
+   "sha256": "b41f3af2957f3a604e54e215ddc4adeba7759dbfa0a6b4c0fa11954a099ef7d9",
+   "bytes": 1713,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "bbff46b5a7487912836f66566933c0557ec3572bc839afe16a64ecd8f9d8bebe",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-container-vulnerability-scanner/SKILL.md",
+   "source_path": "skills/trivy-container-vulnerability-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "e550f3b1d789438cbc98f676d12658fbd2adfb1d",
+   "sha256": "50e6dd594ee549c8b51cbd3b1bc89b8139a7fce886c1bdcdd42e40e12e64bd1a",
+   "bytes": 1713,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "be9597582712cff79aedeef80aa973f48a0bf7d79bc31f802ebcdd476262b528",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-security-scanner-containers-iac/SKILL.md",
+   "source_path": "skills/trivy-security-scanner-containers-iac/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "24fcb0d17f241654da73ddb0f420b8fe6c4c13bd",
+   "sha256": "c122d0f284257ffd708038aefdef491bcf161b572c04e77f112ae4e8bc81b228",
+   "bytes": 1872,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "9f57272ff657f674e652c168b83ffb7975a2fceeb6db49f02511fcb7b30ee0ba",
+   "primary_cwe": "CWE-1395",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-1395/agentskillexchange--skills/trivy-vulnerability-scanner-pipeline/SKILL.md",
+   "source_path": "skills/trivy-vulnerability-scanner-pipeline/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "73b157d78d944aba66922c38231376245116f026",
+   "sha256": "3c4204bbcf3bde90808e544c4a814c6977de4768d23f4a85cc8d6a337cdf8dc4",
+   "bytes": 1565,
+   "topics": [
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "50a1967d30aed88b1a0ca10ea6a07eef5ac9b9bdefd7a3807c07ed8bf9bb8dbb",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/trufflehog-credential-leak-scanner/SKILL.md",
+   "source_path": "skills/trufflehog-credential-leak-scanner/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "fabb16a7e5fafafd78dc0810cb5128ef405b6504",
+   "sha256": "cc29750c103c81b5e40514533336fa160a6db120edacc9b6c8837a6dd4a43c02",
+   "bytes": 1979,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "b1e3f43a984b6f1bd0d38a09884acaee522e1b22886e3e2bb4d17a9d5535bab6",
+   "primary_cwe": "CWE-561",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-561/agentskillexchange--skills/typescript-ast-refactor-ts-morph/SKILL.md",
+   "source_path": "skills/typescript-ast-refactor-ts-morph/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "c5dea9351891ba8c09a2856d9133f1fb78bd78fa",
+   "sha256": "6ea2c6d5227ab1b6e1cf621d4386650543ca940017031fec5985c494e4a8845b",
+   "bytes": 1165,
+   "topics": [
+    {
+     "id": "CWE-561",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "f954c82588c8498ddb7dfb0cce52ec16e93eafcf8ad0fc11f88b4dddd3c2be9d",
+   "primary_cwe": "CWE-770",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-770/agentskillexchange--skills/unkey-api-key-management-rate-limiting/SKILL.md",
+   "source_path": "skills/unkey-api-key-management-rate-limiting/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "0a493f3976e00ed82cc78dca9f2054c7206cd0d3",
+   "sha256": "b5a744866b409c936c4afb9ce5566df6a781beb73f7eba98fffa4d0b3ba9f42a",
+   "bytes": 1535,
+   "topics": [
+    {
+     "id": "CWE-770",
+     "mapping": "Inferred",
+     "basis": "Title",
+     "line": 2
+    }
+   ]
+  },
+  {
+   "record_id": "f7a8e296b773ad5dcec10efaaa22cbf03b05fdf90eeca127c78a3f4c2d220e12",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/vault-secrets-rotation-orchestrator/SKILL.md",
+   "source_path": "skills/vault-secrets-rotation-orchestrator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "74d571ce8e5268397fe9423ff563b46f7d4cc6e4",
+   "sha256": "ecb89c7fe400c6d06b7240017d7a00290a7ea0f4f84c1d9995a9afde469321a2",
+   "bytes": 1937,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "9ba3b2c68701c801b7d63e78b0d35cfad3c9ad3e72a5852af7493b544772a8c2",
+   "primary_cwe": "CWE-522",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-522/agentskillexchange--skills/vault-secrets-rotator/SKILL.md",
+   "source_path": "skills/vault-secrets-rotator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "4edcfc46e7c1c62de4c9ef78d82e1650e415ae58",
+   "sha256": "a49ba19fef9e8530b517f1edb86260603712fe8836dc86ee2b5d84681c2f328b",
+   "bytes": 1831,
+   "topics": [
+    {
+     "id": "CWE-522",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "0c0c8e9cf9e8e8fc16b01af2a3c47c9b5cd373e69890ed2ad40b4ae6c83e6bab",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/webhook-http-endpoint-server-shell-commands/SKILL.md",
+   "source_path": "skills/webhook-http-endpoint-server-shell-commands/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "409cacb4923619b229056d3973b91d6852e32c36",
+   "sha256": "195a3a454a90c2920c63a607beee47bf4fd7a4afe72d71c9f0739fbe1892c44e",
+   "bytes": 2506,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Guidance",
+     "line": 42
+    }
+   ]
+  },
+  {
+   "record_id": "16832e046e532249713cb08113e2a04a12c372e399b31b2022e91fce98e251d6",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/woocommerce-webhook-orchestrator/SKILL.md",
+   "source_path": "skills/woocommerce-webhook-orchestrator/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "12e3aadc219248c8e31d27715f0c8a6fa7041c30",
+   "sha256": "6e37164d44174edfd3aadc2570b5b9f711f059c67d1125a2a2472d6a5e31bfaf",
+   "bytes": 2382,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "72bd09d3bacc9000c6fbd8099383de21d20f99cd967801dd97ea32fe1a66c6fa",
+   "primary_cwe": "CWE-521",
+   "mapping": "Inferred",
+   "status": "classification only",
+   "topics": [
+    {
+     "id": "CWE-521",
+     "mapping": "Inferred",
+     "basis": "Description",
+     "line": 4
+    },
+    {
+     "id": "CWE-1395",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "record_id": "3c56791a8d00e41677d81fa57333c62f06010a83e9b3c09236857305dd25b4d5",
+   "primary_cwe": "CWE-653",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-653/agentskillexchange--skills/wrap-local-coding-agents-in-deny-by-default-least-privilege-sandboxes-with-greywall/SKILL.md",
+   "source_path": "skills/wrap-local-coding-agents-in-deny-by-default-least-privilege-sandboxes-with-greywall/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "3fdd4e282edd068d5adc2710743cad06b762e0cc",
+   "sha256": "cfcab3154279c2d303116e480d45d774b8aba0ac6c231801d94f80c4d3b2527c",
+   "bytes": 2170,
+   "topics": [
+    {
+     "id": "CWE-653",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    },
+    {
+     "id": "CWE-269",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 17
+    }
+   ]
+  },
+  {
+   "record_id": "de836d39392005fdb762b63b66246910243720e4935e183a010989bf70c063f3",
+   "primary_cwe": "CWE-347",
+   "mapping": "Inferred",
+   "status": "published",
+   "local_path": "CWE-347/agentskillexchange--skills/xquik-x-data-api-skill/SKILL.md",
+   "source_path": "skills/xquik-x-data-api-skill/SKILL.md",
+   "source_project": "agentskillexchange/skills",
+   "git_blob": "7b33a628785f60505eeeac68dc3b6b227f4490e3",
+   "sha256": "3010f8da5653831ead8a1b5c3eb6127a5b9ad41657c84354755ced0492fa1ac6",
+   "bytes": 2225,
+   "topics": [
+    {
+     "id": "CWE-347",
+     "mapping": "Inferred",
+     "basis": "Reviewed",
+     "line": 4
+    }
+   ]
+  }
+ ]
+}
