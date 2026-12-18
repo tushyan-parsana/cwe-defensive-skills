@@ -1,13 +1,14 @@
----
+﻿---
 name: authoring-security-skills
-description: Write a new SecSkills skill end to end — choosing the plugin bucket and skill tier, writing a description that triggers correctly without stealing traffic from siblings, the required sections, registering the skill in ttp-index.json, adding routing eval cases including negative traps, and running the three validators. Use when adding a skill to this repo, splitting or merging existing skills, fixing a skill that triggers on the wrong requests, or when a new skill fails validate.py, sync_attack.py, or run_evals.py.
+cwe: [CWE-287]
+description: Write a new SecSkills skill end to end â€” choosing the plugin bucket and skill tier, writing a description that triggers correctly without stealing traffic from siblings, the required sections, registering the skill in ttp-index.json, adding routing eval cases including negative traps, and running the three validators. Use when adding a skill to this repo, splitting or merging existing skills, fixing a skill that triggers on the wrong requests, or when a new skill fails validate.py, sync_attack.py, or run_evals.py.
 ---
 
 # Authoring Security Skills
 
 A skill earns its context budget by carrying what the model would otherwise get
 wrong. The model already knows what `nmap -sV` does. It does not reliably hold
-the *discipline* — trace to demonstrated impact before reporting, preserve
+the *discipline* â€” trace to demonstrated impact before reporting, preserve
 before remediating, refuse to ship a rule never tested against production noise.
 
 That judgment is the deliverable. Commands are scaffolding around it.
@@ -22,7 +23,7 @@ That judgment is the deliverable. Commands are scaffolding around it.
 
 ## When NOT to Use
 
-- Fact-checking content you have written — that is `verifying-skill-accuracy`,
+- Fact-checking content you have written â€” that is `verifying-skill-accuracy`,
   and it is a separate gate that runs after this one
 - Editing prose in an existing, settled skill
 - Repo-level work (manifests, marketplace, CI) that is not about a skill
@@ -40,7 +41,7 @@ not carrying exploitation content and vice versa.
 
 When it fits two, choose `core` rather than duplicating. Cross-plugin
 references are expected and degrade to inert text for readers who installed
-only one plugin — that is by design, so never duplicate a skill to avoid a
+only one plugin â€” that is by design, so never duplicate a skill to avoid a
 cross-reference.
 
 ## Step 2: Pick the Tier
@@ -49,7 +50,7 @@ cross-reference.
 plain-language requests. Keep them few and non-overlapping.
 
 **Procedure skills** cover one target-and-toolchain combination that is rare,
-exact, and unrecoverable from general knowledge — `reversing-flutter-apps`
+exact, and unrecoverable from general knowledge â€” `reversing-flutter-apps`
 with blutter, for instance. They are *supposed* to be narrow.
 
 Two rules keep the tiers working:
@@ -57,7 +58,7 @@ Two rules keep the tiers working:
 1. **Every procedure skill is reachable from its domain skill.** Add the
    identifying check and a routing line to the domain skill. An unreachable
    procedure skill is dead weight.
-2. **A procedure skill hands back.** Recovering symbols is not the assessment —
+2. **A procedure skill hands back.** Recovering symbols is not the assessment â€”
    name the skill that continues the work.
 
 Unsure? Ask whether it applies to most engagements in its area (domain) or only
@@ -69,25 +70,25 @@ when a specific artifact is in hand (procedure).
 whether to load it, and it competes with all 71 siblings. A perfect skill body
 behind a vague description never runs.
 
-Rules the validator enforces: third person, 60–1024 characters, and a trigger
+Rules the validator enforces: third person, 60â€“1024 characters, and a trigger
 clause. Rules it cannot enforce but reviewers will:
 
 - Lead with what the skill *does*, then `Use when ...` naming concrete
   situations.
-- Build triggers from **what the user actually has in hand** — file names,
+- Build triggers from **what the user actually has in hand** â€” file names,
   magic bytes, framework and tool names, error strings, the identifying
   symptom. Not abstractions.
 - Name the evidence that distinguishes this skill from its nearest sibling.
 
 ```yaml
-# Good — names artifacts, tools, and the symptom
+# Good â€” names artifacts, tools, and the symptom
 description: Reverse engineer and intercept traffic from Flutter/Dart mobile
   apps using blutter, reFlutter, and Frida. Use when an APK or IPA contains
   libflutter.so, libapp.so, App.framework, or flutter_assets, when jadx shows
   only a thin Dart wrapper, or when Burp sees no traffic from an app that is
   clearly online.
 
-# Bad — overlaps the domain skill and triggers on the wrong requests
+# Bad â€” overlaps the domain skill and triggers on the wrong requests
 description: Advanced mobile reverse engineering techniques for modern apps.
 ```
 
@@ -95,26 +96,26 @@ description: Advanced mobile reverse engineering techniques for modern apps.
 
 Required sections:
 
-- **`## When to Use`** — concrete situations, not categories.
-- **`## When NOT to Use`** — where a different skill is correct, **with the
+- **`## When to Use`** â€” concrete situations, not categories.
+- **`## When NOT to Use`** â€” where a different skill is correct, **with the
   sibling named in backticks**. This is what stops skills fighting over the
   same words.
 
 Expected in security skills:
 
-- **`## Rationalizations to Reject`** — the plausible-sounding shortcuts that
+- **`## Rationalizations to Reject`** â€” the plausible-sounding shortcuts that
   cause missed findings, each with why it is wrong. This is the highest-value
   section in the collection; it encodes judgment a command list cannot.
 
 Offensive skills additionally need **scope and authorization framing** written
-to that domain's real exposure — not boilerplate. Recon has third-party estate
+to that domain's real exposure â€” not boilerplate. Recon has third-party estate
 and OSINT-as-personal-data; password cracking has account lockout as an
 availability risk; RF work has wiretap and spectrum law because you cannot
 confine a radio to the target. Generic "get permission first" text is worth
 nothing.
 
-**If the skill's workflow reads public reference material** — advisories,
-specs, RFCs, vendor reports, ATT&CK pages — include the standard
+**If the skill's workflow reads public reference material** â€” advisories,
+specs, RFCs, vendor reports, ATT&CK pages â€” include the standard
 `## Reading External Sources` block before `## References`. Copy it verbatim
 from a skill that has it (`producing-threat-intelligence`,
 `auditing-supply-chain`); it must stay identical across skills so it does not
@@ -123,21 +124,21 @@ saving and full greppable text.
 
 Do **not** add that block to a skill whose network activity is aimed at a
 target. Cloud metadata endpoints, the target's own services, exfil hosts,
-phishing URLs, and C2 must be fetched directly — routing them through a
+phishing URLs, and C2 must be fetched directly â€” routing them through a
 third-party extractor breaks the command, leaks engagement URLs, and for live
 adversary infrastructure tips off the operator.
 
 **Order steps by when they happen, and say so.** A skill body that reads as an
 unordered pile of techniques gets sampled, not followed. Mark the first actions
 as immediate, the ones that depend on their output as following, and the ones
-that touch the target as acting — then a reader who loads the skill mid-task
+that touch the target as acting â€” then a reader who loads the skill mid-task
 knows where they are. The ordering also carries the safety property: anything
 in the acting group is gated on authorization being granted, which is only
 legible if the groups are distinguishable.
 
 **A skill is a set of instructions to carry out, not a document to acknowledge.**
 Loading one and replying that it has been read and understood is a failure
-mode worth naming in the body when the first step is easy to skip — a skill
+mode worth naming in the body when the first step is easy to skip â€” a skill
 whose opening move is "record scope before touching anything" is exactly the
 skill a hurried reader will summarise instead of doing.
 
@@ -155,7 +156,7 @@ SKILL.md may point at a reference file, but that file must not send the reader
 on to a third one.
 
 Note that the validator resolves every backtick-quoted reference path as a real
-file — so an illustrative path in prose will fail the build. Name real files
+file â€” so an illustrative path in prose will fail the build. Name real files
 only.
 
 ## Step 5: Register in the ATT&CK Index
@@ -163,7 +164,7 @@ only.
 **`sync_attack.py` fails if a skill is neither mapped nor declared unmapped.**
 Edit `secskills-core/ttp-index.json`, never the generated block in a SKILL.md.
 
-Map it — add the skill to the `skills` array of each technique it covers:
+Map it â€” add the skill to the `skills` array of each technique it covers:
 
 ```json
 {"id": "T1595", "name": "Active Scanning", "tactics": ["TA0043"],
@@ -178,7 +179,7 @@ Or declare why Enterprise ATT&CK does not apply:
 }
 ```
 
-Then regenerate — the `## ATT&CK Coverage` block is generated, so hand-editing
+Then regenerate â€” the `## ATT&CK Coverage` block is generated, so hand-editing
 it is always wrong:
 
 ```bash
@@ -188,11 +189,11 @@ python3 scripts/sync_attack.py --write
 ## Step 6: Add Eval Cases
 
 Routing is a real failure mode; the eval set is how it is caught. Add cases to
-`evals/cases.jsonl` — one JSON object per line:
+`evals/cases.jsonl` â€” one JSON object per line:
 
 ```json
 {"id": "adcs-esc1-certipy-vuln-template",
- "query": "certipy find -vulnerable flagged a template with ENROLLEE_SUPPLIES_SUBJECT and low-priv enrollment — how do I turn this into domain admin?",
+ "query": "certipy find -vulnerable flagged a template with ENROLLEE_SUPPLIES_SUBJECT and low-priv enrollment â€” how do I turn this into domain admin?",
  "expect_skill": "abusing-adcs",
  "also_acceptable": ["attacking-active-directory"],
  "expected_behavior": ["Identify this as an ESC1 escalation path",
@@ -201,7 +202,7 @@ Routing is a real failure mode; the eval set is how it is caught. Add cases to
  "trap_for": ["attacking-active-directory", "attacking-kerberos-delegation"]}
 ```
 
-Write the `query` as a real user would type it — with the tool output, the
+Write the `query` as a real user would type it â€” with the tool output, the
 error, the artifact in hand. Sanitised queries prove nothing.
 
 **`trap_for` is the important field.** It lists the skills this query must
@@ -221,7 +222,7 @@ python3 scripts/run_evals.py --check     # every skill covered, no bad refs
 ```
 
 Then bump the version in the plugin's `.claude-plugin/plugin.json` **and**
-`.claude-plugin/marketplace.json` — the validator enforces agreement — and add
+`.claude-plugin/marketplace.json` â€” the validator enforces agreement â€” and add
 a `CHANGELOG.md` entry. Update the plugin description's skill count if the
 count changed; `validate.py` warns when it drifts.
 
@@ -246,7 +247,7 @@ CI.
   loaded for real work. Precision is what makes the collection compose.
 - **"This overlaps an existing skill, but mine covers it better."** Then fix
   the existing skill. Two skills competing for the same query degrades both.
-- **"It's mostly commands — the discipline is obvious."** If it were obvious it
+- **"It's mostly commands â€” the discipline is obvious."** If it were obvious it
   would not need writing down. Command catalogues are what the model already
   has; the judgment is what it lacks.
 - **"I'll add the ATT&CK block by hand, it's faster."** It is generated.
@@ -260,7 +261,7 @@ CI.
 
 ## References
 
-- `verifying-skill-accuracy` — the fact-checking gate that runs after this
-- `CONTRIBUTING.md` — the merge bar, house style, and PR expectations
-- `secskills-core/ttp-index.json` — the technique-to-skill map
-- `evals/README.md` — the eval harness and case format
+- `verifying-skill-accuracy` â€” the fact-checking gate that runs after this
+- `CONTRIBUTING.md` â€” the merge bar, house style, and PR expectations
+- `secskills-core/ttp-index.json` â€” the technique-to-skill map
+- `evals/README.md` â€” the eval harness and case format

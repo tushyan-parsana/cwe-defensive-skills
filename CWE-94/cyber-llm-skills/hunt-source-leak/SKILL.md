@@ -1,27 +1,28 @@
----
+﻿---
 name: hunt-source-leak
-description: Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface.
+cwe: [CWE-94]
+description: Hunt source code and build artifact leakage â€” JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session â€” these findings often unlock the entire attack surface.
 sources: hackerone_public, offensive_research
 report_count: 7
 ---
 
-# HUNT-SOURCE-LEAK — Source Code & Build Artifact Leakage
+# HUNT-SOURCE-LEAK â€” Source Code & Build Artifact Leakage
 
 ## Crown Jewel Targets
 
 Source map exposing TypeScript source = see all API routes, auth logic, secrets. Swagger/OpenAPI JSON = complete API surface map.
 
 **Highest-value findings:**
-- **`.js.map` source maps** — reconstruct full TypeScript/ES6 source code → find hardcoded API keys, internal endpoints, auth logic bypasses
-- **`swagger.json` / `openapi.json`** — complete REST API specification with all endpoints, parameters, auth schemes, and internal route names
-- **`.env` / `.env.production`** — APP_KEY, DB_PASSWORD, API_KEY, SECRET_KEY in plaintext
-- **`.git/` exposure** — `git clone` the entire source history → all past hardcoded secrets
-- **`asset-manifest.json` / `_next/static/`** — all JS bundle paths → systematic source map discovery
-- **`build-info` / `info.json`** — git commit hash, build timestamp, dependency versions → CVE targeting
+- **`.js.map` source maps** â€” reconstruct full TypeScript/ES6 source code â†’ find hardcoded API keys, internal endpoints, auth logic bypasses
+- **`swagger.json` / `openapi.json`** â€” complete REST API specification with all endpoints, parameters, auth schemes, and internal route names
+- **`.env` / `.env.production`** â€” APP_KEY, DB_PASSWORD, API_KEY, SECRET_KEY in plaintext
+- **`.git/` exposure** â€” `git clone` the entire source history â†’ all past hardcoded secrets
+- **`asset-manifest.json` / `_next/static/`** â€” all JS bundle paths â†’ systematic source map discovery
+- **`build-info` / `info.json`** â€” git commit hash, build timestamp, dependency versions â†’ CVE targeting
 
 ---
 
-## Phase 1 — Quick Wins (Run First)
+## Phase 1 â€” Quick Wins (Run First)
 
 ```bash
 # These 10 requests take <30 seconds and often yield Critical findings
@@ -47,12 +48,12 @@ done
 
 ---
 
-## Phase 2 — Source Map Discovery
+## Phase 2 â€” Source Map Discovery
 
 > **Always resolve the CURRENT build hash before testing, and again before
 > re-verifying.** Bundle filenames are content-hashed, so they rotate on every
 > deploy. A `.map` URL recorded yesterday can 404 today while the map is still
-> fully exposed under a new name. **A 404 at the old URL is not remediation** —
+> fully exposed under a new name. **A 404 at the old URL is not remediation** â€”
 > it is a new build.
 >
 > ```bash
@@ -65,7 +66,7 @@ done
 > **Lesson from an authorized engagement.** A large production map was found at
 > `main.<hashA>.js.map`. On re-verification that URL returned a small HTML
 > soft-404 and the finding was nearly closed as fixed. The bundle had rotated to
-> `main.<hashB>.js` — and the map was still published at `main.<hashB>.js.map`,
+> `main.<hashB>.js` â€” and the map was still published at `main.<hashB>.js.map`,
 > same size. Nothing had been remediated.
 >
 > Tell the client this explicitly in the report: **redeploying does not fix source
@@ -116,7 +117,7 @@ grep -r "http://internal\|localhost\|127\.0\.0\.1\|10\.\|172\.\|192\.168" /tmp/s
 
 ---
 
-## Phase 3 — Swagger / OpenAPI Discovery
+## Phase 3 â€” Swagger / OpenAPI Discovery
 
 ```bash
 # Common paths
@@ -152,7 +153,7 @@ done
 
 ---
 
-## Phase 4 — .git Exposure
+## Phase 4 â€” .git Exposure
 
 ```bash
 # Check if .git directory is accessible
@@ -174,7 +175,7 @@ trufflehog git file:///tmp/dumped-repo/ 2>/dev/null | head -50
 
 ---
 
-## Phase 5 — Forgotten Files & Debug Endpoints
+## Phase 5 â€” Forgotten Files & Debug Endpoints
 
 ```bash
 # Build artifacts and debug files
@@ -206,7 +207,7 @@ done
 
 ---
 
-## Phase 6 — .DS_Store File Listing
+## Phase 6 â€” .DS_Store File Listing
 
 ```bash
 # .DS_Store files on macOS-deployed web servers reveal directory structure
@@ -228,7 +229,7 @@ python3 ds_store_exp.py "https://$TARGET/"
 
 ---
 
-## Phase 7 — webpack Chunk Analysis
+## Phase 7 â€” webpack Chunk Analysis
 
 ```bash
 # Download and analyze webpack chunks for hardcoded values
@@ -257,10 +258,10 @@ done
 
 | Source leak finding | Chain to | Impact |
 |--------------------|----------|--------|
-| Source map with API key | Use key directly → API access | High/Critical |
+| Source map with API key | Use key directly â†’ API access | High/Critical |
 | Source map with auth logic | Find auth bypass route | Critical |
-| Swagger → internal endpoints | Test undocumented admin routes | High |
-| .git exposed | Full source history → all past secrets | Critical |
+| Swagger â†’ internal endpoints | Test undocumented admin routes | High |
+| .git exposed | Full source history â†’ all past secrets | Critical |
 | build-info with git hash | CVE targeting exact version | High |
 | .env with DB_PASSWORD | Direct database access | Critical |
 
@@ -288,10 +289,10 @@ trufflehog filesystem /tmp/repo/
 
 ## Validation
 
-✅ Source map: reconstructed TypeScript source contains API endpoints or hardcoded secrets
-✅ Swagger: JSON contains internal endpoints not visible in UI
-✅ .git exposed: git-dumper successfully clones repo, secrets in history
-✅ .env exposed: DATABASE_URL, API_KEY, SECRET_KEY visible in plaintext
+âœ… Source map: reconstructed TypeScript source contains API endpoints or hardcoded secrets
+âœ… Swagger: JSON contains internal endpoints not visible in UI
+âœ… .git exposed: git-dumper successfully clones repo, secrets in history
+âœ… .env exposed: DATABASE_URL, API_KEY, SECRET_KEY visible in plaintext
 
 **Severity:**
 - .env with credentials: Critical

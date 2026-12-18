@@ -1,21 +1,22 @@
----
+﻿---
 name: bug-bounty-ssrf
-description: Identificación y explotación de vulnerabilidades Server-Side Request Forgery (SSRF). Incluye bypasses de esquemas URL, filtros IP/DNS rebinding y acceso a servicios Cloud Metadata (AWS IMDSv1/v2, GCP, Azure, Kubernetes).
+cwe: [CWE-918]
+description: IdentificaciÃ³n y explotaciÃ³n de vulnerabilidades Server-Side Request Forgery (SSRF). Incluye bypasses de esquemas URL, filtros IP/DNS rebinding y acceso a servicios Cloud Metadata (AWS IMDSv1/v2, GCP, Azure, Kubernetes).
 ---
 
 # Skill: Server-Side Request Forgery (SSRF) & Internal Pivot
 
-Esta habilidad instruye al agente en la identificación de puntos de entrada donde la aplicación web realiza peticiones HTTP hacia URLs suministradas por el usuario (webhooks, importación de imágenes, vista previa de enlaces, PDF generators) y cómo pivotar hacia redes internas y metadata de la nube.
+Esta habilidad instruye al agente en la identificaciÃ³n de puntos de entrada donde la aplicaciÃ³n web realiza peticiones HTTP hacia URLs suministradas por el usuario (webhooks, importaciÃ³n de imÃ¡genes, vista previa de enlaces, PDF generators) y cÃ³mo pivotar hacia redes internas y metadata de la nube.
 
-## 📌 Puntos de Entrada Comunes
-- Parámetros de URL: `url=`, `file=`, `path=`, `dest=`, `redirect=`, `feed=`, `site=`, `val=`, `uri=`.
-- Carga de archivos por URL o importación de avatares.
+## ðŸ“Œ Puntos de Entrada Comunes
+- ParÃ¡metros de URL: `url=`, `file=`, `path=`, `dest=`, `redirect=`, `feed=`, `site=`, `val=`, `uri=`.
+- Carga de archivos por URL o importaciÃ³n de avatares.
 - Generadores de PDF a partir de HTML/URLs (wkhtmltopdf, Puppeteer).
-- Webhooks de integración (GitHub webhooks, Slack webhooks, Zapier integrations).
+- Webhooks de integraciÃ³n (GitHub webhooks, Slack webhooks, Zapier integrations).
 
 ---
 
-## 🛠️ Vectores de Prueba y Targets Sensibles
+## ðŸ› ï¸ Vectores de Prueba y Targets Sensibles
 
 ### 1. Loopback Localhost Bypasses
 - `http://127.0.0.1:80` / `http://localhost`
@@ -25,7 +26,7 @@ Esta habilidad instruye al agente en la identificación de puntos de entrada don
 - `http://127.1` / `http://127.0.0.1.nip.io`
 - IPv6: `http://[::]:80/` / `http://[0000::1]:80/`
 
-### 2. Endpoints de Cloud Metadata (Objetivos de Máximo Impacto)
+### 2. Endpoints de Cloud Metadata (Objetivos de MÃ¡ximo Impacto)
 - **AWS EC2 Metadata (IMDSv1)**:
   `http://169.254.169.254/latest/meta-data/iam/security-credentials/`
 - **GCP (Google Cloud Platform)**:
@@ -37,7 +38,7 @@ Esta habilidad instruye al agente en la identificación de puntos de entrada don
 
 ---
 
-## 📚 Bypasses y Referencias de Write-ups
+## ðŸ“š Bypasses y Referencias de Write-ups
 
-Consulta la guía detallada de bypasses de DNS Rebinding e IP Blacklists:
+Consulta la guÃ­a detallada de bypasses de DNS Rebinding e IP Blacklists:
 [ssrf-cloud-bypasses.md](file:///C:/Users/logir/.gemini/antigravity-ide/scratch/bug-bounty-skills/skills/bug-bounty-ssrf/references/ssrf-cloud-bypasses.md)

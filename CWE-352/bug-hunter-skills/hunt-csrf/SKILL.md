@@ -1,6 +1,7 @@
----
+﻿---
 name: hunt-csrf
-description: Cross-site request forgery hunting. Use when testing state-changing actions — profile updates, password/email changes, purchases, deletions — for missing anti-CSRF protection.
+cwe: [CWE-352]
+description: Cross-site request forgery hunting. Use when testing state-changing actions â€” profile updates, password/email changes, purchases, deletions â€” for missing anti-CSRF protection.
 ---
 
 # Cross-Site Request Forgery (CSRF)
@@ -9,14 +10,14 @@ description: Cross-site request forgery hunting. Use when testing state-changing
 
 Only test in-scope targets with explicit authorization, or lab targets you
 own. Test with your own accounts only. Build the PoC against your own
-session — never trick a real user into submitting a forged request.
+session â€” never trick a real user into submitting a forged request.
 
 ## How it works
 
 The browser automatically sends cookies with cross-site requests. If a
 state-changing request has no unpredictable token (or another check tying
 it to the site), a malicious page can make the victim's browser perform
-the action — change their email, transfer money, delete data — while they
+the action â€” change their email, transfer money, delete data â€” while they
 are logged in.
 
 ## Where to look
@@ -24,7 +25,7 @@ are logged in.
 - Profile updates: email change, password change, name, phone.
 - Money actions: transfers, purchases, payout settings.
 - Destructive actions: delete account, delete content, revoke access.
-- Any POST/PUT/DELETE that changes state — especially ones that work
+- Any POST/PUT/DELETE that changes state â€” especially ones that work
   with a simple form POST (no custom headers, no JSON-only body).
 
 ## Detection steps
@@ -40,7 +41,7 @@ are logged in.
    account. If the action happens, CSRF is confirmed.
 5. Check the cookie flags: `SameSite=Lax` (the modern default) blocks
    most cross-site POST CSRF. If the session cookie has no SameSite
-   attribute, the attack surface is wider — note it in the report.
+   attribute, the attack surface is wider â€” note it in the report.
 
 ## Confirming real impact vs false positive
 
@@ -56,7 +57,7 @@ are logged in.
 
 - CSRF on account takeover actions (email/password change): High.
 - CSRF on money or destructive actions: Medium to High.
-- CSRF on low-impact settings (theme, display name): Low — check the
+- CSRF on low-impact settings (theme, display name): Low â€” check the
   program's exclusions; often not accepted.
 
 ## Remediation note

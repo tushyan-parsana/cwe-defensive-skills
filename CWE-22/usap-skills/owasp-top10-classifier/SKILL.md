@@ -1,5 +1,6 @@
----
+﻿---
 name: owasp-top10-classifier
+cwe: [CWE-22]
 description: USAP agent skill for OWASP Top 10 2025 classification. Use for mapping a webapp finding description to one or more OWASP Top 10 categories with confidence scoring, so downstream skills can route on a structured taxonomy instead of free text.
 license: MIT
 metadata:
@@ -49,7 +50,7 @@ A classification output is only complete when:
 2. **Score each OWASP category.** Apply the keyword/CWE map below. Each match yields a base score; multiple matches sum (capped at 1.0).
 3. **Rank categories.** Sort by score descending.
 4. **Set severity.** Top score >= 0.7 produces `medium` baseline; combine with caller-provided `cvss_score` to escalate.
-5. **Pick next agent.** If top score >= 0.7 and only one category dominant — route to `webapp-risk-triage` for re-triage. If two categories tied — route to `appsec-devsecops/sast-dast-coordinator` for human disambiguation.
+5. **Pick next agent.** If top score >= 0.7 and only one category dominant â€” route to `webapp-risk-triage` for re-triage. If two categories tied â€” route to `appsec-devsecops/sast-dast-coordinator` for human disambiguation.
 6. **Emit the 11-field contract.**
 
 ## OWASP 2025 keyword map
@@ -74,9 +75,9 @@ Output payload conforms to `standards/output-contract.md`. Required fields popul
 - `agent_slug: "owasp-top10-classifier"`
 - `intent_type: "detect"` (or `"report"` on out-of-scope)
 - `action`, `rationale`, `confidence`, `severity`
-- `key_findings` — each entry begins with the OWASP code (`A03: ...`)
-- `evidence_references` — required at `high` and above
-- `next_agents` — always populated
+- `key_findings` â€” each entry begins with the OWASP code (`A03: ...`)
+- `evidence_references` â€” required at `high` and above
+- `next_agents` â€” always populated
 - `human_approval_required: false` (this skill never recommends mutations)
 - `timestamp_utc`
 

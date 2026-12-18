@@ -1,6 +1,7 @@
----
+﻿---
 name: hunt-auth
-description: Broken authentication and session management hunting — login flaws, password reset issues, session handling. Use when testing login, signup, password reset, and session behavior.
+cwe: [CWE-287]
+description: Broken authentication and session management hunting â€” login flaws, password reset issues, session handling. Use when testing login, signup, password reset, and session behavior.
 ---
 
 # Broken Authentication
@@ -15,8 +16,8 @@ captured session belonging to a real user.
 
 ## How it works
 
-Authentication is the gate to the app. When the gate is weak — no brute-
-force protection, predictable reset tokens, sessions that never expire —
+Authentication is the gate to the app. When the gate is weak â€” no brute-
+force protection, predictable reset tokens, sessions that never expire â€”
 an attacker walks through it as someone else.
 
 ## Where to look
@@ -31,8 +32,8 @@ an attacker walks through it as someone else.
 
 ## Detection steps
 
-1. **Rate limiting:** send 10–20 failed logins for YOUR OWN test account.
-   If nothing blocks or slows you, note it (weak on its own — needs an
+1. **Rate limiting:** send 10â€“20 failed logins for YOUR OWN test account.
+   If nothing blocks or slows you, note it (weak on its own â€” needs an
    impact story; many programs exclude missing rate limiting alone).
 2. **User enumeration:** compare login / reset responses for an existing
    vs a non-existing account. Different messages or timing = enumeration.
@@ -40,7 +41,7 @@ an attacker walks through it as someone else.
    long and random? Does it expire? Is it single-use? Does the reset link
    leak in the Referer header or in an analytics request?
 4. **Session fixation:** log in, note the session cookie; log out and log
-   in again — did the session ID change? If not, fixation may be possible.
+   in again â€” did the session ID change? If not, fixation may be possible.
 5. **Logout:** after logout, replay the old session cookie. If it still
    works, sessions are not invalidated.
 6. **2FA bypass:** try skipping the 2FA step by navigating directly to an
@@ -51,7 +52,7 @@ an attacker walks through it as someone else.
 
 - Account takeover of another user (via reset token flaw or 2FA bypass):
   confirmed only by taking over YOUR OWN second test account the same way.
-- Missing rate limiting alone is usually Low / Informational — pair it
+- Missing rate limiting alone is usually Low / Informational â€” pair it
   with something concrete (e.g. no lockout + weak password policy) or
   check the program's exclusions.
 - A session cookie without Secure/HttpOnly flags is a hardening note, not

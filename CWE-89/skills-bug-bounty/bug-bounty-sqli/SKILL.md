@@ -1,17 +1,18 @@
----
+﻿---
 name: bug-bounty-sqli
-description: Auditoría, identificación y explotación de vulnerabilidades SQL Injection (SQLi) en aplicaciones web, APIs y plugins de CMS. Incluye métodos de extracción in-band, blind, time-based y out-of-band.
+cwe: [CWE-89]
+description: AuditorÃ­a, identificaciÃ³n y explotaciÃ³n de vulnerabilidades SQL Injection (SQLi) en aplicaciones web, APIs y plugins de CMS. Incluye mÃ©todos de extracciÃ³n in-band, blind, time-based y out-of-band.
 ---
 
 # Skill: SQL Injection (SQLi) Assessment & Exploitation
 
-Esta habilidad permite al agente identificar puntos de entrada vulnerables a inyección SQL en consultas SQL dinámicas no parametrizadas, evadir sanitizaciones básicas y elevar el impacto (acceso a bases de datos, exfiltración de tablas, RCE via `SELECT INTO OUTFILE` o funciones de sistema).
+Esta habilidad permite al agente identificar puntos de entrada vulnerables a inyecciÃ³n SQL en consultas SQL dinÃ¡micas no parametrizadas, evadir sanitizaciones bÃ¡sicas y elevar el impacto (acceso a bases de datos, exfiltraciÃ³n de tablas, RCE via `SELECT INTO OUTFILE` o funciones de sistema).
 
-## 📌 Tipos de Inyección y Diagnóstico
+## ðŸ“Œ Tipos de InyecciÃ³n y DiagnÃ³stico
 
 ### 1. In-Band SQLi (Union-Based / Error-Based)
 - Probar balanceo de comillas: `'`, `"`, `')`, `"))`.
-- Detección de errores explícitos (`Syntax error in SQL statement`, `Unclosed quotation mark`).
+- DetecciÃ³n de errores explÃ­citos (`Syntax error in SQL statement`, `Unclosed quotation mark`).
 - Mapeo de columnas mediante `ORDER BY 1,2,3...` y `UNION SELECT NULL, NULL, NULL...`.
 
 ### 2. Blind SQLi (Boolean-Based)
@@ -33,7 +34,7 @@ Esta habilidad permite al agente identificar puntos de entrada vulnerables a iny
 
 ---
 
-## 📚 Casos Históricos de Referencia
+## ðŸ“š Casos HistÃ³ricos de Referencia
 
 Para consultar write-ups de SQLi en empresas como Yahoo, GitHub Enterprise y Uber:
 [sqli-techniques.md](file:///C:/Users/logir/.gemini/antigravity-ide/scratch/bug-bounty-skills/skills/bug-bounty-sqli/references/sqli-techniques.md)

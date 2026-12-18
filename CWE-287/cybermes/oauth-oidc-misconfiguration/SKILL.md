@@ -1,10 +1,11 @@
----
+﻿---
 name: oauth-oidc-misconfiguration
+cwe: [CWE-287]
 description: >-
   OAuth and OIDC misconfiguration testing playbook. Use when reviewing redirect URI handling, state and nonce validation, PKCE, token audience, callback binding, and identity-provider trust flaws.
 ---
 
-# SKILL: OAuth and OIDC Misconfiguration — Redirects, PKCE, Scopes, and Token Binding
+# SKILL: OAuth and OIDC Misconfiguration â€” Redirects, PKCE, Scopes, and Token Binding
 
 > **AI LOAD INSTRUCTION**: Use this skill when the target uses OAuth 2.0 or OpenID Connect and you need a focused misconfiguration checklist: redirect URI validation, state and nonce handling, PKCE enforcement, token audience, and account binding mistakes.
 

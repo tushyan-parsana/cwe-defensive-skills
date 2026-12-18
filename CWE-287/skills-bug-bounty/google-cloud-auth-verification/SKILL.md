@@ -1,5 +1,6 @@
----
+﻿---
 name: google-cloud-recipe-auth
+cwe: [CWE-287]
 metadata:
   version: "1.0.2"
   category: GettingStarted
@@ -223,7 +224,7 @@ authenticated principal can do.
 2.  **Authz**: Grant your email the `roles/storage.objectViewer` role on a
     bucket.
 3.  **Code**: Use the Python `storage.Client()`. It automatically finds your
-    local credentials via ADC. *Note: ADC searches in a specific order—first
+    local credentials via ADC. *Note: ADC searches in a specific orderâ€”first
     checking the `GOOGLE_APPLICATION_CREDENTIALS` environment variable, then the
     local gcloud JSON file, and finally the attached service account metadata
     server.*

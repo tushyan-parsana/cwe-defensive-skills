@@ -1,6 +1,7 @@
----
+﻿---
 name: hunt-xss
-description: Cross-site scripting hunting — reflected, stored, and DOM XSS. Use when testing search boxes, comments, profiles, or any place user input is displayed back to users.
+cwe: [CWE-79]
+description: Cross-site scripting hunting â€” reflected, stored, and DOM XSS. Use when testing search boxes, comments, profiles, or any place user input is displayed back to users.
 ---
 
 # Cross-Site Scripting (XSS)
@@ -8,7 +9,7 @@ description: Cross-site scripting hunting — reflected, stored, and DOM XSS. Us
 ## Scope rule
 
 Only test in-scope targets with explicit authorization, or lab targets you
-own. Use harmless proof payloads (`alert(1)`, `console.log`) — never steal
+own. Use harmless proof payloads (`alert(1)`, `console.log`) â€” never steal
 real session tokens, never run payloads against real users, never exfiltrate
 data. Confirm the execution, screenshot it, stop.
 
@@ -16,7 +17,7 @@ data. Confirm the execution, screenshot it, stop.
 
 User input is reflected into a page without proper encoding, so the browser
 treats it as code. The attacker's script then runs in a victim's browser
-session — it can read page content, perform actions as the victim, or
+session â€” it can read page content, perform actions as the victim, or
 redirect them.
 
 Three types:
@@ -63,12 +64,12 @@ Standard test payloads (public knowledge):
 
 ## Confirming real impact vs false positive
 
-- The payload must actually execute (alert fires / console output) — a
+- The payload must actually execute (alert fires / console output) â€” a
   payload merely visible in the page source as encoded text is not XSS.
 - Self-XSS (only executes for the attacker themself, e.g. in their own
   profile preview) is almost always excluded by programs. Real impact
   needs another user (or an admin) to trigger it.
-- If a WAF blocks the payload, that is not a finding — try a different
+- If a WAF blocks the payload, that is not a finding â€” try a different
   context, do not spend hours on filter bypass as a beginner.
 
 ## Severity guidance
@@ -76,11 +77,11 @@ Standard test payloads (public knowledge):
 - Stored XSS affecting other users or admins: High (Critical if it can
   reach an admin session and take over accounts).
 - Reflected XSS with a plausible victim flow: Medium.
-- Self-XSS or XSS requiring heavy victim interaction: Low / N/A —
+- Self-XSS or XSS requiring heavy victim interaction: Low / N/A â€”
   check program exclusions first.
 
 ## Remediation note
 
 Context-aware output encoding on render; Content Security Policy as
 defense-in-depth; never insert untrusted data with `innerHTML` or
-equivalent sinks — use `textContent` and framework auto-escaping.
+equivalent sinks â€” use `textContent` and framework auto-escaping.

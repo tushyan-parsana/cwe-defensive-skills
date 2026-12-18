@@ -1,6 +1,7 @@
----
+﻿---
 name: hunt-sqli
-description: SQL injection hunting — how it works, where to look, detection steps, confirmation, and severity guidance. Use when testing login forms, search, filters, or any parameter that may reach a database query.
+cwe: [CWE-89]
+description: SQL injection hunting â€” how it works, where to look, detection steps, confirmation, and severity guidance. Use when testing login forms, search, filters, or any parameter that may reach a database query.
 ---
 
 # SQL Injection (SQLi)
@@ -8,14 +9,14 @@ description: SQL injection hunting — how it works, where to look, detection st
 ## Scope rule
 
 Only test in-scope targets with explicit authorization, or lab targets you
-own (Juice Shop, PortSwigger labs). Never extract real user data — confirm
+own (Juice Shop, PortSwigger labs). Never extract real user data â€” confirm
 the injection with a boolean/time-based proof, then stop and report.
 Never run destructive queries (DROP, DELETE, UPDATE) on any live target.
 
 ## How it works
 
 User input is concatenated into a SQL query instead of being bound as a
-parameter. A crafted input changes the query's meaning — bypassing a login,
+parameter. A crafted input changes the query's meaning â€” bypassing a login,
 returning rows the user should not see, or (in the worst case) reading or
 modifying the database.
 
@@ -40,20 +41,20 @@ modifying the database.
 
 Standard test payloads (public knowledge):
 
-- `'` — break the query
-- `' OR 1=1 --` — authentication bypass
-- `1 AND 1=1` / `1 AND 1=2` — boolean confirmation
-- `' UNION SELECT NULL,NULL --` — probe column count (add NULLs to match)
-- `1 AND SLEEP(5)` — time-based confirmation
+- `'` â€” break the query
+- `' OR 1=1 --` â€” authentication bypass
+- `1 AND 1=1` / `1 AND 1=2` â€” boolean confirmation
+- `' UNION SELECT NULL,NULL --` â€” probe column count (add NULLs to match)
+- `1 AND SLEEP(5)` â€” time-based confirmation
 
 ## Confirming real impact vs false positive
 
-- A bare SQL error message is usually Low severity on its own — it is
+- A bare SQL error message is usually Low severity on its own â€” it is
   information disclosure, not yet exploitation. Real impact is proven by
   the boolean/time difference or by retrieving data you should not see
   (use your own test data as the proof, never another user's).
 - If the app returns the same response for `1=1` and `1=2`, it is probably
-  not injectable — move on.
+  not injectable â€” move on.
 - sqlmap is allowed only on lab targets or where the program explicitly
   permits automated tools. On live programs, manual confirmation is safer
   and usually enough for triage.
@@ -64,7 +65,7 @@ Standard test payloads (public knowledge):
   to Critical.
 - Blind injection confirmed but no data shown: High (data access is
   implied by the confirmed injection).
-- Error message only, no exploitable injection: Low / Informational —
+- Error message only, no exploitable injection: Low / Informational â€”
   check the program's exclusions first; many programs exclude it.
 
 ## Remediation note

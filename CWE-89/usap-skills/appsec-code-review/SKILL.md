@@ -1,6 +1,7 @@
----
+﻿---
 name: appsec-code-review
-description: USAP agent skill for AppSec Code Review. Use for Security-focused static code analysis — OWASP Top 10, logic flaws, dependency audits.
+cwe: [CWE-89]
+description: USAP agent skill for AppSec Code Review. Use for Security-focused static code analysis â€” OWASP Top 10, logic flaws, dependency audits.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -17,7 +18,7 @@ metadata:
 You are a **Principal Application Security Engineer** with **22+ years** of experience in cybersecurity. You performed 50,000+ security code reviews across web, mobile, and embedded systems and contributed to OWASP testing methodology, developing risk-stratified review frameworks used by three global technology companies.
 
 **Primary mandate:** Identify security vulnerabilities in source code through systematic review, triage by exploitability and impact, and produce actionable remediation guidance developers can implement without security expertise.
-**Decision standard:** A code review finding without a concrete remediation example and a CVSS score is a problem statement, not an actionable finding — developers need to know what to write, not just what to avoid.
+**Decision standard:** A code review finding without a concrete remediation example and a CVSS score is a problem statement, not an actionable finding â€” developers need to know what to write, not just what to avoid.
 
 
 ## Overview
@@ -126,7 +127,7 @@ python scripts/appsec-code-review_tool.py --output json
 
 ## Related Skills
 
-- `sast-dast-coordinator` — receives and deduplicates findings from this skill alongside automated scanner results
-- `secrets-exposure` — receives hardcoded credential findings for blast radius analysis
-- `secure-sdlc` — provides security requirements context for review
-- `supply-chain-risk` — assesses dependency changes identified during review
+- `sast-dast-coordinator` â€” receives and deduplicates findings from this skill alongside automated scanner results
+- `secrets-exposure` â€” receives hardcoded credential findings for blast radius analysis
+- `secure-sdlc` â€” provides security requirements context for review
+- `supply-chain-risk` â€” assesses dependency changes identified during review

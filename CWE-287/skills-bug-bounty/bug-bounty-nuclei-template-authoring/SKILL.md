@@ -1,13 +1,14 @@
----
+﻿---
 name: bug-bounty-nuclei-template-authoring
-description: Creación y diseño de plantillas declarativas YAML para Nuclei. Definición de peticiones HTTP/DNS/TCP, extractores de expresiones regulares (Regex), matchers y dorks.
+cwe: [CWE-287]
+description: CreaciÃ³n y diseÃ±o de plantillas declarativas YAML para Nuclei. DefiniciÃ³n de peticiones HTTP/DNS/TCP, extractores de expresiones regulares (Regex), matchers y dorks.
 ---
 
 # Skill: Nuclei Template Authoring & Custom Rule Design
 
-Esta habilidad capacita al agente para escribir y validar plantillas YAML declarativas para el escáner Nuclei, permitiendo automatizar la detección de vulnerabilidades recién descubiertas mediante patrones de solicitud y respuesta.
+Esta habilidad capacita al agente para escribir y validar plantillas YAML declarativas para el escÃ¡ner Nuclei, permitiendo automatizar la detecciÃ³n de vulnerabilidades reciÃ©n descubiertas mediante patrones de solicitud y respuesta.
 
-## 📌 Estructura de una Plantilla Nuclei
+## ðŸ“Œ Estructura de una Plantilla Nuclei
 
 ```yaml
 id: custom-xss-detection
@@ -37,7 +38,7 @@ http:
 
 ---
 
-## 📚 Referencias Técnicas
+## ðŸ“š Referencias TÃ©cnicas
 
-Consulta la guía de diseño en:
+Consulta la guÃ­a de diseÃ±o en:
 [nuclei-yaml-guide.md](file:///C:/Users/logir/.gemini/antigravity-ide/scratch/bug-bounty-skills/skills/bug-bounty-nuclei-template-authoring/references/nuclei-yaml-guide.md)

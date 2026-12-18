@@ -1,6 +1,7 @@
----
+﻿---
 name: reporting-security-findings
-description: Write security findings and assessment reports — severity scoring with CVSS and business impact, reproducible proof of concept, remediation guidance, executive summaries, and coordinated disclosure. Use when writing up a vulnerability, producing a pentest or audit report, triaging a bug bounty submission, or preparing a disclosure timeline.
+cwe: [CWE-639]
+description: Write security findings and assessment reports â€” severity scoring with CVSS and business impact, reproducible proof of concept, remediation guidance, executive summaries, and coordinated disclosure. Use when writing up a vulnerability, producing a pentest or audit report, triaging a bug bounty submission, or preparing a disclosure timeline.
 verified: 2026-07-28
 ---
 
@@ -20,12 +21,12 @@ assessment creates is destroyed or preserved in the write-up.
 
 ## When NOT to Use
 
-- **Finding the bug** — use the relevant testing or audit skill first
+- **Finding the bug** â€” use the relevant testing or audit skill first
 - **Assembling the raw record a report is built from** (provenance, artifact
-  register, evidence, dead ends) — use `maintaining-engagement-state`; this
+  register, evidence, dead ends) â€” use `maintaining-engagement-state`; this
   skill consumes that record
-- **Incident narratives and postmortems** — use `responding-to-incidents`
-- **Compliance-framework mapping as the primary goal** — different document,
+- **Incident narratives and postmortems** â€” use `responding-to-incidents`
+- **Compliance-framework mapping as the primary goal** â€” different document,
   different audience
 
 ## Anatomy of a Finding
@@ -41,8 +42,8 @@ tenants by supplying an arbitrary report ID to `GET /api/v2/reports/{id}/export`
 
 **Impact**
 Full read access to other customers' report data, including the financial
-figures and contact records those reports contain. Any customer account —
-including a self-service trial — is sufficient. This is a cross-tenant
+figures and contact records those reports contain. Any customer account â€”
+including a self-service trial â€” is sufficient. This is a cross-tenant
 confidentiality breach with likely contractual and regulatory consequences.
 
 **Affected**
@@ -66,7 +67,7 @@ session is valid. The tenant scope present on the list endpoint
 Add the tenant predicate to the export lookup, and enforce it at the data
 access layer rather than per handler so new endpoints inherit it:
     SELECT ... FROM reports WHERE id = ? AND tenant_id = ?
-Then audit the remaining 14 handlers that call `findByID` without a scope —
+Then audit the remaining 14 handlers that call `findByID` without a scope â€”
 listed in Appendix B.
 
 **References**
@@ -80,7 +81,7 @@ Rules that make findings act-on-able:
 - **Exact locations.** File, line, endpoint, commit, and the environment where
   you reproduced it.
 - **Reproduction someone else can run** without asking you a question. Include
-  the setup, the request, and the observed result — not just the payload.
+  the setup, the request, and the observed result â€” not just the payload.
 - **Root cause, not just symptom.** The fix for a symptom leaves the class.
 - **Remediation that names the change.** "Validate input" is not remediation.
 - **Variants listed.** If you found one instance and suspect more, say what you
@@ -95,7 +96,7 @@ Rules that make findings act-on-able:
 Four of the rules above are mechanical enough to check rather than judge. Run
 them over every finding; each maps to a way reports have actually gone wrong.
 
-1. **Every finding cites at least one piece of evidence** — a command and its
+1. **Every finding cites at least one piece of evidence** â€” a command and its
    output, a request and response, a crash, a screenshot. A finding whose only
    support is a code reading is a *candidate*, not a finding. Label it so.
 2. **Confirmed status and low confidence cannot coexist.** If you would not bet
@@ -103,7 +104,7 @@ them over every finding; each maps to a way reports have actually gone wrong.
    would settle it. This pair is the single most common way a speculative
    finding acquires unearned authority on its way into a report.
 3. **Every reproduction runs without asking you a question**, or names the
-   environment it cannot leave — an offline sample, a lab-only target, a
+   environment it cannot leave â€” an offline sample, a lab-only target, a
    credential the reader must supply. An unreproducible finding is not a
    finding you can defend in a remediation meeting.
 4. **A claim of obtained access or data has evidence of that specific claim.**
@@ -119,12 +120,12 @@ are graded when a separate critic does the promoting.
 ## Severity
 
 CVSS is the common currency, but it scores a vulnerability in the abstract.
-Score with CVSS, then state business impact separately — engineering
+Score with CVSS, then state business impact separately â€” engineering
 prioritizes on the second.
 
 ```
 CVSS 4.0 base vector example:
-CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N   → 6.9 Medium
+CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N   â†’ 6.9 Medium
 ```
 
 Then adjust for reality and say why:
@@ -168,12 +169,12 @@ explicitly calls for it.
 ## The Report
 
 ```
-1. Executive summary        — 1 page, no jargon, answers "how bad and what now"
-2. Scope and methodology    — what was tested, how, and with what access
-3. Coverage and limitations — what was NOT tested, and why
-4. Findings                 — ordered by severity, each self-contained
-5. Strategic recommendations— themes across findings, not per-finding fixes
-6. Appendices               — tooling, raw output, evidence index, retest results
+1. Executive summary        â€” 1 page, no jargon, answers "how bad and what now"
+2. Scope and methodology    â€” what was tested, how, and with what access
+3. Coverage and limitations â€” what was NOT tested, and why
+4. Findings                 â€” ordered by severity, each self-contained
+5. Strategic recommendationsâ€” themes across findings, not per-finding fixes
+6. Appendices               â€” tooling, raw output, evidence index, retest results
 ```
 
 **The executive summary is written for someone who will read only it.** Three
@@ -205,7 +206,7 @@ Write the finding for the engineer, and the summary for the executive. Do not
 average the two into prose that serves neither.
 
 Tone: describe the defect, not the developer. "The export handler omits the
-tenant predicate" — not "the developer forgot." Reports circulate, and an
+tenant predicate" â€” not "the developer forgot." Reports circulate, and an
 accusatory report makes the next engagement harder.
 
 ## Disclosure
@@ -217,7 +218,7 @@ Day 0     Report privately: security.txt, /security, GitHub advisory, CERT
 Day 0-7   Acknowledge receipt; agree a timeline
 Day 45    Check in; offer help reproducing
 Day 90    Standard public disclosure deadline (adjust for severity and
-          exploitation in the wild — actively exploited issues warrant faster
+          exploitation in the wild â€” actively exploited issues warrant faster
           public warning; complex fixes may warrant an extension you agree to)
 ```
 
@@ -237,7 +238,7 @@ to justify the payout internally.
 
 ## Rationalizations to Reject
 
-- *"They'll understand what I mean."* They will not, and they will not ask —
+- *"They'll understand what I mean."* They will not, and they will not ask â€”
   they will downgrade it.
 - *"I'll write it up later."* Reproduction details decay within hours.
 - *"It's obviously Critical."* Then it is easy to justify. Justify it.
@@ -246,7 +247,7 @@ to justify the payout internally.
 - *"I couldn't fully exploit it, so I'll leave it out."* Report it with the
   evidence you have and state the uncertainty. Silent omission is worse.
 - *"I found it in the code, so it's still there."* You may be reading a stale
-  checkout. Revalidate against what ships before you file it — a finding fixed
+  checkout. Revalidate against what ships before you file it â€” a finding fixed
   three commits ago discredits the whole report.
 - *"The client won't like the limitations section."* They will like it less
   after a breach in an area the report implied was covered.
@@ -261,7 +262,7 @@ Fetch public advisories, specifications, and vendor reports as Markdown:
 curl -sL "https://defuddle.md/<url>"      # scheme in the path is optional
 ```
 
-This strips page boilerplate — roughly 78% fewer tokens on a prose page — and
+This strips page boilerplate â€” roughly 78% fewer tokens on a prose page â€” and
 returns the full text rather than a summary, so you can grep it and trust a
 negative result.
 
@@ -269,11 +270,11 @@ Three things it is not for. Fetch JSON and API responses raw, because
 readability extraction mangles structured data. Fetch authenticated or
 JavaScript-rendered pages directly, because it retrieves them anonymously. And
 never route **adversary infrastructure** (phishing links, C2, malware hosting),
-**client-owned hosts**, or **engagement URLs** through it — the request leaves
+**client-owned hosts**, or **engagement URLs** through it â€” the request leaves
 your machine to a third party, and for live adversary infrastructure it also
 tips off the operator.
 
-Some sites block the extractor and return an error blob rather than the page —
+Some sites block the extractor and return an error blob rather than the page â€”
 `{"error":"Failed to fetch: 418 I'm a teapot"}` from freedesktop.org, for
 instance. That is the fetch being refused, **not** the source saying the thing
 does not exist. Re-fetch the URL directly before drawing any conclusion from
@@ -281,7 +282,7 @@ it.
 
 ## References
 
-- `auditing-code-for-vulnerabilities` — the audit-side deliverable format
-- `responding-to-incidents` — incident narratives and postmortems
+- `auditing-code-for-vulnerabilities` â€” the audit-side deliverable format
+- `responding-to-incidents` â€” incident narratives and postmortems
 - CVSS 4.0 specification; EPSS for exploitation likelihood; CWE for classification
 - ISO/IEC 29147 (vulnerability disclosure) and 30111 (handling)

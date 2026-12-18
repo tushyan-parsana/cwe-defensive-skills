@@ -1,16 +1,17 @@
----
+﻿---
 name: race-condition
+cwe: [CWE-362]
 description: >-
   Race condition and TOCTOU testing for web apps. Use when testing one-time operations, concurrent HTTP abuse, rate-limit bypass, Turbo Intruder gates, HTTP/2 single-packet attacks, and CWE-362-style synchronization gaps.
 ---
 
-# SKILL: Race Conditions — Testing & Exploitation Playbook
+# SKILL: Race Conditions â€” Testing & Exploitation Playbook
 
 > **AI LOAD INSTRUCTION**: Treat race conditions as **authorization/state integrity** issues: non-atomic read-then-write lets multiple requests observe stale state. Prioritize **one-time** or **balance-like** operations. Combine **parallel transport** (HTTP/1.1 last-byte sync, HTTP/2 single-packet, Turbo Intruder gates) with **application evidence** (duplicate success responses, inconsistent balances, duplicate ledger rows). **Authorized testing only.** Routing note: for business workflows, coupons, inventory, or one-time rewards, start with this skill and cross-load `business-logic-vulnerabilities`.
 
 ---
 
-## 0. QUICK START — What to Test First
+## 0. QUICK START â€” What to Test First
 
 Target endpoints where **check** and **update** are unlikely to be a single atomic database operation:
 
@@ -25,7 +26,7 @@ Target endpoints where **check** and **update** are unlikely to be a single atom
 **First moves (conceptual)**:
 
 1. Capture the **state-changing** request in a proxy.
-2. Send **20–100** copies **as simultaneously as your tooling allows**.
+2. Send **20â€“100** copies **as simultaneously as your tooling allows**.
 3. Classify outcome: **0/1 expected successes** vs **N successes** or **inconsistent final state**.
 
 ---
@@ -38,9 +39,9 @@ Target endpoints where **check** and **update** are unlikely to be a single atom
 Thread A                    Thread B
    |                            |
    +-- CHECK (resource OK)      |
-   |                            +-- CHECK (resource OK)  ← both see "OK"
+   |                            +-- CHECK (resource OK)  â† both see "OK"
    +-- USE / UPDATE             |
-   |                            +-- USE / UPDATE           ← duplicate effect
+   |                            +-- USE / UPDATE           â† duplicate effect
 ```
 
 **TOCTOU** means the **decision** (check) and the **mutation** (use) are not one indivisible step.
@@ -61,12 +62,12 @@ Two concurrent requests can both pass the `if` before either `UPDATE` commits.
 
 | Layer | What goes wrong |
 |-------|------------------|
-| **Application** | In-memory flag, cache, or session says "not used yet" while DB already updated — or the reverse. |
+| **Application** | In-memory flag, cache, or session says "not used yet" while DB already updated â€” or the reverse. |
 | **ORM / service** | Two instances, no distributed lock; each thinks it owns the decision. |
-| **DB** | Missing `SELECT … FOR UPDATE`, wrong isolation level, or logic split across multiple statements without transaction. |
-| **API gateway** | Per-IP rate limit is **check-then-increment** — parallel burst passes duplicate checks. |
+| **DB** | Missing `SELECT â€¦ FOR UPDATE`, wrong isolation level, or logic split across multiple statements without transaction. |
+| **API gateway** | Per-IP rate limit is **check-then-increment** â€” parallel burst passes duplicate checks. |
 
-**Hint**: `UNIQUE` constraints and **idempotency keys** often eliminate entire bug classes — test whether the app **enforces** them on the hot path.
+**Hint**: `UNIQUE` constraints and **idempotency keys** often eliminate entire bug classes â€” test whether the app **enforces** them on the hot path.
 
 ---
 
@@ -105,7 +106,7 @@ Fire **N** parallel attempts in one wave; compare with **N** sequential attempts
 
 ### 2.3 Multi-step exploitation (beat the pipeline)
 
-Workflow: `create → pay → confirm`. If **confirm** does not cryptographically bind to **pay** completion:
+Workflow: `create â†’ pay â†’ confirm`. If **confirm** does not cryptographically bind to **pay** completion:
 
 1. Start two parallel pipelines from the same session/item.
 2. Complete **confirm** on channel B while **pay** on channel A is still in-flight or abandoned.
@@ -126,7 +127,7 @@ Client N: [headers + body - 1 byte] ----hold----+
 
 **Why**: Reduces **network jitter** between copies compared to naive sequential paste in Repeater.
 
-**Tooling**: Custom scripts, some Burp extensions, or **Turbo Intruder** `gate` pattern (see §5) as the practical stand-in for synchronized release.
+**Tooling**: Custom scripts, some Burp extensions, or **Turbo Intruder** `gate` pattern (see Â§5) as the practical stand-in for synchronized release.
 
 ---
 
@@ -154,7 +155,7 @@ Client N: [headers + body - 1 byte] ----hold----+
 
 Repository: [PortSwigger/turbo-intruder](https://github.com/PortSwigger/turbo-intruder) (Burp Suite extension).
 
-### 5.1 Template 1 — Same endpoint, gate release
+### 5.1 Template 1 â€” Same endpoint, gate release
 
 **Settings**: `concurrentConnections=30`, `requestsPerConnection=30`, use a **gate** so all threads fire together.
 
@@ -191,9 +192,9 @@ def handleResponse(req, interesting):
 x-request: %s
 ```
 
-Turbo Intruder replaces `%s` per request when paired with a wordlist (or other payload source) — keep this header on the **base request** in Repeater before sending to Turbo Intruder. Case-insensitive for HTTP; use a consistent name for log grep.
+Turbo Intruder replaces `%s` per request when paired with a wordlist (or other payload source) â€” keep this header on the **base request** in Repeater before sending to Turbo Intruder. Case-insensitive for HTTP; use a consistent name for log grep.
 
-### 5.2 Template 2 — Multi-endpoint, same gate
+### 5.2 Template 2 â€” Multi-endpoint, same gate
 
 **Pattern**: One **POST** to **target-1** (state change) plus **many GETs** to **target-2** (read side) released together to widen the TOCTOU window observation.
 
@@ -214,19 +215,19 @@ def queueRequests(target, wordlists):
     engine.openGate('race1')
 ```
 
-Adjust hosts/paths by duplicating `RequestEngine` instances if endpoints differ (Turbo Intruder supports multiple engines — consult upstream docs for your Burp version).
+Adjust hosts/paths by duplicating `RequestEngine` instances if endpoints differ (Turbo Intruder supports multiple engines â€” consult upstream docs for your Burp version).
 
 ---
 
-## 6. CVE REFERENCE — CVE-2022-4037
+## 6. CVE REFERENCE â€” CVE-2022-4037
 
-**CVE-2022-4037** (GitLab CE/EE): race condition leading to **verified email address forgery** and risk when the product acts as an **OAuth identity provider** — third-party account linkage/impact scenarios. **CWE-362**. Demonstrated in public research with **HTTP/2 single-packet** style timing to win narrow windows.
+**CVE-2022-4037** (GitLab CE/EE): race condition leading to **verified email address forgery** and risk when the product acts as an **OAuth identity provider** â€” third-party account linkage/impact scenarios. **CWE-362**. Demonstrated in public research with **HTTP/2 single-packet** style timing to win narrow windows.
 
-**Takeaway for testers**: email verification, OAuth linking, and "confirm ownership" flows are high-value race targets — not only coupons and balances.
+**Takeaway for testers**: email verification, OAuth linking, and "confirm ownership" flows are high-value race targets â€” not only coupons and balances.
 
 **References (official / neutral)**:
 
-- [NVD — CVE-2022-4037](https://nvd.nist.gov/vuln/detail/CVE-2022-4037)
+- [NVD â€” CVE-2022-4037](https://nvd.nist.gov/vuln/detail/CVE-2022-4037)
 - GitLab security advisories and vendor CVE JSON for affected version ranges
 
 ---
@@ -238,7 +239,7 @@ Adjust hosts/paths by duplicating `RequestEngine` instances if endpoints differ 
 | [PortSwigger/turbo-intruder](https://github.com/PortSwigger/turbo-intruder) | High-concurrency replay, **gates**, scripting in Burp. |
 | [JavanXD/Raceocat](https://github.com/JavanXD/Raceocat) | Race-focused HTTP client patterns (verify compatibility with your stack). |
 | [nxenon/h2spacex](https://github.com/nxenon/h2spacex) | HTTP/2 low-level / single-packet style experimentation (use responsibly, authorized targets only). |
-| **Burp Suite — Repeater** | **Send group (parallel)** / **single-packet attack** for multi-request synchronization. |
+| **Burp Suite â€” Repeater** | **Send group (parallel)** / **single-packet attack** for multi-request synchronization. |
 
 ---
 
@@ -281,7 +282,7 @@ Adjust hosts/paths by duplicating `RequestEngine` instances if endpoints differ 
 
 ---
 
-## 9. HTTP/2 SINGLE-PACKET ATTACK — DETAILED MECHANICS
+## 9. HTTP/2 SINGLE-PACKET ATTACK â€” DETAILED MECHANICS
 
 ### 9.1 TCP Nagle Algorithm & Frame Coalescing
 
@@ -289,29 +290,29 @@ TCP's Nagle algorithm (RFC 896) buffers small writes and coalesces them into few
 
 ```text
 Application layer:   [Stream 1 H+D] [Stream 3 H+D] [Stream 5 H+D]
-                            ↓ TCP Nagle coalescing ↓
-TCP segment:         [Stream 1 H+D | Stream 3 H+D | Stream 5 H+D]  ← one packet on the wire
+                            â†“ TCP Nagle coalescing â†“
+TCP segment:         [Stream 1 H+D | Stream 3 H+D | Stream 5 H+D]  â† one packet on the wire
 ```
 
-- `TCP_NODELAY` **disabled** (default) → Nagle active → coalescing happens naturally
+- `TCP_NODELAY` **disabled** (default) â†’ Nagle active â†’ coalescing happens naturally
 - If `TCP_NODELAY` is set, the client must use `writev()` / gather-write syscall to batch frames
-- Practical limit: ~20–30 small requests per 1460-byte MSS; exceeding this splits across packets and degrades synchronization
+- Practical limit: ~20â€“30 small requests per 1460-byte MSS; exceeding this splits across packets and degrades synchronization
 
 ### 9.2 Server-Side Request Queue Processing
 
 ```text
-NIC IRQ → kernel recv buffer → HTTP/2 demuxer → concurrent dispatch
+NIC IRQ â†’ kernel recv buffer â†’ HTTP/2 demuxer â†’ concurrent dispatch
 
-  ┌─ Stream 1 → worker thread A ─┐
-  ├─ Stream 3 → worker thread B ─┤  sub-microsecond spacing
-  └─ Stream 5 → worker thread C ─┘
+  â”Œâ”€ Stream 1 â†’ worker thread A â”€â”
+  â”œâ”€ Stream 3 â†’ worker thread B â”€â”¤  sub-microsecond spacing
+  â””â”€ Stream 5 â†’ worker thread C â”€â”˜
 ```
 
 1. Single `recv()` syscall returns the entire segment
 2. HTTP/2 frame parser demultiplexes streams from same segment
 3. Dispatcher fans out to application worker pool
 
-First-to-last request dispatch gap: **< 100 μs** on modern servers — orders of magnitude tighter than HTTP/1.1 last-byte sync (~1–5 ms network jitter).
+First-to-last request dispatch gap: **< 100 Î¼s** on modern servers â€” orders of magnitude tighter than HTTP/1.1 last-byte sync (~1â€“5 ms network jitter).
 
 ### 9.3 HTTP/2 vs HTTP/1.1 Last-Byte Comparison
 
@@ -320,8 +321,8 @@ First-to-last request dispatch gap: **< 100 μs** on modern servers — orders o
 | Connections needed | 1 | N (one per request) |
 | Wire synchronization | Same TCP segment | N segments released "simultaneously" |
 | Network jitter impact | Zero (same packet) | Each connection has independent RTT |
-| Server dispatch gap | < 100 μs | 1–5 ms typical |
-| Practical limit | ~20–30 requests per MTU | Limited by connection setup |
+| Server dispatch gap | < 100 Î¼s | 1â€“5 ms typical |
+| Practical limit | ~20â€“30 requests per MTU | Limited by connection setup |
 
 ### 9.4 Practical Execution with h2spacex
 
@@ -360,7 +361,7 @@ responses = h2_conn.read_multiple_responses()
 | Isolation Level | Phenomenon Exploited | Attack Window | Typical Vulnerable Pattern |
 |----------------|---------------------|---------------|---------------------------|
 | **READ UNCOMMITTED** | Dirty reads | Thread B reads Thread A's uncommitted write | `SELECT balance` sees in-flight deduction, proceeds with stale logic |
-| **READ COMMITTED** | Non-repeatable reads (TOCTOU) | Both threads read committed balance, both pass check, both deduct | `SELECT` → app check → `UPDATE` without `FOR UPDATE` |
+| **READ COMMITTED** | Non-repeatable reads (TOCTOU) | Both threads read committed balance, both pass check, both deduct | `SELECT` â†’ app check â†’ `UPDATE` without `FOR UPDATE` |
 | **REPEATABLE READ** | Phantom reads | Snapshot isolation hides concurrent inserts; both threads see "0 claims" and insert | `INSERT IF NOT EXISTS` pattern without UNIQUE constraint |
 | **SERIALIZABLE** | Advisory lock bypass | Application uses `pg_advisory_lock()` / `GET_LOCK()` with wrong scope or derivable key | Lock key from user input; session-vs-transaction scope mismatch |
 
@@ -370,10 +371,10 @@ responses = h2_conn.read_multiple_responses()
 -- Thread A                            -- Thread B
 SELECT balance FROM accounts           SELECT balance FROM accounts
   WHERE id=1;  -- returns 100            WHERE id=1;  -- returns 100
--- app: 100 >= 100 ✓                   -- app: 100 >= 100 ✓
+-- app: 100 >= 100 âœ“                   -- app: 100 >= 100 âœ“
 UPDATE accounts SET balance =          UPDATE accounts SET balance =
   balance - 100 WHERE id=1;             balance - 100 WHERE id=1;
-COMMIT; -- balance = 0                 COMMIT; -- balance = -100 ← double-spend
+COMMIT; -- balance = 0                 COMMIT; -- balance = -100 â† double-spend
 ```
 
 **Fix verification**: `SELECT ... FOR UPDATE` should block Thread B's SELECT until Thread A commits.
@@ -386,7 +387,7 @@ SELECT count(*) FROM claims            SELECT count(*) FROM claims
   WHERE user_id=1 AND coupon='X';        WHERE user_id=1 AND coupon='X';
 -- returns 0 (snapshot)                -- returns 0 (snapshot)
 INSERT INTO claims ...;                INSERT INTO claims ...;
-COMMIT; -- succeeds                    COMMIT; -- succeeds ← duplicate claim
+COMMIT; -- succeeds                    COMMIT; -- succeeds â† duplicate claim
 ```
 
 **Fix**: `UNIQUE(user_id, coupon_id)` constraint causes one INSERT to fail with duplicate key error regardless of isolation level.
@@ -397,7 +398,7 @@ COMMIT; -- succeeds                    COMMIT; -- succeeds ← duplicate claim
 -- Application intends: one lock per coupon
 SELECT pg_advisory_lock(hashtext('coupon_' || $coupon_id));
 -- Bypass vectors:
---   1. Lock is session-scoped but transaction rolls back → lock persists, next txn skips
+--   1. Lock is session-scoped but transaction rolls back â†’ lock persists, next txn skips
 --   2. Different code path reaches claim logic without acquiring the lock
 --   3. Attacker triggers claim via alternative API endpoint that lacks locking
 ```
@@ -405,11 +406,11 @@ SELECT pg_advisory_lock(hashtext('coupon_' || $coupon_id));
 ### Quick Audit Checklist
 
 ```text
-□ SHOW TRANSACTION ISOLATION LEVEL — what level is the database running?
-□ Does the hot path use SELECT ... FOR UPDATE or explicit row locks?
-□ Is the check-then-act sequence inside a single transaction?
-□ Are UNIQUE constraints enforced on the critical state table?
-□ Multi-instance deployment: is there a distributed lock (Redis SETNX / Zookeeper)?
+â–¡ SHOW TRANSACTION ISOLATION LEVEL â€” what level is the database running?
+â–¡ Does the hot path use SELECT ... FOR UPDATE or explicit row locks?
+â–¡ Is the check-then-act sequence inside a single transaction?
+â–¡ Are UNIQUE constraints enforced on the critical state table?
+â–¡ Multi-instance deployment: is there a distributed lock (Redis SETNX / Zookeeper)?
 ```
 
 ---
@@ -422,7 +423,7 @@ SELECT pg_advisory_lock(hashtext('coupon_' || $coupon_id));
 Target:   POST /api/apply-coupon {"code":"SUMMER50"}
 Expected: One use per user
 Attack:   20 parallel identical requests
-Evidence: Multiple 200 responses, final order total = N × discount applied
+Evidence: Multiple 200 responses, final order total = N Ã— discount applied
 ```
 
 Variations: same coupon across different cart items; apply-coupon + checkout in parallel (coupon consumed only at checkout).
@@ -477,10 +478,10 @@ Instead of N copies of the same request, send requests to **different endpoints*
 
 ```text
 Single TCP segment:
-  Stream 1: GET  /api/balance       ← probe pre-state
-  Stream 3: POST /api/transfer      ← mutate
-  Stream 5: POST /api/transfer      ← mutate (duplicate)
-  Stream 7: GET  /api/balance       ← probe post-state
+  Stream 1: GET  /api/balance       â† probe pre-state
+  Stream 3: POST /api/transfer      â† mutate
+  Stream 5: POST /api/transfer      â† mutate (duplicate)
+  Stream 7: GET  /api/balance       â† probe post-state
 ```
 
 Balance inconsistency between stream 1 and stream 7 confirms the race window was hit.
@@ -489,8 +490,8 @@ Balance inconsistency between stream 1 and stream 7 confirms the race window was
 
 ```text
 Single TCP segment:
-  Stream 1: POST /api/coupon/apply   ← apply discount
-  Stream 3: POST /api/order/checkout ← finalize order
+  Stream 1: POST /api/coupon/apply   â† apply discount
+  Stream 3: POST /api/order/checkout â† finalize order
 ```
 
 If coupon application and checkout check prices independently, the discount may apply after checkout has locked the price.
@@ -499,15 +500,15 @@ If coupon application and checkout check prices independently, the discount may 
 
 ```text
 Single TCP segment:
-  Stream 1: POST /api/email/verify?token=TOKEN  ← verify email
-  Stream 3: POST /api/account/upgrade            ← requires verified email
+  Stream 1: POST /api/email/verify?token=TOKEN  â† verify email
+  Stream 3: POST /api/account/upgrade            â† requires verified email
 ```
 
 Upgrade may succeed during the brief window where verification is processing but not yet committed.
 
 ### Practical setup
 
-Burp Repeater: add requests targeting **different paths** to the same group → "Send group (single packet)".
+Burp Repeater: add requests targeting **different paths** to the same group â†’ "Send group (single packet)".
 
 ```python
 headers_balance = [(':method','GET'), (':path','/api/balance'), ...]
@@ -523,4 +524,4 @@ h2_conn.send_multiple_requests_at_once(all_headers, body_list=all_bodies)
 
 ## Related
 
-- **business-logic-vulnerabilities** — workflow, coupon abuse, and logic-first checklists (`../business-logic-vulnerabilities/SKILL.md`).
+- **business-logic-vulnerabilities** â€” workflow, coupon abuse, and logic-first checklists (`../business-logic-vulnerabilities/SKILL.md`).

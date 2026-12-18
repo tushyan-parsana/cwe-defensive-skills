@@ -1,5 +1,6 @@
----
+﻿---
 name: insecure-source-code-management
+cwe: [CWE-94]
 description: >-
   Source control and artifact exposure (.git, .svn, .hg, backups, .env). Use when recon finds VCS paths, 403 on hidden dirs, or backup/config leaks during authorized testing.
 ---
@@ -31,19 +32,19 @@ High-value paths to probe first (GET or HEAD, respect rate limits):
 
 ### Detection
 
-- **`/.git/HEAD`** — valid repo often returns plain text like:
+- **`/.git/HEAD`** â€” valid repo often returns plain text like:
 
 ```text
 ref: refs/heads/main
 ```
 
-- **`/.git/config`** — may expose `remote.origin.url`, user identity, or embedded credentials.
-- **`/.git/index`**, **`/.git/objects/`** — partial object store access enables reconstruction with the right tools.
+- **`/.git/config`** â€” may expose `remote.origin.url`, user identity, or embedded credentials.
+- **`/.git/index`**, **`/.git/objects/`** â€” partial object store access enables reconstruction with the right tools.
 
 ### 403 vs 404
 
-- **`404`** — path likely absent or fully blocked at the edge.
-- **`403` on `/.git/`** — directory may **exist** but listing is denied; still try direct file URLs:
+- **`404`** â€” path likely absent or fully blocked at the edge.
+- **`403` on `/.git/`** â€” directory may **exist** but listing is denied; still try direct file URLs:
 
 ```http
 /.git/HEAD
@@ -56,9 +57,9 @@ A **403 on the directory** plus **200 on `HEAD`** strongly indicates exposure.
 
 ### Recovery tools (open source)
 
-- **`arthaud/git-dumper`** — dumps reachable `.git` tree when individual files are fetchable.
-- **`internetwache/GitTools`** — Dumper, Extractor, Finder modules for partial/corrupt dumps.
-- **`WangYihang/GitHacker`** — alternative recovery when standard dumpers miss edge cases.
+- **`arthaud/git-dumper`** â€” dumps reachable `.git` tree when individual files are fetchable.
+- **`internetwache/GitTools`** â€” Dumper, Extractor, Finder modules for partial/corrupt dumps.
+- **`WangYihang/GitHacker`** â€” alternative recovery when standard dumpers miss edge cases.
 
 ### Key files to prioritize
 
@@ -76,8 +77,8 @@ A **403 on the directory** plus **200 on `HEAD`** strongly indicates exposure.
 
 ### Detection
 
-- **SVN before 1.7**: **`/.svn/entries`** — XML or text metadata listing paths and revisions.
-- **SVN ≥ 1.7**: **`/.svn/wc.db`** — SQLite working copy database (`PRAGMA table_info` after download).
+- **SVN before 1.7**: **`/.svn/entries`** â€” XML or text metadata listing paths and revisions.
+- **SVN â‰¥ 1.7**: **`/.svn/wc.db`** â€” SQLite working copy database (`PRAGMA table_info` after download).
 
 Example probe:
 
@@ -88,7 +89,7 @@ GET /.svn/wc.db HTTP/1.1
 
 ### Recovery
 
-- **`anantshri/svn-extractor`** — automated extraction from exposed `.svn`.
+- **`anantshri/svn-extractor`** â€” automated extraction from exposed `.svn`.
 - **Manual**: download `wc.db`, query with `sqlite3` for file paths and checksums, then request **`/.svn/pristine/`** blobs if exposed.
 
 ---
@@ -97,7 +98,7 @@ GET /.svn/wc.db HTTP/1.1
 
 ### Detection
 
-- **`/.hg/requires`** — small text file listing repository features; confirms Mercurial metadata.
+- **`/.hg/requires`** â€” small text file listing repository features; confirms Mercurial metadata.
 
 ```http
 GET /.hg/requires HTTP/1.1
@@ -106,7 +107,7 @@ GET /.hg/store/ HTTP/1.1
 
 ### Recovery
 
-- **`sahildhar/mercurial_source_code_dumper`** — dumps repository when store paths are reachable.
+- **`sahildhar/mercurial_source_code_dumper`** â€” dumps repository when store paths are reachable.
 
 ---
 
@@ -119,7 +120,7 @@ GET /.hg/store/ HTTP/1.1
 ### macOS `.DS_Store`
 
 - **`/.DS_Store`** can encode directory and filename listings.
-- Tools: **`gehaxelt/ds-store`**, **`lijiejie/ds_store_exp`** — parse `.DS_Store` offline.
+- Tools: **`gehaxelt/ds-store`**, **`lijiejie/ds_store_exp`** â€” parse `.DS_Store` offline.
 
 ### Backup and config artifacts
 
@@ -137,25 +138,25 @@ Probe (adjust for app root and naming conventions):
 
 ### Web server misconfiguration signal (example: NGINX)
 
-- **`location /.git { deny all; }`** — may return **403** for `/.git/` while still allowing or denying specific subpaths depending on rules.
+- **`location /.git { deny all; }`** â€” may return **403** for `/.git/` while still allowing or denying specific subpaths depending on rules.
 - **403 on a protected location** can **confirm the route exists**; always distinguish from **404** on non-existent paths.
 
 ---
 
 ## 5. DECISION TREE
 
-1. **Probe `/.git/HEAD`** → `ref: refs/heads/` pattern? → run **git-dumper / GitTools / GitHacker**; review `config` and `logs/HEAD` for secrets.
-2. **Else probe `/.svn/wc.db` or `entries`** → success? → **svn-extractor** or manual `wc.db` + pristine recovery.
-3. **Else probe `/.hg/requires`** → success? → **mercurial dumper**.
-4. **Else probe `/.bzr/README`** → Bazaar tooling or manual path walk.
+1. **Probe `/.git/HEAD`** â†’ `ref: refs/heads/` pattern? â†’ run **git-dumper / GitTools / GitHacker**; review `config` and `logs/HEAD` for secrets.
+2. **Else probe `/.svn/wc.db` or `entries`** â†’ success? â†’ **svn-extractor** or manual `wc.db` + pristine recovery.
+3. **Else probe `/.hg/requires`** â†’ success? â†’ **mercurial dumper**.
+4. **Else probe `/.bzr/README`** â†’ Bazaar tooling or manual path walk.
 5. **Parallel**: fetch **`/.DS_Store`**, **`/.env`**, common **backup extensions** on app root and parent paths.
-6. **Interpret status codes**: **403 on directory** + **200 on specific files** → treat as **high priority** for file-by-file extraction.
+6. **Interpret status codes**: **403 on directory** + **200 on specific files** â†’ treat as **high priority** for file-by-file extraction.
 
 ---
 
 ## 6. RELATED ROUTING
 
-- From **[recon-for-sec](../recon-for-sec/SKILL.md)** — scope-safe discovery, crawling, and fingerprinting before deep VCS tests.
-- From **[recon-and-methodology](../recon-and-methodology/SKILL.md)** — structured methodology and evidence handling.
+- From **[recon-for-sec](../recon-for-sec/SKILL.md)** â€” scope-safe discovery, crawling, and fingerprinting before deep VCS tests.
+- From **[recon-and-methodology](../recon-and-methodology/SKILL.md)** â€” structured methodology and evidence handling.
 
-**Note**: coordinate with recon skills—set scope and request rate first, then run targeted VCS/backup validation.
+**Note**: coordinate with recon skillsâ€”set scope and request rate first, then run targeted VCS/backup validation.
