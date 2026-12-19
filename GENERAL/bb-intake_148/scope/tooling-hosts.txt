@@ -1,0 +1,101 @@
+# tooling-hosts.txt — host non-target yang BOLEH dihubungi tanpa masuk scope.
+# Isinya vendor/OSINT/infra: bootstrap tool, install paket, sumber data publik.
+# BUKAN target. Target cuma boleh dari scope/active.yaml.
+# Satu domain per baris; subdomain otomatis ikut (contoh: `github.com` meliputi api.github.com).
+# bootstrap & package manager
+github.com
+githubusercontent.com
+proxy.golang.org
+sum.golang.org
+golang.org
+go.dev
+pypi.org
+files.pythonhosted.org
+registry.npmjs.org
+npmjs.com
+deb.debian.org
+archive.ubuntu.com
+security.ubuntu.com
+debian.org
+ubuntu.com
+snapcraft.io
+api.snapcraft.io
+raw.githubusercontent.com
+# OSINT / sumber data publik buat recon (bukan target)
+crt.sh
+web.archive.org
+archive.org
+otx.alienvault.com
+urlscan.io
+shodan.io
+censys.io
+api.hackertarget.com
+dns.google
+cloudflare-dns.com
+securitytrails.com
+chaos.projectdiscovery.io
+api.github.com
+# LLM / API tooling
+api.openai.com
+api.anthropic.com
+generativelanguage.googleapis.com
+atmorouter.dev
+# dokumentasi & riset (bukan target; dibutuhkan WebFetch/Context7)
+docs.anthropic.com
+docs.claude.com
+support.claude.com
+developer.mozilla.org
+owasp.org
+portswigger.net
+nvd.nist.gov
+cve.mitre.org
+first.org
+github.io
+readthedocs.io
+context7.com
+platform.hackerone.com
+docs.hackerone.com
+bugcrowd.com
+docs.bugcrowd.com
+intigriti.com
+yeswehack.com
+immunefi.com
+hackerone.com
+# CT alternatif (crt.sh sering 502)
+api.certspotter.com
+certspotter.com
+# Temp mailbox untuk uji email/header injection (infra uji, bukan target)
+1secmail.com
+www.1secmail.com
+api.mail.tm
+mail.tm
+fldubai.com
+
+# RPC publik untuk MEMBACA state on-chain kontrak Zama di testnet (data publik,
+# read-only eth_call). Ini sumber data seperti crt.sh — bukan target, tidak diuji.
+ethereum-sepolia-rpc.publicnode.com
+polygon-amoy-bor-rpc.publicnode.com
+
+# DNS resolver publik (dipakai `dig @1.1.1.1`, `dnsx -r 8.8.8.8`) — bukan target
+1.1.1.1
+1.0.0.1
+one.one.one.one
+8.8.8.8
+8.8.4.4
+9.9.9.9
+149.112.112.112
+208.67.222.222
+208.67.220.220
+
+# Registry / WHOIS / RDAP — untuk memverifikasi apakah domain terdaftar (OSINT, bukan target)
+whois.id
+rdap.pandi.id
+rdap.org
+rdap.verisign.com
+whois.verisign-grs.com
+whois.iana.org
+whois.ripe.net
+whois.arin.net
+whois.nic.ch
+api.whoisxmlapi.com
+178.93.21.190

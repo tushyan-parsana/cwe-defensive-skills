@@ -1,0 +1,40 @@
+# =============================================================================
+# scope/active.yaml — ENGAGEMENT AKTIF. Ini yang dibaca scope-guard.sh.
+# -----------------------------------------------------------------------------
+# Cara pakai: copy dari EXAMPLE.yaml, isi, simpan sebagai `active.yaml`.
+# Kalau file ini gak ada / `authorized: false` -> SEMUA command yang nembak
+# jaringan DITOLAK (fail-closed). Itu disengaja: nol asumsi, nol "kayaknya boleh".
+# =============================================================================
+
+engagement: "contoh-program-hackerone"
+authorized: true          # WAJIB true, kalau enggak semua network command ditolak
+program_url: ""           # link policy program, biar ada jejak aturan mainnya
+started_at: ""            # contoh: 2026-10-17
+
+in_scope:
+  hosts:                  # domain induk -> subdomain otomatis ikut
+    - example.com
+  wildcards:              # wildcard dipisah biar eksplisit (apex TIDAK ikut)
+    - "*.target.io"
+  urls:                   # URL/path spesifik kalau scope-nya cuma sebagian
+    - https://api.example.org
+  ips:
+    - 203.0.113.10
+  loopback: true          # true = 127.0.0.1 / localhost boleh (lab lokal, app sendiri)
+
+consumed_by_target:       # host infra yang DIKONSUMSI aplikasi target (API backend di
+  hosts:                  #   host beda, bucket S3/CDN milik target, dsb). Bukan scope
+    - api.backend.example #   "sembarang" — tetap harus didaftarkan eksplisit, tapi host
+    - assets.example.com  #   ini diizinkan guard tanpa perlu masuk in_scope (bukan bagian
+  wildcards: []           #   permukaan yang di-hunt, cuma infra yang dipakai target).
+
+out_of_scope:
+  hosts:                  # menang atas in_scope
+    - admin.example.com
+    - billing.example.com
+
+rules:                    # catatan aturan main, buat konteks agent
+  max_rps: 10             # rate limit yang disepakati (tool dipakai dengan -rate-limit <= ini)
+  destructive: false      # false = gak boleh ngubah/ngerusak data target
+  automate_scanners: true # sebagian program melarang scanner otomatis -> cek policy
+  rewards: ""             # bounty / VDP / non-reward (ngubah prioritas: VDP jarang worth)

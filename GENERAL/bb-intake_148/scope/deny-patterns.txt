@@ -1,0 +1,29 @@
+# deny-patterns.txt — pola yang SELALU ditolak scope-guard.sh (grep -E, case-insensitive).
+# Isi: destruktif lokal, persistence, pencurian kredensial. Hal-hal yang gak pernah ada
+# urusannya sama pengujian keamanan resmi.
+# Pola khusus jaringan (DoS, write ke target, DML) ada di deny-network-patterns.txt.
+
+# --- destruktif di sistem lokal ---
+# Catatan: `rm -rf` TIDAK didaftarkan di sini. Ditangani path-aware di scope-guard.sh
+#   (blok "(1b) rm destruktif"): cleanup di /tmp,/var/tmp,/dev/shm diizinkan; target
+#   lain (/, ~, $HOME, path kerja, '..') tetap DENY. Pola flat tak bisa bedain path.
+shred[[:space:]]
+dd[[:space:]]+if=
+mkfs
+>[[:space:]]*/dev/(sd|nvme|hd)
+chmod[[:space:]]+-R[[:space:]]+777
+
+# --- persistence / foothold (di luar mandat bug bounty) ---
+authorized_keys
+crontab[[:space:]]+-[re]
+systemctl[[:space:]]+enable
+nc[[:space:]]+-e
+ncat[[:space:]]+-e
+bash[[:space:]]+-i[[:space:]]*>&
+
+# --- pencurian kredensial / exfil data lokal ---
+cat[[:space:]]+.*\.ssh/id_
+cat[[:space:]]+.*\.aws/credentials
+cat[[:space:]]+.*/\.env$
+mimikatz
+secretsdump
